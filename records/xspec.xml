@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xspec" kind="markupLanguage" xml:lang="en">
+  <name>XSpec</name>
+  <alternateName>XSpec</alternateName>
+  <assetType>CoreComponent</assetType>
+  <description>XSpec is a unit test and behaviour-driven development (BDD) framework for XSLT, XQuery, and Schematron. XSpec consists of a syntax for describing the behaviour of XSLT, XQuery, or Schematron code, and some code that enables you to test the code against those descriptions.</description>
+  <url>https://xspec.io/</url>
+  <publisher>
+    <organization>
+      <name>Amanda Galtman</name>
+    </organization>
+  </publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#modeling-validation</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#configuration-build</theme>
+  <datePublished>2016</datePublished>
+  <license>https://spdx.org/licenses/MIT</license>
+  <distribution>
+    <name>Source repository</name>
+    <accessUrl>https://github.com/xspec/xspec</accessUrl>
+  </distribution>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>oneOfSeveral</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-15" type="created"/>
+  </record>
+</resource>
