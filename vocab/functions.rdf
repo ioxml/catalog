@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IOXML Catalog — technical functions (SKOS). Source: IOXML Catalog project document, section 'Technical functions'. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+         xmlns:dcterms="http://purl.org/dc/terms/"
+         xml:base="https://jeanpaoli.github.io/ioxml-catalog/vocab/functions">
+  <skos:ConceptScheme rdf:about="">
+    <dcterms:title xml:lang="en">IOXML technical functions</dcterms:title>
+    <dcterms:description xml:lang="en">Classification of XML applications by technical function, proposed by the IOXML Catalog project because no established terminology was found.</dcterms:description>
+    <skos:hasTopConcept rdf:resource="#foundations"/>
+    <skos:hasTopConcept rdf:resource="#ai"/>
+    <skos:hasTopConcept rdf:resource="#description"/>
+    <skos:hasTopConcept rdf:resource="#content"/>
+    <skos:hasTopConcept rdf:resource="#processing"/>
+    <skos:hasTopConcept rdf:resource="#delivery"/>
+    <skos:hasTopConcept rdf:resource="#application"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="#foundations">
+    <skos:prefLabel xml:lang="en">Foundations</skos:prefLabel>
+    <skos:definition xml:lang="en">The core syntax of XML and the languages used to model and validate documents.</skos:definition>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#syntax-data-model"/>
+    <skos:narrower rdf:resource="#modeling-validation"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#syntax-data-model">
+    <skos:prefLabel xml:lang="en">Syntax and data model</skos:prefLabel>
+    <skos:example xml:lang="en">XML, Namespaces in XML, XML Infoset</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#foundations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#modeling-validation">
+    <skos:prefLabel xml:lang="en">Modeling, schema documentation and validation</skos:prefLabel>
+    <skos:example xml:lang="en">XSD, RELAX NG, Schematron, TEI ODD</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#foundations"/>
+  </skos:Concept>
+
+  <!-- Group added at the project lead's request (not in the original table). -->
+  <skos:Concept rdf:about="#ai">
+    <skos:prefLabel xml:lang="en">XML and AI</skos:prefLabel>
+    <skos:definition xml:lang="en">XML applications designed for AI: documents and data prepared for language models, agents and machine learning.</skos:definition>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#ai-document-representation"/>
+    <skos:narrower rdf:resource="#ai-prompt-structure"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#ai-document-representation">
+    <skos:prefLabel xml:lang="en">Document representation for AI</skos:prefLabel>
+    <skos:example xml:lang="en">DGML, DocLang</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#ai"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#ai-prompt-structure">
+    <skos:prefLabel xml:lang="en">Prompt structure for language models</skos:prefLabel>
+    <skos:example xml:lang="en">XML tags in Claude prompts</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#ai"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#description">
+    <skos:prefLabel xml:lang="en">Description</skos:prefLabel>
+    <skos:definition xml:lang="en">Vocabularies that describe resources, agents and their context.</skos:definition>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#descriptive-metadata"/>
+    <skos:narrower rdf:resource="#authority-description"/>
+    <skos:narrower rdf:resource="#technical-metadata"/>
+    <skos:narrower rdf:resource="#preservation-rights"/>
+    <skos:narrower rdf:resource="#knowledge-organization"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#descriptive-metadata">
+    <skos:prefLabel xml:lang="en">Descriptive metadata</skos:prefLabel>
+    <skos:example xml:lang="en">Dublin Core, MODS, EAD, LIDO</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#description"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#authority-description">
+    <skos:prefLabel xml:lang="en">Authority description</skos:prefLabel>
+    <skos:example xml:lang="en">MADS, EAC-CPF</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#description"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#technical-metadata">
+    <skos:prefLabel xml:lang="en">Technical metadata</skos:prefLabel>
+    <skos:example xml:lang="en">MIX</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#description"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#preservation-rights">
+    <skos:prefLabel xml:lang="en">Preservation, provenance and rights metadata</skos:prefLabel>
+    <skos:example xml:lang="en">PREMIS, METSRights</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#description"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#knowledge-organization">
+    <skos:prefLabel xml:lang="en">Knowledge organization and semantic representation</skos:prefLabel>
+    <skos:example xml:lang="en">SKOS and OWL in XML serializations</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#description"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#content">
+    <skos:prefLabel xml:lang="en">Content representation</skos:prefLabel>
+    <skos:definition xml:lang="en">Formats that encode the content itself: texts, images, scores, places.</skos:definition>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#text-encoding"/>
+    <skos:narrower rdf:resource="#graphics-math"/>
+    <skos:narrower rdf:resource="#music-encoding"/>
+    <skos:narrower rdf:resource="#spatial-3d"/>
+    <skos:narrower rdf:resource="#layout-text-recognition"/>
+    <skos:narrower rdf:resource="#multilingual-terminology"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#text-encoding">
+    <skos:prefLabel xml:lang="en">Text and document encoding</skos:prefLabel>
+    <skos:example xml:lang="en">TEI, DocBook, DITA, JATS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#content"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#graphics-math">
+    <skos:prefLabel xml:lang="en">Graphics and mathematical notation</skos:prefLabel>
+    <skos:example xml:lang="en">SVG, MathML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#content"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#music-encoding">
+    <skos:prefLabel xml:lang="en">Music encoding</skos:prefLabel>
+    <skos:example xml:lang="en">MEI, MusicXML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#content"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#spatial-3d">
+    <skos:prefLabel xml:lang="en">Spatial and 3D representation</skos:prefLabel>
+    <skos:example xml:lang="en">GML, CityGML, X3D</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#content"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#layout-text-recognition">
+    <skos:prefLabel xml:lang="en">Layout and text recognition results</skos:prefLabel>
+    <skos:example xml:lang="en">ALTO, PAGE XML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#content"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#multilingual-terminology">
+    <skos:prefLabel xml:lang="en">Multilingual and terminological resources</skos:prefLabel>
+    <skos:example xml:lang="en">TBX, TMX, XLIFF</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#content"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#processing">
+    <skos:prefLabel xml:lang="en">Processing</skos:prefLabel>
+    <skos:definition xml:lang="en">Languages that address, query, transform and render XML.</skos:definition>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#addressing-linking"/>
+    <skos:narrower rdf:resource="#querying"/>
+    <skos:narrower rdf:resource="#transformation"/>
+    <skos:narrower rdf:resource="#presentation"/>
+    <skos:narrower rdf:resource="#workflow"/>
+    <skos:narrower rdf:resource="#inclusion-assembly"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#addressing-linking">
+    <skos:prefLabel xml:lang="en">Addressing and linking</skos:prefLabel>
+    <skos:example xml:lang="en">XPath, XPointer, XLink</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#processing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#querying">
+    <skos:prefLabel xml:lang="en">Querying</skos:prefLabel>
+    <skos:example xml:lang="en">XQuery, XPath</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#processing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#transformation">
+    <skos:prefLabel xml:lang="en">Transformation</skos:prefLabel>
+    <skos:example xml:lang="en">XSLT, XQuery</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#processing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#presentation">
+    <skos:prefLabel xml:lang="en">Presentation</skos:prefLabel>
+    <skos:example xml:lang="en">XSL-FO, SVG</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#processing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#workflow">
+    <skos:prefLabel xml:lang="en">Workflow orchestration</skos:prefLabel>
+    <skos:example xml:lang="en">XProc</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#processing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#inclusion-assembly">
+    <skos:prefLabel xml:lang="en">Inclusion and assembly</skos:prefLabel>
+    <skos:example xml:lang="en">XInclude</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#processing"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#delivery">
+    <skos:prefLabel xml:lang="en">Delivery and management</skos:prefLabel>
+    <skos:definition xml:lang="en">Packaging, exchanging, publishing and securing XML.</skos:definition>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#multimedia-timed-text"/>
+    <skos:narrower rdf:resource="#packaging"/>
+    <skos:narrower rdf:resource="#data-exchange"/>
+    <skos:narrower rdf:resource="#protocols-web-services"/>
+    <skos:narrower rdf:resource="#syndication"/>
+    <skos:narrower rdf:resource="#security"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#multimedia-timed-text">
+    <skos:prefLabel xml:lang="en">Multimedia synchronization and timed text</skos:prefLabel>
+    <skos:example xml:lang="en">SMIL, TTML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#delivery"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#packaging">
+    <skos:prefLabel xml:lang="en">Packaging and aggregation</skos:prefLabel>
+    <skos:example xml:lang="en">METS, XFDU</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#delivery"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#data-exchange">
+    <skos:prefLabel xml:lang="en">Data exchange and serialization</skos:prefLabel>
+    <skos:example xml:lang="en">MARCXML, RDF/XML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#delivery"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#protocols-web-services">
+    <skos:prefLabel xml:lang="en">Protocols, harvesting and web services</skos:prefLabel>
+    <skos:example xml:lang="en">OAI-PMH, SRU, SOAP, WSDL</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#delivery"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#syndication">
+    <skos:prefLabel xml:lang="en">Syndication</skos:prefLabel>
+    <skos:example xml:lang="en">Atom, RSS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#delivery"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#security">
+    <skos:prefLabel xml:lang="en">Security</skos:prefLabel>
+    <skos:example xml:lang="en">XML Signature, XML Encryption</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#delivery"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#application">
+    <skos:prefLabel xml:lang="en">Application support</skos:prefLabel>
+    <skos:definition xml:lang="en">XML at work inside software: interfaces, forms, configuration.</skos:definition>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#user-interfaces-forms"/>
+    <skos:narrower rdf:resource="#configuration-build"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#user-interfaces-forms">
+    <skos:prefLabel xml:lang="en">User interfaces and forms</skos:prefLabel>
+    <skos:example xml:lang="en">XHTML, XForms</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#application"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#configuration-build">
+    <skos:prefLabel xml:lang="en">Software configuration and build</skos:prefLabel>
+    <skos:example xml:lang="en">Maven POM, Ant build files</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#application"/>
+  </skos:Concept>
+
+</rdf:RDF>

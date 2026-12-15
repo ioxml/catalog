@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xml" kind="specification" xml:lang="en">
+  <name>XML</name>
+  <alternateName>Extensible Markup Language</alternateName>
+  <description>The markup language itself: a simple, text-based syntax for structured documents and data, derived from SGML. XML 1.0 (fifth edition 2008) underlies every other entry in this catalogue.</description>
+  <url>https://www.w3.org/XML/</url>
+  <documentation>https://www.w3.org/TR/xml/</documentation>
+  <publisher><organization><name>W3C</name></organization></publisher>
+  <datePublished>1998</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#syntax-data-model</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xml-namespaces</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xml-infoset</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  IOXML Catalog — record schema (RELAX NG)
+
+  The catalogue's records use the markup-registry format of Emmanuel Chateau-Dutier
+  (vendor/markup-registry, included unchanged): one resource per file in records/,
+  in the namespace urn:markup-registry.
+
+  ADDED BY THE IOXML CATALOG: three elements the format does not have, defined below in
+  the format's own namespace. In each record they follow a comment saying so.
+    lifecycle   dormant or at risk (completes status, whose ADMS values have neither)
+    statusNote  why an application is dormant, at risk, deprecated or withdrawn
+    xmlRole     whether XML is the main format of the application or one of several
+  The exports to CodeMeta and DCAT-AP leave them out.
+
+  Rules that a grammar cannot express (theme vocabularies, links between records,
+  file names) are in ioxml-catalog.sch.
+-->
+<grammar xmlns="http://relaxng.org/ns/structure/1.0"
+         xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0"
+         ns="urn:markup-registry"
+         datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+
+  <include href="../vendor/markup-registry/schemas/registry/registry.rng"/>
+
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format -->
+  <define name="resourceProps" combine="interleave">
+    <optional>
+      <element name="lifecycle">
+        <a:documentation>Stewardship state the ADMS status values do not cover (vocab/status.rdf). Without it, an application is active, or superseded when its status is Deprecated or Withdrawn. CodeMeta: none. DCAT: none.</a:documentation>
+        <choice>
+          <value>dormant</value>
+          <a:documentation>No longer maintained, but still in use or of reference value.</a:documentation>
+          <value>at-risk</value>
+          <a:documentation>Still in use, but its maintenance, hosting or documentation is uncertain.</a:documentation>
+        </choice>
+      </element>
+    </optional>
+    <optional>
+      <element name="statusNote">
+        <a:documentation>Why the application is dormant, at risk, deprecated or withdrawn, and where its archives or successors are. CodeMeta: none. DCAT: none.</a:documentation>
+        <ref name="langLiteral"/>
+      </element>
+    </optional>
+    <optional>
+      <element name="xmlRole">
+        <a:documentation>Whether XML is the main format of the application, or one serialization among others (JSON, CSV…). Required on every record (ioxml-catalog.sch), optional on a resource nested in another. CodeMeta: none. DCAT: none.</a:documentation>
+        <choice>
+          <value>primary</value>
+          <a:documentation>XML is the main format.</a:documentation>
+          <value>oneOfSeveral</value>
+          <a:documentation>XML is one of several formats.</a:documentation>
+        </choice>
+      </element>
+    </optional>
+  </define>
+
+</grammar>

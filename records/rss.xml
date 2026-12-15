@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/rss" kind="markupLanguage" xml:lang="en">
+  <name>RSS</name>
+  <alternateName>Really Simple Syndication</alternateName>
+  <assetType>Schema</assetType>
+  <description>Really Simple Syndication: the web feed format used by blogs, news sites and podcasts to publish their updates. This catalogue publishes an RSS 2.0 feed of its entries.</description>
+  <url>https://www.rssboard.org/</url>
+  <documentation>https://www.rssboard.org/rss-specification</documentation>
+  <publisher><organization><name>RSS Advisory Board</name></organization></publisher>
+  <datePublished>2002</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#syndication</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept17067</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/atom</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

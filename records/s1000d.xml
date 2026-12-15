@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/s1000d" kind="markupLanguage" xml:lang="en">
+  <name>S1000D</name>
+  <alternateName>International specification for technical publications</alternateName>
+  <assetType>Schema</assetType>
+  <description>An international specification for producing and managing technical publications for complex equipment (originally aircraft, now also land and sea systems), built from reusable data modules held in a common source database.</description>
+  <url>https://www.s1000d.org/</url>
+  <publisher><organization><name>ASD</name></organization></publisher>
+  <publisher><organization><name>AIA</name></organization></publisher>
+  <publisher><organization><name>ATA</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#aero-tech-docs</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept1572</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept4764</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

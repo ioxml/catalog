@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/iwxxm" kind="markupLanguage" xml:lang="en">
+  <name>IWXXM</name>
+  <alternateName>ICAO Meteorological Information Exchange Model</alternateName>
+  <assetType>Schema</assetType>
+  <description>ICAO Meteorological Information Exchange Model: the XML format for aviation weather reports and forecasts (METAR, TAF, SIGMET) exchanged internationally. Developed with the World Meteorological Organization.</description>
+  <url>https://community.wmo.int/en/activity-areas/wis/iwxxm</url>
+  <publisher><organization><name>ICAO</name></organization></publisher>
+  <publisher><organization><name>WMO</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#air-traffic</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept185</theme>
+  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/gml</conformsTo>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/aixm</relatedLink>
+  <distribution>
+    <name>Source repository</name>
+    <accessUrl>https://github.com/wmo-im/iwxxm</accessUrl>
+  </distribution>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

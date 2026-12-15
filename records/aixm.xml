@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/aixm" kind="markupLanguage" xml:lang="en">
+  <name>AIXM</name>
+  <alternateName>Aeronautical Information Exchange Model</alternateName>
+  <assetType>Schema</assetType>
+  <description>Aeronautical Information Exchange Model: the model for aeronautical information (airports, runways, airspace, navigation aids, routes, NOTAMs), with an XML encoding based on GML. Developed by EUROCONTROL and the FAA.</description>
+  <url>https://www.aixm.aero/</url>
+  <publisher><organization><name>EUROCONTROL</name></organization></publisher>
+  <publisher><organization><name>FAA</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#spatial-3d</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#air-traffic</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept1959</theme>
+  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/gml</conformsTo>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/fixm</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/iwxxm</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

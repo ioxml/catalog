@@ -1,0 +1,3 @@
+[submodule "vendor/markup-registry"]
+	path = vendor/markup-registry
+	url = https://github.com/emchateau/markup-registry

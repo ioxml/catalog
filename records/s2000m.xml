@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/s2000m" kind="markupLanguage" xml:lang="en">
+  <name>S2000M</name>
+  <assetType>Schema</assetType>
+  <description>The international specification for material management in aerospace and defence: provisioning, procurement, invoicing and repair, with XML messages.</description>
+  <url>https://www.s2000m.org/</url>
+  <publisher><organization><name>ASD</name></organization></publisher>
+  <publisher><organization><name>AIA</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#aero-tech-docs</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#logistics</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept1572</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/s1000d</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

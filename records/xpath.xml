@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xpath" kind="specification" xml:lang="en">
+  <name>XPath</name>
+  <alternateName>XML Path Language</alternateName>
+  <description>XML Path Language: the expression language for selecting nodes and computing values in XML documents. XSLT, XQuery, Schematron and XForms all use it; version 3.1 (2017) adds maps, arrays and JSON.</description>
+  <documentation>https://www.w3.org/TR/xpath-31/</documentation>
+  <publisher><organization><name>W3C</name></organization></publisher>
+  <datePublished>1999</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#addressing-linking</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#querying</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

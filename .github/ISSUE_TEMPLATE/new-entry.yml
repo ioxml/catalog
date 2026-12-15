@@ -1,0 +1,98 @@
+name: Suggest an application
+description: Propose an XML application (standard, language, software, library, project) for the IOXML Catalog. A curator reviews every suggestion.
+title: "New entry: "
+labels: ["catalog-entry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing! Fill in what you know; curators will complete the rest.
+        Prefer a friendlier form? Use the [website form](https://jeanpaoli.github.io/ioxml-catalog/contribute.html).
+  - type: input
+    id: title
+    attributes: { label: "Name", placeholder: "e.g. MusicXML, Saxon" }
+    validations: { required: true }
+  - type: input
+    id: alternative
+    attributes: { label: "Full name", placeholder: "e.g. Music Extensible Markup Language" }
+  - type: textarea
+    id: description
+    attributes: { label: "What is it for?", description: "Two or three sentences." }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      description: Kinds of the markup-registry format, the format of the catalogue's records.
+      options:
+        - Markup language
+        - Specification
+        - Software application
+        - Software library or component
+        - Web application
+        - Web API
+        - Other (explain below)
+    validations: { required: true }
+  - type: dropdown
+    id: asset-type
+    attributes:
+      label: Asset type (ADMS)
+      description: Optional. An XML vocabulary is usually a Schema.
+      options:
+        - Schema
+        - Ontology
+        - Domain model
+        - Syntax encoding scheme
+        - Taxonomy
+        - Thesaurus
+        - Code list
+        - Service description
+        - None
+  - type: input
+    id: publisher
+    attributes: { label: "Maintained by", placeholder: "e.g. W3C; ISO" }
+    validations: { required: true }
+  - type: input
+    id: standard
+    attributes: { label: "Formal standard", placeholder: "e.g. ISO 17469-1" }
+  - type: input
+    id: homepage
+    attributes: { label: "Website", placeholder: "https://" }
+  - type: input
+    id: specification
+    attributes: { label: "Specification", placeholder: "https://" }
+  - type: dropdown
+    id: group
+    attributes:
+      label: Main function family
+      options:
+        - Foundations
+        - XML and AI
+        - Description
+        - Content representation
+        - Processing
+        - Delivery and management
+        - Application support
+    validations: { required: true }
+  - type: input
+    id: domain
+    attributes: { label: "Field of use", placeholder: "e.g. Health, Aeronautic, Libraries" }
+  - type: checkboxes
+    id: pathways
+    attributes:
+      label: Pathways
+      options:
+        - label: Minimal computing and low tech
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options: [Active, Dormant, At risk, Superseded]
+  - type: dropdown
+    id: xml-role
+    attributes:
+      label: Is XML its main format?
+      options: ["Yes, XML is the main format", "XML is one of several formats"]
+  - type: textarea
+    id: notes
+    attributes: { label: "Anything else curators should know?" }

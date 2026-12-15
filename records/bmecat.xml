@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/bmecat" kind="markupLanguage" xml:lang="en">
+  <name>BMEcat</name>
+  <assetType>Schema</assetType>
+  <description>An XML standard for electronic product catalogues, used by suppliers to send product data to the e-procurement systems of their customers. Developed in Germany.</description>
+  <url>https://www.bme.de/initiativen/bmecat/</url>
+  <publisher><organization><name>BME</name></organization></publisher>
+  <datePublished>1999</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#product-catalogs</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept5657</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/eclass</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

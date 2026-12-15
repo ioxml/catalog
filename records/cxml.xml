@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/cxml" kind="markupLanguage" xml:lang="en">
+  <name>cXML</name>
+  <alternateName>commerce eXtensible Markup Language</alternateName>
+  <assetType>Schema</assetType>
+  <description>commerce eXtensible Markup Language: a protocol for procurement documents (catalogues, punchout, purchase orders, invoices) between buyers and suppliers. Created by Ariba and used by e-procurement networks.</description>
+  <url>https://cxml.org/</url>
+  <publisher><organization><name>SAP Ariba</name></organization></publisher>
+  <datePublished>1999</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#protocols-web-services</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#b2b</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#e-invoicing</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept5657</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/tbx" kind="markupLanguage" xml:lang="en">
+  <name>TBX</name>
+  <alternateName>TermBase eXchange</alternateName>
+  <assetType>Schema</assetType>
+  <description>TermBase eXchange: the ISO standard for exchanging terminology databases, with concepts, terms in several languages, definitions and usage notes.</description>
+  <identifier schemaAgency="ISO">ISO 30042</identifier>
+  <url>https://www.tbxinfo.net/</url>
+  <publisher><organization><name>ISO/TC 37</name></organization></publisher>
+  <publisher><organization><name>LTAC Global</name></organization></publisher>
+  <datePublished>2008</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#multilingual-terminology</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#terminology-translation</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept7984</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/tmx</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

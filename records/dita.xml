@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/dita" kind="markupLanguage" xml:lang="en">
+  <name>DITA</name>
+  <assetType>Schema</assetType>
+  <description>Darwin Information Typing Architecture: a topic-based model for authoring, reusing and publishing technical content, originally developed at IBM. Specialization lets organizations extend it without breaking their tools.</description>
+  <url>https://www.oasis-open.org/committees/dita/</url>
+  <publisher><organization><name>OASIS DITA Technical Committee</name></organization></publisher>
+  <datePublished>2005</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#technical-documentation</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept4764</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

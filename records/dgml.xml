@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/dgml" kind="markupLanguage" xml:lang="en">
+  <name>DGML</name>
+  <alternateName>Document Graph Markup Language</alternateName>
+  <assetType>Schema</assetType>
+  <description>A semantic XML representation of business documents for the age of document AI. Its tags say what each element is in the document's domain (a contract clause, an invoice line item, a policy definition) rather than how it looked on the page, and documents of the same kind share the same vocabulary, so a whole corpus can be queried and reasoned over. DGML keeps document order while expressing relationships as a graph, and any element subtree can be hashed and anchored independently to prove its origin.</description>
+  <url>https://dgml.io/</url>
+  <documentation>https://github.com/dgml-io/dgml-spec</documentation>
+  <publisher><organization><name>DGML open initiative (Docugami and Inveniam)</name></organization></publisher>
+  <license>https://spdx.org/licenses/Apache-2.0</license>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#ai-document-representation</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#commerce</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#law-government</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept523</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/doclang</relatedLink>
+  <distribution>
+    <name>Source repository</name>
+    <accessUrl>https://github.com/dgml-io/dgml</accessUrl>
+  </distribution>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

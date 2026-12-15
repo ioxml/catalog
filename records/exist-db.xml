@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db" kind="application software" xml:lang="en">
+  <name>eXist-db</name>
+  <description>An open-source native XML database and application platform: documents are stored, indexed and queried with XQuery, and whole web applications can be written in XQuery, XSLT and XForms. Widely used in digital humanities projects.</description>
+  <url>https://exist-db.org/</url>
+  <publisher><organization><name>eXist-db community</name></organization></publisher>
+  <license>https://spdx.org/licenses/LGPL-2.1-only</license>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#querying</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#scholarly-edition</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept6081</theme>
+  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</relatedLink>
+  <software>
+    <codeRepository>https://github.com/eXist-db/exist</codeRepository>
+  </software>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

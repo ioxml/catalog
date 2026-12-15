@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Site-wide settings read by the XSLT build. Change base-url and repository
+     if the catalogue moves (for example to an IOXML organization). -->
+<config>
+  <title>IOXML Catalog</title>
+  <tagline>A curated directory of XML applications, across every field.</tagline>
+  <base-url>https://jeanpaoli.github.io/ioxml-catalog/</base-url>
+  <repository>jeanpaoli/ioxml-catalog</repository>
+</config>

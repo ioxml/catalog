@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IOXML Catalog — lifecycle status of a catalogued XML application (SKOS).
+     Supports goal 2 of the project: following the lifecycle of each application. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+         xmlns:dcterms="http://purl.org/dc/terms/"
+         xml:base="https://jeanpaoli.github.io/ioxml-catalog/vocab/status">
+  <skos:ConceptScheme rdf:about="">
+    <dcterms:title xml:lang="en">IOXML lifecycle status</dcterms:title>
+    <skos:hasTopConcept rdf:resource="#active"/>
+    <skos:hasTopConcept rdf:resource="#dormant"/>
+    <skos:hasTopConcept rdf:resource="#at-risk"/>
+    <skos:hasTopConcept rdf:resource="#superseded"/>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="#active">
+    <skos:prefLabel xml:lang="en">Active</skos:prefLabel>
+    <skos:definition xml:lang="en">Maintained by an identifiable body and in current use.</skos:definition>
+    <skos:topConceptOf rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#dormant">
+    <skos:prefLabel xml:lang="en">Dormant</skos:prefLabel>
+    <skos:definition xml:lang="en">Still useful and in use, but no longer actively maintained. A candidate for revival or stewardship.</skos:definition>
+    <skos:topConceptOf rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#at-risk">
+    <skos:prefLabel xml:lang="en">At risk</skos:prefLabel>
+    <skos:definition xml:lang="en">Formally alive, but losing ground or maintainers; its resources may become hard to find.</skos:definition>
+    <skos:topConceptOf rdf:resource=""/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#superseded">
+    <skos:prefLabel xml:lang="en">Superseded</skos:prefLabel>
+    <skos:definition xml:lang="en">Replaced by another format. Kept in the catalogue so users can be redirected and archives located.</skos:definition>
+    <skos:topConceptOf rdf:resource=""/>
+  </skos:Concept>
+</rdf:RDF>

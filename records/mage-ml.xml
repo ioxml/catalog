@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/mage-ml" kind="markupLanguage" xml:lang="en">
+  <name>MAGE-ML</name>
+  <alternateName>MicroArray Gene Expression Markup Language</alternateName>
+  <assetType>Schema</assetType>
+  <description>MicroArray Gene Expression Markup Language: an XML format for exchanging data from microarray experiments, developed by the MGED Society in the early 2000s.</description>
+  <publisher><organization><name>MGED Society</name></organization></publisher>
+  <status>Deprecated</status>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#biology</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept219</theme>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <statusNote>Superseded in practice: replaced by MAGE-TAB, a simpler tab-delimited format. Proposed in the project document as an early test case for workplan step 3: locating archived schemas and documentation.</statusNote>
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

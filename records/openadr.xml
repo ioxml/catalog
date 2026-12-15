@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/openadr" kind="markupLanguage" xml:lang="en">
+  <name>OpenADR</name>
+  <alternateName>Open Automated Demand Response</alternateName>
+  <assetType>Schema</assetType>
+  <description>Open Automated Demand Response: utilities send price and grid signals to buildings and devices, which adjust their electricity use. Version 2.0 uses XML messages; version 3.0 uses JSON.</description>
+  <identifier schemaAgency="IEC">IEC 62746-10-1</identifier>
+  <url>https://www.openadr.org/</url>
+  <publisher><organization><name>OpenADR Alliance</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#protocols-web-services</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#energy-utilities</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept9508</theme>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>oneOfSeveral</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

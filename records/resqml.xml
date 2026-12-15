@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/resqml" kind="markupLanguage" xml:lang="en">
+  <name>RESQML</name>
+  <assetType>Schema</assetType>
+  <description>The Energistics standard for reservoir models: geological structures, grids and properties exchanged between subsurface modelling applications. XML carries the model, HDF5 the large arrays.</description>
+  <url>https://www.energistics.org/resqml-data-standards</url>
+  <publisher><organization><name>Energistics</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#spatial-3d</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#oil-gas</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept11249</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/witsml</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/prodml</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>oneOfSeveral</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

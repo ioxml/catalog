@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xlink" kind="specification" xml:lang="en">
+  <name>XLink</name>
+  <alternateName>XML Linking Language</alternateName>
+  <assetType>SyntaxEncodingScheme</assetType>
+  <description>XML Linking Language: attributes for links in XML documents, from simple hyperlinks to extended links between several resources. GML, XBRL and METS use it.</description>
+  <documentation>https://www.w3.org/TR/xlink11/</documentation>
+  <publisher><organization><name>W3C</name></organization></publisher>
+  <datePublished>2001</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#addressing-linking</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xpointer</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

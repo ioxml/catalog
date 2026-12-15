@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/svg" kind="markupLanguage" xml:lang="en">
+  <name>SVG</name>
+  <alternateName>Scalable Vector Graphics</alternateName>
+  <assetType>Schema</assetType>
+  <description>Scalable Vector Graphics: an XML language for two-dimensional vector graphics, supported natively by every web browser. Used everywhere from icons and maps to data visualizations, including this site's logo.</description>
+  <url>https://www.w3.org/Graphics/SVG/</url>
+  <documentation>https://www.w3.org/TR/SVG2/</documentation>
+  <publisher><organization><name>W3C</name></organization></publisher>
+  <datePublished>2001</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#graphics-math</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#presentation</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#graphics</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept523</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/mathml</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

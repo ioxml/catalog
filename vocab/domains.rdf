@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IOXML Catalog — subject domains (SKOS). Source: IOXML Catalog project document, section 'Subject domains'. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+         xmlns:dcterms="http://purl.org/dc/terms/"
+         xml:base="https://jeanpaoli.github.io/ioxml-catalog/vocab/domains">
+  <skos:ConceptScheme rdf:about="">
+    <dcterms:title xml:lang="en">IOXML subject domains</dcterms:title>
+    <dcterms:description xml:lang="en">Application domains of XML vocabularies. Complements the UNESCO Thesaurus used for subject indexing.</dcterms:description>
+    <skos:hasTopConcept rdf:resource="#art-culture"/>
+    <skos:hasTopConcept rdf:resource="#media"/>
+    <skos:hasTopConcept rdf:resource="#web-publishing"/>
+    <skos:hasTopConcept rdf:resource="#knowledge-data"/>
+    <skos:hasTopConcept rdf:resource="#industry"/>
+    <skos:hasTopConcept rdf:resource="#commerce"/>
+    <skos:hasTopConcept rdf:resource="#aeronautic"/>
+    <skos:hasTopConcept rdf:resource="#health"/>
+    <skos:hasTopConcept rdf:resource="#biology"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="#art-culture">
+    <skos:prefLabel xml:lang="en">Art and Culture</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#archives"/>
+    <skos:narrower rdf:resource="#libraries"/>
+    <skos:narrower rdf:resource="#museums"/>
+    <skos:narrower rdf:resource="#digitization-ocr"/>
+    <skos:narrower rdf:resource="#preservation-harvesting"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#archives">
+    <skos:prefLabel xml:lang="en">Archives</skos:prefLabel>
+    <skos:example xml:lang="en">EAD, EAC-CPF, EAG, SEDA</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#art-culture"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#libraries">
+    <skos:prefLabel xml:lang="en">Libraries</skos:prefLabel>
+    <skos:example xml:lang="en">MARCXML, MODS, MADS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#art-culture"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#museums">
+    <skos:prefLabel xml:lang="en">Museum and visual resources</skos:prefLabel>
+    <skos:example xml:lang="en">LIDO, VRA Core</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#art-culture"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#digitization-ocr">
+    <skos:prefLabel xml:lang="en">Digitization, OCR and HTR</skos:prefLabel>
+    <skos:example xml:lang="en">PAGE XML, ALTO, MIX</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#art-culture"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#preservation-harvesting">
+    <skos:prefLabel xml:lang="en">Preservation and harvesting</skos:prefLabel>
+    <skos:example xml:lang="en">OAI-PMH, OAI-ORE, METS, PREMIS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#art-culture"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#media">
+    <skos:prefLabel xml:lang="en">Media and representation</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#graphics"/>
+    <skos:narrower rdf:resource="#music"/>
+    <skos:narrower rdf:resource="#audiovisual"/>
+    <skos:narrower rdf:resource="#geospatial"/>
+    <skos:narrower rdf:resource="#architecture-3d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#graphics">
+    <skos:prefLabel xml:lang="en">Graphics</skos:prefLabel>
+    <skos:example xml:lang="en">SVG, MathML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#media"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#music">
+    <skos:prefLabel xml:lang="en">Music</skos:prefLabel>
+    <skos:example xml:lang="en">MEI, MusicXML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#media"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#audiovisual">
+    <skos:prefLabel xml:lang="en">Audiovisual media</skos:prefLabel>
+    <skos:example xml:lang="en">SMIL, TTML, EBUCore, RSS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#media"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#geospatial">
+    <skos:prefLabel xml:lang="en">Geospatial data</skos:prefLabel>
+    <skos:example xml:lang="en">GML, KML, CityGML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#media"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#architecture-3d">
+    <skos:prefLabel xml:lang="en">Architecture, construction and 3D</skos:prefLabel>
+    <skos:example xml:lang="en">ifcXML, gbXML, LandXML, X3D, COLLADA</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#media"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#web-publishing">
+    <skos:prefLabel xml:lang="en">Web and publishing</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#scholarly-edition"/>
+    <skos:narrower rdf:resource="#technical-documentation"/>
+    <skos:narrower rdf:resource="#general-publishing"/>
+    <skos:narrower rdf:resource="#law-government"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#scholarly-edition">
+    <skos:prefLabel xml:lang="en">Scholarly edition and text encoding</skos:prefLabel>
+    <skos:example xml:lang="en">XML-TEI</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#web-publishing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#technical-documentation">
+    <skos:prefLabel xml:lang="en">Technical documentation</skos:prefLabel>
+    <skos:example xml:lang="en">DocBook, DITA</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#web-publishing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#general-publishing">
+    <skos:prefLabel xml:lang="en">General publishing</skos:prefLabel>
+    <skos:example xml:lang="en">JATS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#web-publishing"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#law-government">
+    <skos:prefLabel xml:lang="en">Law, government</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#web-publishing"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#knowledge-data">
+    <skos:prefLabel xml:lang="en">Knowledge representation and data</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#semantic-web"/>
+    <skos:narrower rdf:resource="#terminology-translation"/>
+    <skos:narrower rdf:resource="#generic-metadata"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#semantic-web">
+    <skos:prefLabel xml:lang="en">Semantic web and controlled vocabularies</skos:prefLabel>
+    <skos:example xml:lang="en">RDF/XML, OWL/XML, SKOS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#knowledge-data"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#terminology-translation">
+    <skos:prefLabel xml:lang="en">Terminology and translation</skos:prefLabel>
+    <skos:example xml:lang="en">TBX, TMX, XLIFF</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#knowledge-data"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#generic-metadata">
+    <skos:prefLabel xml:lang="en">Generic metadata</skos:prefLabel>
+    <skos:example xml:lang="en">Dublin Core, DataCite, DDI</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#knowledge-data"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#industry">
+    <skos:prefLabel xml:lang="en">Industry</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#industrial-automation"/>
+    <skos:narrower rdf:resource="#digital-twins"/>
+    <skos:narrower rdf:resource="#product-engineering"/>
+    <skos:narrower rdf:resource="#energy-utilities"/>
+    <skos:narrower rdf:resource="#oil-gas"/>
+    <skos:narrower rdf:resource="#automotive"/>
+    <skos:narrower rdf:resource="#chemicals-materials"/>
+    <skos:narrower rdf:resource="#logistics"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#industrial-automation">
+    <skos:prefLabel xml:lang="en">Industrial automation and control</skos:prefLabel>
+    <skos:example xml:lang="en">AutomationML (IEC 62714), OPC UA NodeSet XML, PLCopen XML, B2MML, MTConnect</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#digital-twins">
+    <skos:prefLabel xml:lang="en">Industry 4.0 and digital twins</skos:prefLabel>
+    <skos:example xml:lang="en">Asset Administration Shell (IEC 63278)</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#product-engineering">
+    <skos:prefLabel xml:lang="en">Product data, engineering and quality</skos:prefLabel>
+    <skos:example xml:lang="en">STEP-XML (ISO 10303-28), QIF, ECLASS XML, ISO 15926</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#energy-utilities">
+    <skos:prefLabel xml:lang="en">Energy and utilities</skos:prefLabel>
+    <skos:example xml:lang="en">IEC 61850 SCL, IEC CIM / CGMES, OpenADR</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#oil-gas">
+    <skos:prefLabel xml:lang="en">Oil and gas</skos:prefLabel>
+    <skos:example xml:lang="en">WITSML, PRODML, RESQML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#automotive">
+    <skos:prefLabel xml:lang="en">Automotive</skos:prefLabel>
+    <skos:example xml:lang="en">AUTOSAR ARXML, ASAM ODX, ASAM OpenDRIVE, FIBEX</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#chemicals-materials">
+    <skos:prefLabel xml:lang="en">Chemicals and materials</skos:prefLabel>
+    <skos:example xml:lang="en">CML, ThermoML, MatML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#logistics">
+    <skos:prefLabel xml:lang="en">Logistics and traceability</skos:prefLabel>
+    <skos:example xml:lang="en">GS1 EPCIS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#industry"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#commerce">
+    <skos:prefLabel xml:lang="en">Commerce</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#b2b"/>
+    <skos:narrower rdf:resource="#e-invoicing"/>
+    <skos:narrower rdf:resource="#financial-reporting"/>
+    <skos:narrower rdf:resource="#product-catalogs"/>
+    <skos:narrower rdf:resource="#tax-audit"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#b2b">
+    <skos:prefLabel xml:lang="en">B2B e-business frameworks</skos:prefLabel>
+    <skos:example xml:lang="en">ebXML (ISO 15000), RosettaNet, cXML, OAGIS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#commerce"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#e-invoicing">
+    <skos:prefLabel xml:lang="en">E-invoicing and procurement</skos:prefLabel>
+    <skos:example xml:lang="en">UBL, UN/CEFACT CII, Peppol BIS, Factur-X / ZUGFeRD</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#commerce"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#financial-reporting">
+    <skos:prefLabel xml:lang="en">Financial messaging and reporting</skos:prefLabel>
+    <skos:example xml:lang="en">ISO 20022, XBRL, FIXML, FpML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#commerce"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#product-catalogs">
+    <skos:prefLabel xml:lang="en">Product catalogs and supply chain</skos:prefLabel>
+    <skos:example xml:lang="en">BMEcat, GS1 XML, ONIX for Books</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#commerce"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#tax-audit">
+    <skos:prefLabel xml:lang="en">Tax and audit</skos:prefLabel>
+    <skos:example xml:lang="en">OECD SAF-T</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#commerce"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#aeronautic">
+    <skos:prefLabel xml:lang="en">Aeronautic</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#aero-tech-docs"/>
+    <skos:narrower rdf:resource="#flight-operations"/>
+    <skos:narrower rdf:resource="#air-traffic"/>
+    <skos:narrower rdf:resource="#airline-distribution"/>
+    <skos:narrower rdf:resource="#space-systems"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#aero-tech-docs">
+    <skos:prefLabel xml:lang="en">Technical documentation and maintenance</skos:prefLabel>
+    <skos:example xml:lang="en">S1000D, ATA iSpec 2200, S2000M</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#aeronautic"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#flight-operations">
+    <skos:prefLabel xml:lang="en">Flight operations</skos:prefLabel>
+    <skos:example xml:lang="en">ATA Spec 2300</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#aeronautic"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#air-traffic">
+    <skos:prefLabel xml:lang="en">Air traffic and aeronautical information</skos:prefLabel>
+    <skos:example xml:lang="en">AIXM, FIXM, IWXXM</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#aeronautic"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#airline-distribution">
+    <skos:prefLabel xml:lang="en">Airline distribution and travel</skos:prefLabel>
+    <skos:example xml:lang="en">IATA NDC, OpenTravel</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#aeronautic"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#space-systems">
+    <skos:prefLabel xml:lang="en">Space systems</skos:prefLabel>
+    <skos:example xml:lang="en">CCSDS XTCE, CCSDS NDM/XML, XFDU</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#aeronautic"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#health">
+    <skos:prefLabel xml:lang="en">Health</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#clinical-documents"/>
+    <skos:narrower rdf:resource="#health-exchange"/>
+    <skos:narrower rdf:resource="#medical-imaging"/>
+    <skos:narrower rdf:resource="#clinical-research"/>
+    <skos:narrower rdf:resource="#health-classifications"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#clinical-documents">
+    <skos:prefLabel xml:lang="en">Clinical documents and messaging</skos:prefLabel>
+    <skos:example xml:lang="en">HL7 CDA / C-CDA, HL7 v3, HL7 FHIR (XML)</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#health"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#health-exchange">
+    <skos:prefLabel xml:lang="en">Health information exchange</skos:prefLabel>
+    <skos:example xml:lang="en">IHE XDS</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#health"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#medical-imaging">
+    <skos:prefLabel xml:lang="en">Medical imaging</skos:prefLabel>
+    <skos:example xml:lang="en">DICOM Native XML, DICOM SR</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#health"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#clinical-research">
+    <skos:prefLabel xml:lang="en">Clinical research and regulatory submission</skos:prefLabel>
+    <skos:example xml:lang="en">CDISC ODM-XML, Define-XML, HL7 SPL, ICH eCTD</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#health"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#health-classifications">
+    <skos:prefLabel xml:lang="en">Classifications and terminologies</skos:prefLabel>
+    <skos:example xml:lang="en">ClaML (ISO 13120)</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#health"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="#biology">
+    <skos:prefLabel xml:lang="en">Biology</skos:prefLabel>
+    <skos:inScheme rdf:resource=""/>
+    <skos:topConceptOf rdf:resource=""/>
+    <skos:narrower rdf:resource="#systems-biology"/>
+    <skos:narrower rdf:resource="#proteomics"/>
+    <skos:narrower rdf:resource="#sequences-structures"/>
+    <skos:narrower rdf:resource="#phylogenetics"/>
+    <skos:narrower rdf:resource="#biodiversity"/>
+    <skos:narrower rdf:resource="#laboratory-data"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#systems-biology">
+    <skos:prefLabel xml:lang="en">Systems biology and modeling</skos:prefLabel>
+    <skos:example xml:lang="en">SBML, CellML, SBGN-ML, SED-ML, BioPAX</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#biology"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#proteomics">
+    <skos:prefLabel xml:lang="en">Proteomics and mass spectrometry</skos:prefLabel>
+    <skos:example xml:lang="en">mzML, mzIdentML, PSI-MI XML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#biology"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#sequences-structures">
+    <skos:prefLabel xml:lang="en">Sequences and structures</skos:prefLabel>
+    <skos:example xml:lang="en">INSDSeq XML, UniProt XML, PDBML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#biology"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#phylogenetics">
+    <skos:prefLabel xml:lang="en">Phylogenetics</skos:prefLabel>
+    <skos:example xml:lang="en">phyloXML, NeXML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#biology"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#biodiversity">
+    <skos:prefLabel xml:lang="en">Biodiversity and ecology</skos:prefLabel>
+    <skos:example xml:lang="en">Darwin Core, ABCD, EML</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#biology"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="#laboratory-data">
+    <skos:prefLabel xml:lang="en">Laboratory data</skos:prefLabel>
+    <skos:example xml:lang="en">AnIML (ASTM)</skos:example>
+    <skos:inScheme rdf:resource=""/>
+    <skos:broader rdf:resource="#biology"/>
+  </skos:Concept>
+</rdf:RDF>

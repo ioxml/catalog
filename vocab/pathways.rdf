@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IOXML Catalog — pathways (SKOS): cross-cutting routes into the catalogue for different audiences. -->
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+         xmlns:dcterms="http://purl.org/dc/terms/"
+         xml:base="https://jeanpaoli.github.io/ioxml-catalog/vocab/pathways">
+  <skos:ConceptScheme rdf:about="">
+    <dcterms:title xml:lang="en">IOXML pathways</dcterms:title>
+    <dcterms:description xml:lang="en">Differentiated pathways through the catalogue, cutting across domains, as proposed in the project document.</dcterms:description>
+    <skos:hasTopConcept rdf:resource="#minimal-computing"/>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="#minimal-computing">
+    <skos:prefLabel xml:lang="en">Minimal computing and low tech</skos:prefLabel>
+    <skos:definition xml:lang="en">XML applications that work with few resources: static sites, no servers, long-lived plain files.</skos:definition>
+    <skos:topConceptOf rdf:resource=""/>
+  </skos:Concept>
+</rdf:RDF>

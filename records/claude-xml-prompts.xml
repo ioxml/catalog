@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/claude-xml-prompts" kind="specification" xml:lang="en">
+  <name>XML tags in Claude prompts</name>
+  <alternateName>Structure prompts with XML tags</alternateName>
+  <description>Anthropic's guidance for prompting Claude models: wrap each kind of content in a prompt (instructions, context, examples, variable inputs) in its own XML tag, such as &lt;instructions&gt;, &lt;context&gt; or &lt;input&gt;, so the model parses it without ambiguity. Tag names should be consistent and descriptive, and tags nest when content has a hierarchy: several &lt;document index="n"&gt; elements inside &lt;documents&gt;, each with &lt;source&gt; and &lt;document_content&gt;. Claude can also be asked to put its answer inside XML tags.</description>
+  <url>https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#structure-prompts-with-xml-tags</url>
+  <publisher><organization><name>Anthropic</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#ai-prompt-structure</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept3052</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dgml</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/doclang</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xsd" kind="specification" xml:lang="en">
+  <name>XML Schema</name>
+  <alternateName>XSD</alternateName>
+  <description>The W3C schema language for XML: it defines the structure of documents and a library of datatypes (dates, decimals, identifiers) that XPath, XQuery and XSLT also use. Version 1.1 (2012) adds assertions.</description>
+  <url>https://www.w3.org/XML/Schema</url>
+  <documentation>https://www.w3.org/TR/xmlschema11-1/</documentation>
+  <publisher><organization><name>W3C</name></organization></publisher>
+  <datePublished>2001</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#modeling-validation</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

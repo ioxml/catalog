@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The goals, workplan and progress of the IOXML Catalog, in StratML (ISO 17469-1),
+  Part 2: performance plans and reports.
+
+  The build validates this file against the StratML schema, fills in the indicators
+  whose Identifier ends in "-count" from the records, and generates the About page from it:
+  goals (Vision, Mission), audience (Stakeholder), workplan and progress (Goal, Objective)
+  and principles (Value).
+  Status values used in ActualResult/Descriptor: Done, In progress, Planned, Open question.
+-->
+<PerformancePlanOrReport xmlns="urn:ISO:std:iso:17469:tech:xsd:PerformancePlanOrReport" Type="Performance_Plan">
+  <Name>IOXML Catalog: goals and workplan</Name>
+  <Description>Goals, objectives and progress of the XML Standards and Tools Registry project. The IOXML Catalog is the prototype for step 1 of the workplan.</Description>
+  <StrategicPlanCore>
+    <Organization>
+      <Name>IOXML Outreach and Activity Committee</Name>
+      <Description>Committee of the IOXML community initiative, which started the XML Standards and Tools Registry project.</Description>
+      <Stakeholder StakeholderTypeType="Generic_Group">
+        <Name>XML users</Name>
+        <Description>People who use XML technologies in their work.</Description>
+        <Role><Name>Readers</Name><RoleType>Beneficiary</RoleType></Role>
+      </Stakeholder>
+      <Stakeholder StakeholderTypeType="Generic_Group">
+        <Name>The wider technical community</Name>
+        <Description>Because XML technologies are used in so many contexts, the catalogue offers differentiated pathways (AI, minimal computing and low tech, and others) and learning paths that make these technologies easier to adopt.</Description>
+        <Role><Name>New audiences</Name><RoleType>Beneficiary</RoleType></Role>
+      </Stakeholder>
+      <Stakeholder StakeholderTypeType="Generic_Group">
+        <Name>Contributors</Name>
+        <Description>Anyone who suggests an application through the website.</Description>
+        <Role><Name>Suggest entries</Name><RoleType>Performer</RoleType></Role>
+      </Stakeholder>
+      <Stakeholder StakeholderTypeType="Generic_Group">
+        <Name>Curators</Name>
+        <Description>Review suggested entries, check the facts and refine the classification before publication.</Description>
+        <Role><Name>Validate entries</Name><RoleType>Performer</RoleType></Role>
+      </Stakeholder>
+      <Stakeholder StakeholderTypeType="Generic_Group">
+        <Name>Maintainers of XML applications</Name>
+        <Description>The people in charge of the standards and tools in the catalogue, including dormant projects that need new stewards.</Description>
+        <Role><Name>Listed projects</Name><RoleType>Beneficiary</RoleType></Role>
+      </Stakeholder>
+    </Organization>
+    <Vision>
+      <Description>One place to find XML applications in every field: what they do, where they are used and who maintains them.</Description>
+      <Identifier>vision</Identifier>
+    </Vision>
+    <Mission>
+      <Description>The directory brings together XML applications from every field, and describes what each one does, where it is used and who maintains it. It also records where each application stands in its lifecycle. For dormant or superseded projects, it points users to archived resources and successors, and helps organise their transfer and stewardship. This work could eventually lead to a stewardship strategy taken on by an international XML organisation.</Description>
+      <Identifier>mission</Identifier>
+    </Mission>
+    <Value>
+      <Name>Built with XML technologies</Name>
+      <Description>The best way to demonstrate the value of XML technologies is to use them: the directory itself is built with XML technologies only.</Description>
+    </Value>
+    <Value>
+      <Name>Human curation</Name>
+      <Description>An authoritative directory needs human curation. The catalogue follows a hybrid model: suggestions, whether submitted by people or one day harvested automatically, become candidate entries, and are published only after a curator has validated them. Every record shows its curation state: the seed entries of this prototype are marked Draft until a curator reviews them.</Description>
+    </Value>
+    <Value>
+      <Name>Open standards and open data</Name>
+      <Description>Records reuse existing standards and vocabularies, and the whole catalogue is published as open data.</Description>
+    </Value>
+
+    <Goal>
+      <Name>Adopt a standard and create the directory</Name>
+      <Description>A record format built on existing standards, controlled vocabularies, and a published directory.</Description>
+      <Identifier>step-1</Identifier>
+      <SequenceIndicator>1</SequenceIndicator>
+      <Objective>
+        <Name>Adopt a record standard</Name>
+        <Description>Describe each application in the markup-registry format (schema.org, CodeMeta, ADMS, SPDX), validated with RELAX NG and Schematron.</Description>
+        <Identifier>record-standard</Identifier>
+        <SequenceIndicator>1.1</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>Done</DescriptorValue></Descriptor><Description>In this prototype.</Description></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Define controlled vocabularies</Name>
+        <Description>Functions, domains, pathways and lifecycle status as SKOS vocabularies, with ADMS asset types from markup-registry and subjects from the UNESCO Thesaurus.</Description>
+        <Identifier>vocabularies</Identifier>
+        <SequenceIndicator>1.2</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>Done</DescriptorValue></Descriptor><Description>In this prototype.</Description></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Publish the directory</Name>
+        <Description>Generate the website and the open data exports from the records.</Description>
+        <Identifier>directory</Identifier>
+        <SequenceIndicator>1.3</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>Done</DescriptorValue></Descriptor><Description>This website.</Description></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Quantitative" ValueChainStage="Output">
+          <MeasurementDimension>Entries in the catalogue</MeasurementDimension>
+          <UnitOfMeasurement>Entries</UnitOfMeasurement>
+          <Identifier>entries-count</Identifier>
+          <MeasurementInstance><ActualResult><NumberOfUnits></NumberOfUnits></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Review the seed entries</Name>
+        <Description>Curators check the entries prepared for this prototype, which are marked as drafts until then.</Description>
+        <Identifier>review</Identifier>
+        <SequenceIndicator>1.4</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>In progress</DescriptorValue></Descriptor></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Quantitative" ValueChainStage="Output">
+          <MeasurementDimension>Entries reviewed by a curator</MeasurementDimension>
+          <UnitOfMeasurement>Entries</UnitOfMeasurement>
+          <Identifier>reviewed-count</Identifier>
+          <MeasurementInstance><ActualResult><NumberOfUnits></NumberOfUnits></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+    </Goal>
+
+    <Goal>
+      <Name>Make it collaborative and spread the word</Name>
+      <Description>Contributions through a public form and Git-based review; pathways for new audiences; dissemination; possibly an MCP interface for AI agents.</Description>
+      <Identifier>step-2</Identifier>
+      <SequenceIndicator>2</SequenceIndicator>
+      <Objective>
+        <Name>Accept suggestions from anyone</Name>
+        <Description>A public form, written in XForms, turns each suggestion into a record that curators review on GitHub.</Description>
+        <Identifier>contributions</Identifier>
+        <SequenceIndicator>2.1</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>In progress</DescriptorValue></Descriptor><Description>The form works today. Contributors still need a GitHub account; a relay that removes that step is ready to deploy.</Description></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Offer differentiated pathways and learning paths</Name>
+        <Description>Present resources for particular audiences, such as AI, minimal computing and low tech, and make XML technologies easier to adopt.</Description>
+        <Identifier>pathways</Identifier>
+        <SequenceIndicator>2.2</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>In progress</DescriptorValue></Descriptor><Description>The Minimal computing and low tech pathway is online, and XML and AI applications have their own section.</Description></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Disseminate the catalogue</Name>
+        <Description>Present the catalogue to the XML community and to the fields it covers.</Description>
+        <Identifier>dissemination</Identifier>
+        <SequenceIndicator>2.3</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Outcome">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>Planned</DescriptorValue></Descriptor></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Open the catalogue to AI agents</Name>
+        <Description>An MCP interface would let AI agents search the catalogue.</Description>
+        <Identifier>mcp</Identifier>
+        <SequenceIndicator>2.4</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>Open question</DescriptorValue></Descriptor></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+    </Goal>
+
+    <Goal>
+      <Name>Identify dormant projects and organise stewardship</Name>
+      <Description>Find projects that are dormant or in need of revival, and arrange their stewardship and custody.</Description>
+      <Identifier>step-3</Identifier>
+      <SequenceIndicator>3</SequenceIndicator>
+      <Objective>
+        <Name>Record the lifecycle status of every entry</Name>
+        <Description>Each entry says whether the application is active, dormant, at risk or superseded, and points to archived resources and successors.</Description>
+        <Identifier>lifecycle</Identifier>
+        <SequenceIndicator>3.1</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>Done</DescriptorValue></Descriptor><Description>In this prototype.</Description></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Identify dormant projects</Name>
+        <Description>Flag the entries that are dormant, at risk or superseded, as early test cases for this step.</Description>
+        <Identifier>identify</Identifier>
+        <SequenceIndicator>3.2</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Output">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>In progress</DescriptorValue></Descriptor></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Quantitative" ValueChainStage="Output">
+          <MeasurementDimension>Flagged entries</MeasurementDimension>
+          <UnitOfMeasurement>Entries</UnitOfMeasurement>
+          <Identifier>flagged-count</Identifier>
+          <MeasurementInstance><ActualResult><NumberOfUnits></NumberOfUnits></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+      <Objective>
+        <Name>Get in touch with the people in charge</Name>
+        <Description>Contact the maintainers of dormant projects and ask about stewardship and custody.</Description>
+        <Identifier>contact</Identifier>
+        <SequenceIndicator>3.3</SequenceIndicator>
+        <PerformanceIndicator PerformanceIndicatorType="Qualitative" ValueChainStage="Outcome">
+          <MeasurementDimension>Progress</MeasurementDimension>
+          <UnitOfMeasurement>Status</UnitOfMeasurement>
+          <MeasurementInstance><ActualResult><Descriptor><DescriptorName>Status</DescriptorName><DescriptorValue>Planned</DescriptorValue></Descriptor></ActualResult></MeasurementInstance>
+        </PerformanceIndicator>
+      </Objective>
+    </Goal>
+  </StrategicPlanCore>
+  <AdministrativeInformation>
+    <PublicationDate></PublicationDate>
+    <Source>https://jeanpaoli.github.io/ioxml-catalog/data/plan.xml</Source>
+  </AdministrativeInformation>
+</PerformancePlanOrReport>

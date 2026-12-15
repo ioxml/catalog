@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/atom" kind="markupLanguage" xml:lang="en">
+  <name>Atom</name>
+  <alternateName>Atom Syndication Format</alternateName>
+  <assetType>Schema</assetType>
+  <description>The Atom Syndication Format: an IETF standard for web feeds, with a companion publishing protocol, AtomPub. This catalogue publishes an Atom feed of its entries.</description>
+  <identifier schemaAgency="IETF">RFC 4287</identifier>
+  <documentation>https://www.rfc-editor.org/rfc/rfc4287</documentation>
+  <publisher><organization><name>IETF</name></organization></publisher>
+  <datePublished>2005</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#syndication</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept17067</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/rss</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

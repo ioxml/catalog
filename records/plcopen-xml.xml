@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/plcopen-xml" kind="markupLanguage" xml:lang="en">
+  <name>PLCopen XML</name>
+  <assetType>Schema</assetType>
+  <description>An XML format for exchanging programmable logic controller programs, written in the IEC 61131-3 languages, between development environments.</description>
+  <identifier schemaAgency="IEC">IEC 61131-10</identifier>
+  <url>https://www.plcopen.org/</url>
+  <publisher><organization><name>PLCopen</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#industrial-automation</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept3401</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/automationml</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

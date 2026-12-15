@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/docbook" kind="markupLanguage" xml:lang="en">
+  <name>DocBook</name>
+  <assetType>Schema</assetType>
+  <description>A schema for technical documentation (books, articles, reference manuals), widely used for software documentation. DocBook 5 is defined in RELAX NG and is an OASIS Standard.</description>
+  <url>https://docbook.org/</url>
+  <publisher><organization><name>OASIS DocBook Technical Committee</name></organization></publisher>
+  <datePublished>1991</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#technical-documentation</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept4764</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</relatedLink>
+  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
+  <distribution>
+    <name>Source repository</name>
+    <accessUrl>https://github.com/docbook/docbook</accessUrl>
+  </distribution>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

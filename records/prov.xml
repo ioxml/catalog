@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/prov" kind="specification" xml:lang="en">
+  <name>PROV</name>
+  <assetType>Ontology</assetType>
+  <description>The W3C provenance family: a data model for describing who and what produced a piece of data, and how. PROV-O expresses it as an OWL ontology; PROV-XML is its XML schema.</description>
+  <documentation>https://www.w3.org/TR/prov-overview/</documentation>
+  <publisher><organization><name>W3C</name></organization></publisher>
+  <datePublished>2013</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#preservation-rights</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#generic-metadata</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#semantic-web</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept3799</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/premis</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/owl</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>oneOfSeveral</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

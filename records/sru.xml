@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/sru" kind="markupLanguage" xml:lang="en">
+  <name>SRU</name>
+  <alternateName>Search/Retrieve via URL</alternateName>
+  <assetType>Schema</assetType>
+  <description>Search/Retrieve via URL: a search protocol for library catalogues and other databases, with CQL queries over HTTP and XML results. It brought Z39.50 searching to the web.</description>
+  <url>https://www.loc.gov/standards/sru/</url>
+  <publisher><organization><name>Library of Congress</name></organization></publisher>
+  <publisher><organization><name>OASIS</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#protocols-web-services</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#querying</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#libraries</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept514</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/oai-pmh</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

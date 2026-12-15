@@ -1,0 +1,25 @@
+# Label the issues opened from the website. The website's links cannot set labels themselves:
+# GitHub answers 404 to a "labels=" link from anyone who may not label issues in this repository.
+name: Label suggestions
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Label by title
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ github.event.issue.title }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          case "$TITLE" in
+            "New entry:"*)  gh issue edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --add-label catalog-entry ;;
+            "Correction:"*) gh issue edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --add-label correction ;;
+          esac

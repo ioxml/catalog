@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/ihe-xds" kind="markupLanguage" xml:lang="en">
+  <name>IHE XDS</name>
+  <alternateName>Cross-Enterprise Document Sharing</alternateName>
+  <assetType>Schema</assetType>
+  <description>Cross-Enterprise Document Sharing: an IHE profile for sharing clinical documents between hospitals, clinics and regions through a registry and repositories. It is built on the ebXML Registry standard and SOAP.</description>
+  <url>https://profiles.ihe.net/ITI/TF/Volume1/ch-10.html</url>
+  <publisher><organization><name>IHE International</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#protocols-web-services</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#health-exchange</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept412</theme>
+  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ebxml</conformsTo>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/hl7-cda</relatedLink>
+  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/soap</conformsTo>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

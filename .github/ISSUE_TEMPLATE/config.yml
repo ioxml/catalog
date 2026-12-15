@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Suggest an application on the website (friendlier form)
+    url: https://jeanpaoli.github.io/ioxml-catalog/contribute.html
+    about: The website form writes the XML record for you as you type.

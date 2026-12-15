@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl" kind="markupLanguage" xml:lang="en">
+  <name>XBRL</name>
+  <alternateName>eXtensible Business Reporting Language</alternateName>
+  <assetType>Schema</assetType>
+  <description>eXtensible Business Reporting Language: the global standard for digital financial and business reporting, required by securities regulators and tax authorities in many countries. Its taxonomies give every reported fact a precise meaning.</description>
+  <url>https://www.xbrl.org/</url>
+  <publisher><organization><name>XBRL International</name></organization></publisher>
+  <datePublished>2000</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#financial-reporting</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept1183</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept663</theme>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

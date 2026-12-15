@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/iso-20022" kind="markupLanguage" xml:lang="en">
+  <name>ISO 20022</name>
+  <assetType>Schema</assetType>
+  <description>The international standard for financial messaging: payments, securities, trade services, cards and foreign exchange. SWIFT and many national payment systems have moved to its XML messages.</description>
+  <identifier schemaAgency="ISO">ISO 20022</identifier>
+  <url>https://www.iso20022.org/</url>
+  <publisher><organization><name>ISO/TC 68</name></organization></publisher>
+  <datePublished>2004</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#financial-reporting</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept3560</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/fixml</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/fpml</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

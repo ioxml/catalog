@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/opendrive" kind="markupLanguage" xml:lang="en">
+  <name>ASAM OpenDRIVE</name>
+  <assetType>Schema</assetType>
+  <description>An XML format describing road networks (lanes, junctions, signals, elevation) for driving simulation and the testing of automated vehicles.</description>
+  <url>https://www.asam.net/standards/detail/opendrive/</url>
+  <publisher><organization><name>ASAM</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#spatial-3d</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#automotive</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept14291</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/autosar-arxml</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

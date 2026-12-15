@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xproc" kind="specification" xml:lang="en">
+  <name>XProc</name>
+  <alternateName>XProc: An XML Pipeline Language</alternateName>
+  <description>An XML language for describing pipelines of operations on XML documents: validation, transformation, inclusion, HTTP requests. XProc 1.0 became a W3C Recommendation in 2010; XProc 3.0 is developed by a W3C community group.</description>
+  <url>https://xproc.org/</url>
+  <documentation>https://spec.xproc.org/</documentation>
+  <publisher><organization><name>W3C</name></organization></publisher>
+  <publisher><organization><name>XProc Next Community Group</name></organization></publisher>
+  <datePublished>2010</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#workflow</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/mods" kind="markupLanguage" xml:lang="en">
+  <name>MODS</name>
+  <alternateName>Metadata Object Description Schema</alternateName>
+  <assetType>Schema</assetType>
+  <description>Metadata Object Description Schema: a bibliographic schema from the Library of Congress, richer than Dublin Core and simpler than MARC, used by digital libraries and repositories.</description>
+  <url>https://www.loc.gov/standards/mods/</url>
+  <publisher><organization><name>Library of Congress</name></organization></publisher>
+  <datePublished>2002</datePublished>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#libraries</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept496</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept3799</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/mads</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dublin-core</relatedLink>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

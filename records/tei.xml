@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/tei" kind="markupLanguage" xml:lang="en">
+  <name>TEI</name>
+  <alternateName>Text Encoding Initiative Guidelines</alternateName>
+  <assetType>Schema</assetType>
+  <description>Guidelines for encoding texts in the humanities and social sciences: manuscripts, scholarly editions, dictionaries, transcriptions of speech. Maintained since 1987 by a community that also created ODD, a literate way of writing schemas.</description>
+  <url>https://tei-c.org/</url>
+  <documentation>https://tei-c.org/guidelines/p5/</documentation>
+  <publisher><organization><name>TEI Consortium</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#modeling-validation</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#scholarly-edition</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept8324</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept6021</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</relatedLink>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</relatedLink>
+  <distribution>
+    <name>Source repository</name>
+    <accessUrl>https://github.com/TEIC/TEI</accessUrl>
+  </distribution>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

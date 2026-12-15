@@ -1,0 +1,7 @@
+# Build output and downloaded tools
+_site/
+_build/
+tools/*.jar
+tools/*.xsl
+tools/*.xsd
+.DS_Store

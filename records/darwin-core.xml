@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/darwin-core" kind="markupLanguage" xml:lang="en">
+  <name>Darwin Core</name>
+  <assetType>Schema</assetType>
+  <description>A vocabulary for sharing information about biological diversity: species occurrences, specimens and observations. GBIF uses it to publish billions of records. It can be expressed in XML or RDF, but is most often exchanged as CSV-based Darwin Core Archives.</description>
+  <url>https://dwc.tdwg.org/</url>
+  <publisher><organization><name>TDWG (Biodiversity Information Standards)</name></organization></publisher>
+  <datePublished>2009</datePublished>
+  <license>https://spdx.org/licenses/CC-BY-4.0</license>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#biodiversity</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept4011</theme>
+  <distribution>
+    <name>Source repository</name>
+    <accessUrl>https://github.com/tdwg/dwc</accessUrl>
+  </distribution>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>oneOfSeveral</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://jeanpaoli.github.io/ioxml-catalog/entry/b2mml" kind="markupLanguage" xml:lang="en">
+  <name>B2MML</name>
+  <alternateName>Business To Manufacturing Markup Language</alternateName>
+  <assetType>Schema</assetType>
+  <description>Business To Manufacturing Markup Language: XML schemas implementing ISA-95 for exchanges between enterprise systems (ERP) and manufacturing systems (MES). BatchML, part of the same family, covers ISA-88 batch control.</description>
+  <identifier>ANSI/ISA-95</identifier>
+  <identifier schemaAgency="IEC">IEC 62264</identifier>
+  <publisher><organization><name>MESA International</name></organization></publisher>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
+  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#industrial-automation</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept607</theme>
+  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/oagis</relatedLink>
+  <distribution>
+    <name>Source repository</name>
+    <accessUrl>https://github.com/MESAInternational/B2MML-BatchML</accessUrl>
+  </distribution>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <lifecycle>at-risk</lifecycle>
+  <statusNote>Version 7 (2020) follows the 2018/19 editions of ISA-95 and adds a JSON schema. The website of MESA International, its publisher, now redirects to an ISA page announcing that ISA has received MESA's content; the schemas remain available on GitHub.</statusNote>
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-05" type="created"/>
+  </record>
+</resource>
