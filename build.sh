@@ -4,6 +4,12 @@
 #   ./build.sh            validate + build
 #   ./build.sh --check    validate only
 #
+# XML project of the day (run by the workflows in .github/workflows/daily-*.yml):
+#   ./build.sh --pick              choose today's project in daily/projects.xml
+#   ./build.sh --hide [owner/name] reject a project (the latest pick when none is given)
+#   ./build.sh --search DIR        add candidates from the GitHub search answers (JSON) in DIR
+# Set PROJECT_OF_THE_DAY=off to build the site without the project of the day.
+#
 # Needs Java 11+, curl, and the markup-registry format in vendor/markup-registry (a Git
 # submodule: clone with --recurse-submodules, or run git submodule update --init --recursive).
 # The XML tools (Saxon-HE, Jing, SchXslt2) are downloaded once from Maven Central into tools/.
@@ -36,6 +42,18 @@ jing() { java -cp "$TOOLS/jing.jar:$TOOLS/xerces.jar" com.thaiopensource.relaxng
 [ -s vendor/markup-registry/schemas/registry/registry.rng ] || {
   echo "vendor/markup-registry is missing: run git submodule update --init --recursive" >&2; exit 1; }
 
+# ---- XML project of the day ------------------------------------------------
+daily() { # daily <template> [param=value…]: rewrite daily/projects.xml with xslt/daily.xsl
+  saxon -xsl:xslt/daily.xsl -it:"$1" src="file://$ROOT/" -o:"$ROOT/daily/projects.xml.new" "${@:2}"
+  jing schema/ioxml-catalog.rng daily/projects.xml.new
+  mv daily/projects.xml.new daily/projects.xml
+}
+case "${1:-}" in
+  --pick)   daily pick; exit 0 ;;
+  --hide)   daily hide repo="${2:-}"; exit 0 ;;
+  --search) daily search dir="file://$(cd "$2" && pwd)/"; exit 0 ;;
+esac
+
 count=$(ls records/*.xml | wc -l | tr -d ' ')
 
 # ---- 1. RELAX NG ------------------------------------------------------------
@@ -65,7 +83,14 @@ echo "     all $count records pass"
 # ---- 3. Site ----------------------------------------------------------------
 echo "3/3  XSLT 3.0: generating the website"
 rm -rf "$SITE" && mkdir -p "$SITE"
-saxon -xsl:xslt/site.xsl -it:main src="file://$ROOT/" out="file://$SITE/" build="file://$BUILD/"
+# The XML project of the day is optional: switched off, or left out when its file is not valid.
+DAILY="${PROJECT_OF_THE_DAY:-on}"
+if [ "$DAILY" = on ] && ! jing schema/ioxml-catalog.rng daily/projects.xml; then
+  echo "     warning: daily/projects.xml is not valid, the XML project of the day is left out" >&2
+  DAILY=off
+fi
+echo "     XML project of the day: $DAILY"
+saxon -xsl:xslt/site.xsl -it:main src="file://$ROOT/" out="file://$SITE/" build="file://$BUILD/" daily="$DAILY"
 # Pages written in XForms are compiled now, with XSLTForms, so that browsers need no XSLT
 # engine of their own (Chrome is removing it). xhtml.xsl then puts them in the XHTML namespace.
 for f in "$BUILD"/*.xhtml; do
@@ -75,6 +100,7 @@ done
 jing "$TOOLS/stratml-part2.xsd" "$SITE/data/plan.xml"   # the published plan, counts filled in
 jing schema/ioxml-catalog.rng "$SITE/data/registry.xml"  # the whole catalogue as one registry
 cp -R assets records schema vocab "$SITE/"
+cp daily/projects.xml "$SITE/data/projects.xml"
 # The published schema includes the format's schema from its repository, at the pinned commit.
 MR_COMMIT=$(git -C vendor/markup-registry rev-parse HEAD)
 sed -i.bak "s#\.\./vendor/markup-registry/#https://raw.githubusercontent.com/emchateau/markup-registry/$MR_COMMIT/#" "$SITE/schema/ioxml-catalog.rng"

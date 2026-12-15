@@ -1,0 +1,21 @@
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!--
+  XML project of the day: the projects that can be shown on the home page, one per day.
+
+  The search (.github/workflows/daily-search.yml) adds the projects. Each one is a record in the
+  markup-registry format, with one field added by the IOXML Catalog that a curator may change:
+
+    <curation>pending</curation>    found by the search, not reviewed: it can be shown,
+                                    with a "Hide this pick" link
+    <curation>approved</curation>   chosen by a curator: shown before the pending ones
+    <curation>rejected</curation>   never shown
+
+  Every day (.github/workflows/daily-pick.yml) the next approved project not yet shown is chosen,
+  or the next pending one if none is approved, in the order of this file. Its record gets
+  <change type="shown" date="…"/>. A curator who rejects today's project removes the card
+  from the home page until the next day.
+-->
+<registry xmlns="urn:markup-registry" xml:lang="en">
+  <name>IOXML Catalog: XML project of the day</name>
+  <description>Open-source projects built with XML technologies, found on GitHub and shown one per day on the home page of the IOXML Catalog.</description>
+</registry>

@@ -44,6 +44,39 @@ records/*.xml ──RELAX NG──▶ ──Schematron──▶ ──XSLT 3.0�
 | `lib/xsltforms/` | XSLTForms, the XForms engine (LGPL-2.1), used unmodified. |
 | `config.xml` | Site title, base URL and repository name. Edit if the catalogue moves. |
 | `relay/` | Optional relay so the form works without a GitHub account (not deployed). |
+| `daily/projects.xml` | The candidates for the XML project of the day, and the curators' choices (see below). |
+| `xslt/daily.xsl`, `xslt/daily-site.xsl` | Choose, hide and find the XML project of the day; show it on the site. |
+
+## XML project of the day
+
+The home page shows one open-source project built with XML technologies every day, below the
+search box. Past picks are listed on `daily.html`.
+
+Everything is in one file, `daily/projects.xml`: about 400 projects found on GitHub, each a
+markup-registry record with one field a curator can change, directly on GitHub:
+
+```xml
+<curation>pending</curation>    <!-- found by the search: can be shown, with a "Hide this pick" link -->
+<curation>approved</curation>   <!-- chosen by a curator: shown before the pending ones -->
+<curation>rejected</curation>   <!-- never shown -->
+```
+
+Three workflows run it, all with XSLT (`xslt/daily.xsl`, called by `build.sh`):
+
+- **pick** (every day at 08:17 UTC): the next approved project not yet shown, else the next
+  pending one, in the order of the file. Its record gets `<change type="shown" date="…"/>`.
+- **hide**: the card's "Hide this pick" link opens an issue titled `Hide pick: owner/name`. If its
+  author is a curator (owner, member or collaborator of the repository), the project is set to
+  rejected, the card disappears within a few minutes and the issue is closed. Curators can also
+  run it from the Actions tab.
+- **search** (four times a year, or from the Actions tab): searches GitHub for projects whose
+  main language is XSLT or XQuery, or that carry a topic from the catalogue (TEI, DITA, MEI,
+  XBRL…), with a description, a licence, at least 5 stars and activity in the last three years,
+  and not a fork or archived; at most two per owner. New projects are added until about 400 are
+  waiting. A project already in the file, rejected ones included, is never added again.
+
+To switch the card off, set `PROJECT_OF_THE_DAY` to `"off"` in `.github/workflows/pages.yml`.
+The card is also left out when `daily/projects.xml` is not valid.
 
 ## Standards used
 
@@ -168,6 +201,9 @@ added by the IOXML Catalog:
 
 We remove them before running the exports. If markup-registry adds equivalent fields, we will
 use those instead.
+
+A fourth one, `curation` (pending, approved or rejected), is used only in `daily/projects.xml`,
+for the XML project of the day.
 
 ### Notes from using it
 

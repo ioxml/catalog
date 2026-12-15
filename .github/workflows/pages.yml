@@ -33,6 +33,9 @@ jobs:
           path: tools
           key: xml-tools-${{ hashFiles('build.sh') }}
       - name: Validate and build
+        env:
+          # The XML project of the day on the home page: "on", or "off" to build the site without it
+          PROJECT_OF_THE_DAY: "on"
         run: ./build.sh
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'

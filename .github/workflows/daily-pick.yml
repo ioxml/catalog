@@ -1,0 +1,46 @@
+# XML project of the day: every morning, choose the project shown on the home page
+# (the next approved one in daily/projects.xml, else the next pending one), then rebuild the site.
+# Can also be run from the Actions tab; it does nothing if today's project is already chosen.
+name: "XML project of the day: pick"
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 8 * * *"   # 08:17 UTC: just after midnight in California, morning in Europe
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/cache@v4
+        with:
+          path: tools
+          key: xml-tools-${{ hashFiles('build.sh') }}
+      - name: Choose today's project
+        run: ./build.sh --pick
+      - name: Commit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily/projects.xml
+          if git diff --cached --quiet; then echo "Nothing to change."; exit 0; fi
+          git commit -m "XML project of the day: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          gh workflow run pages.yml --ref main

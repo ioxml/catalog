@@ -12,6 +12,7 @@
           data/dublin-core.xml  simple Dublin Core (oai_dc) records, ready for OAI-PMH
           rss.xml           RSS 2.0 feed of entries
           feed.xml          Atom feed of entries
+          daily.html        the XML project of the day, past picks (daily-site.xsl, from daily/projects.xml)
           data/plan.xml     the project's goals, audience, workplan and principles in StratML (plan.xsl)
   Run   : java -cp saxon.jar net.sf.saxon.Transform -xsl:xslt/site.xsl -it:main out=file:/…/_site/
 -->
@@ -40,6 +41,7 @@
 
   <xsl:include href="contribute.xsl"/>
   <xsl:include href="plan.xsl"/>
+  <xsl:include href="daily-site.xsl"/>
 
   <xsl:variable name="config" select="doc($src || 'config.xml')/config"/>
   <xsl:variable name="site-title" select="string($config/title)"/>
@@ -326,6 +328,7 @@
     <xsl:for-each select="f:top($P)"><xsl:call-template name="pathway-page"/></xsl:for-each>
     <xsl:call-template name="about-page"/>
     <xsl:call-template name="contribute-page"/>
+    <xsl:call-template name="daily-page"/>
     <xsl:apply-templates select="$entries" mode="entry-page"/>
     <xsl:call-template name="export-registry"/>
     <xsl:call-template name="export-codemeta"/>
@@ -407,6 +410,7 @@
                   <a href="{$root}functions.html">By function</a>
                   <a href="{$root}domains.html">By domain</a>
                   <a href="{$root}stewardship.html">Lifecycle status</a>
+                  <a href="{$root}daily.html">XML project of the day</a>
                 </div>
                 <div>
                   <h4>Project</h4>
@@ -577,6 +581,7 @@
               <a href="domains.html#art-culture">{f:label($D, 'art-culture')}</a>
               <a href="domains.html#music">{f:label($D, 'music')}</a>
             </div>
+            <xsl:call-template name="pick-card"/>
             </div>
             <!-- Real element names from catalogued vocabularies, each linking to its entry -->
             <div class="tag-cloud" aria-label="Elements from XML vocabularies in the catalogue">

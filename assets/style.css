@@ -722,3 +722,32 @@ xforms-trigger.button button:hover { filter: brightness(1.06); }
   .objectives li { grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 12px; }
   .std-table td:first-child { white-space: normal; }
 }
+
+/* XML project of the day: the card in the hero (xslt/daily-site.xsl) */
+.pick {
+  margin-top: 28px; max-width: 680px; padding: 20px 24px; border-radius: var(--radius);
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-left: 4px solid #fdba74;
+}
+.pick-label { font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #fdba74; }
+.pick-label span { margin-left: 6px; font-size: .84rem; font-weight: 500; letter-spacing: .04em; text-transform: none; color: rgba(255,255,255,.55); }
+.pick h3 { font-size: 1.5rem; margin: 6px 0 2px; color: #fff; }
+.pick h3 a { color: inherit; text-decoration: none; }
+.pick h3 small { margin-left: 8px; font-family: var(--sans); font-size: .9rem; font-weight: 400; color: rgba(255,255,255,.55); }
+.pick p { margin: 4px 0 12px; color: rgba(255,255,255,.75); }
+.pick .chip.plain { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.16); color: rgba(255,255,255,.85); }
+.built-on { align-self: center; margin: 0 2px 0 4px; font-size: .78rem; color: var(--faint); }
+.pick .built-on { color: rgba(255,255,255,.55); }
+.pick-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin-top: 14px; }
+.pick-links a.go { font-weight: 600; color: #fff; text-decoration: none; }
+.pick-links a.past { font-size: .88rem; color: rgba(255,255,255,.7); }
+.pick-hide { margin-top: 10px; font-size: .78rem; color: rgba(255,255,255,.55); }
+.pick-hide a { color: rgba(255,255,255,.55); }
+.pick-past h3 a { color: inherit; text-decoration: none; }
+.pick-past .chips { margin-top: auto; }
+.pick-data { margin-top: 28px; font-size: .9rem; color: var(--muted); }
+@media (max-width: 720px) {
+  .pick { padding: 18px; }
+  .pick-label span { display: block; margin: 4px 0 0; }
+  .pick h3 { font-size: 1.3rem; }
+  .pick h3 small { display: block; margin-left: 0; }
+}

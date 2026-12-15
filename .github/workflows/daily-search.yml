@@ -1,0 +1,75 @@
+# XML project of the day: search GitHub for open-source projects built with XML technologies
+# and add them to daily/projects.xml, so that about 400 projects are always waiting to be shown.
+# The rules a project must pass are in xslt/daily.xsl (search); projects already in the file,
+# rejected ones included, are never added again. Runs four times a year, or from the Actions tab.
+name: "XML project of the day: search"
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 6 2 1,4,7,10 *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/cache@v4
+        with:
+          path: tools
+          key: xml-tools-${{ hashFiles('build.sh') }}
+      - name: Search GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p _search
+          since=$(date -u -d '3 years ago' +%F)
+          n=0
+          search() { # search "<query>" <pages>: save the answers in _search/
+            for page in $(seq 1 "$2"); do
+              n=$((n + 1))
+              if ! gh api -X GET search/repositories -f q="$1 fork:false archived:false pushed:>=$since" \
+                   -f sort=stars -f order=desc -f per_page=100 -f page="$page" > "_search/$n.json"; then
+                echo "  failed: $1, page $page"; rm -f "_search/$n.json"; break
+              fi
+              count=$(jq '.items | length' "_search/$n.json")
+              echo "$1, page $page: $count"
+              sleep 3   # the search API allows 30 requests a minute
+              [ "$count" -lt 100 ] && break
+            done
+          }
+          search "language:XSLT stars:>=5" 10
+          search "language:XQuery stars:>=3" 3
+          for topic in tei xslt xquery docbook dita xbrl mei musicxml xforms schematron relaxng xproc \
+                       basex exist-db saxon s1000d jats xpath xml-schema mathml xsl-fo xliff mods mets \
+                       ead alto lido marcxml; do
+            search "topic:$topic stars:>=5" 2
+          done
+          search "topic:xml stars:>=50" 3
+      - name: Add the new projects to daily/projects.xml
+        run: ./build.sh --search _search
+      - name: Commit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily/projects.xml
+          if git diff --cached --quiet; then echo "No new project."; exit 0; fi
+          git commit -m "XML project of the day: new projects from the search"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          gh workflow run pages.yml --ref main
