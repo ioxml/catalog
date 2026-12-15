@@ -198,10 +198,11 @@
   <!-- Topics that make a project an XML project, whatever its programming language -->
   <xsl:variable name="xml-topics" select="('tei', 'tei-xml', 'tei-odd', 'mei', 'dita', 'dita-ot', 'docbook', 'xbrl',
       'musicxml', 'xforms', 'schematron', 'relaxng', 'relax-ng', 'xproc', 's1000d', 'jats', 'ead', 'mets', 'mods',
-      'mathml', 'xslt', 'xslt3', 'xslt-3', 'xquery', 'xsd', 'xml-schema', 'basex', 'exist-db', 'existdb', 'saxon',
+      'xslt', 'xslt3', 'xslt-3', 'xquery', 'basex', 'exist-db', 'existdb', 'saxon',
       'premis', 'marcxml', 'ubl', 'xliff', 'xsl-fo', 'ttml')"/>
-  <!-- Topics that count only when the description says XML (xpath is also used on HTML pages) -->
-  <xsl:variable name="weak-topics" select="('xml', 'xpath')"/>
+  <!-- Topics that count only for a project whose name says XML (pugixml, fast-xml-parser…): many
+       other projects list them among other formats (xml, xpath and mathml are also used for HTML) -->
+  <xsl:variable name="weak-topics" select="('xml', 'xpath', 'xsd', 'xml-schema', 'mathml')"/>
   <xsl:variable name="xml-languages" select="('XSLT', 'XQuery', 'XProc', 'XML')"/>
 
   <xsl:variable name="keys" select="collection($src || 'records?select=*.xml')/r:resource/@id
@@ -214,6 +215,20 @@
     <xsl:sequence select="distinct-values(($from-topics, $from-language))[. = $keys][not(. = $too-general)]"/>
   </xsl:function>
 
+  <!-- How much a project is about XML: 2 its language or a vocabulary topic, 1 its name only,
+       0 not enough (then it is left out). GitHub sometimes counts a repository as XSLT for a few
+       stray files, so the language counts only when the project also speaks of XML technologies. -->
+  <xsl:function name="f:xml-level" as="xs:integer">
+    <xsl:param name="i" as="map(*)"/>
+    <xsl:variable name="text" select="string-join(($i?name, $i?description, $i?topics?*), ' ')"/>
+    <xsl:sequence select="
+        if ($i?topics?* = $xml-topics) then 2
+        else if (string($i?language) = $xml-languages
+                 and matches($text, 'xml|xsl|xquery|xpath|xproc|schema|stylesheet|transform|saxon|basex|exist|tei|dita|docbook|jats|mei|odd', 'i')) then 2
+        else if ($i?topics?* = $weak-topics and matches($i?name, 'xml|xpath|xsd|xsl|xquery|mathml', 'i')) then 1
+        else 0"/>
+  </xsl:function>
+
   <xsl:function name="f:qualifies" as="xs:boolean">
     <xsl:param name="i" as="map(*)"/>
     <xsl:variable name="desc" select="normalize-space(string($i?description))"/>
@@ -224,9 +239,7 @@
         and not($i?fork) and not($i?archived)
         and $i?stargazers_count ge 5
         and not(matches($i?name, '^awesome', 'i'))
-        and (string($i?language) = $xml-languages
-             or $i?topics?* = $xml-topics
-             or ($i?topics?* = $weak-topics and matches($desc, '(^|\W)XML(\W|$)', 'i')))"/>
+        and f:xml-level($i) gt 0"/>
   </xsl:function>
 
   <xsl:template name="search">
@@ -249,7 +262,7 @@
       </xsl:for-each-group>
     </xsl:variable>
     <!-- Variety: take turns between what the projects are built on (TEI, DITA, XSLT…),
-         the most starred first within each -->
+         the most starred first within each, projects about XML before the XML libraries -->
     <xsl:variable name="ordered" as="map(*)*">
       <xsl:variable name="ranked" as="map(*)*">
         <xsl:for-each-group select="$per-owner" group-by="(f:built-on(.), lower-case(string(?language)))[1]">
@@ -258,7 +271,8 @@
           </xsl:for-each>
         </xsl:for-each-group>
       </xsl:variable>
-      <xsl:sequence select="sort($ranked, (), function($i) { ($i?rank, - $i?stargazers_count) })"/>
+      <!-- Projects about XML first (level 2), then the XML libraries (level 1) -->
+      <xsl:sequence select="sort($ranked, (), function($i) { (- f:xml-level($i), $i?rank, - $i?stargazers_count) })"/>
     </xsl:variable>
     <xsl:variable name="waiting" select="count($projects[f:curation(.) != 'rejected'][empty(f:shown(.))])"/>
     <xsl:variable name="add" select="$ordered[position() le $target - $waiting]"/>
