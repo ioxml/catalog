@@ -191,13 +191,17 @@
       'xmlschema': 'xsd', 'xsl': 'xslt', 'xslt3': 'xslt', 'xslt-3': 'xslt', 'xslt2': 'xslt',
       'tei-xml': 'tei', 'tei-c': 'tei', 'odd': 'tei-odd', 'docbook-xml': 'docbook', 'dita-ot': 'dita',
       'xslfo': 'xsl-fo', 'xquery3': 'xquery', 'marc-xml': 'marcxml', 'music-encoding': 'mei' }"/>
-  <!-- Entries too general to say what a project is built on -->
-  <xsl:variable name="too-general" select="('xml', 'xml-infoset', 'xml-namespaces', 'xhtml', 'rss', 'atom', 'svg')"/>
+  <!-- Entries too general to say what a project is built on, and topics that mean something
+       else on GitHub too (game mods, a baseball team, a finance protocol…) -->
+  <xsl:variable name="too-general" select="('xml', 'xml-infoset', 'xml-namespaces', 'xhtml', 'rss', 'atom', 'svg',
+      'mods', 'mets', 'alto', 'lido', 'ead')"/>
   <!-- Topics that make a project an XML project, whatever its programming language -->
   <xsl:variable name="xml-topics" select="('tei', 'tei-xml', 'tei-odd', 'mei', 'dita', 'dita-ot', 'docbook', 'xbrl',
       'musicxml', 'xforms', 'schematron', 'relaxng', 'relax-ng', 'xproc', 's1000d', 'jats', 'ead', 'mets', 'mods',
       'mathml', 'xslt', 'xslt3', 'xslt-3', 'xquery', 'xsd', 'xml-schema', 'basex', 'exist-db', 'existdb', 'saxon',
-      'xpath', 'alto', 'premis', 'lido', 'marcxml', 'ubl', 'xliff', 'xsl-fo', 'ttml')"/>
+      'premis', 'marcxml', 'ubl', 'xliff', 'xsl-fo', 'ttml')"/>
+  <!-- Topics that count only when the description says XML (xpath is also used on HTML pages) -->
+  <xsl:variable name="weak-topics" select="('xml', 'xpath')"/>
   <xsl:variable name="xml-languages" select="('XSLT', 'XQuery', 'XProc', 'XML')"/>
 
   <xsl:variable name="keys" select="collection($src || 'records?select=*.xml')/r:resource/@id
@@ -222,7 +226,7 @@
         and not(matches($i?name, '^awesome', 'i'))
         and (string($i?language) = $xml-languages
              or $i?topics?* = $xml-topics
-             or ($i?topics?* = 'xml' and matches($desc, '(^|\W)XML(\W|$)', 'i')))"/>
+             or ($i?topics?* = $weak-topics and matches($desc, '(^|\W)XML(\W|$)', 'i')))"/>
   </xsl:function>
 
   <xsl:template name="search">

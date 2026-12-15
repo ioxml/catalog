@@ -49,14 +49,15 @@ jobs:
               count=$(jq '.items | length' "_search/$n.json")
               echo "$1, page $page: $count"
               sleep 3   # the search API allows 30 requests a minute
-              [ "$count" -lt 100 ] && break
+              if [ "$count" -lt 100 ]; then break; fi
             done
+            return 0
           }
           search "language:XSLT stars:>=5" 10
           search "language:XQuery stars:>=3" 3
+          # Topics that mean something else too (mods, mets, alto, lido…) are left out.
           for topic in tei xslt xquery docbook dita xbrl mei musicxml xforms schematron relaxng xproc \
-                       basex exist-db saxon s1000d jats xpath xml-schema mathml xsl-fo xliff mods mets \
-                       ead alto lido marcxml; do
+                       basex exist-db saxon s1000d jats xpath xml-schema mathml xsl-fo xliff marcxml; do
             search "topic:$topic stars:>=5" 2
           done
           search "topic:xml stars:>=50" 3
