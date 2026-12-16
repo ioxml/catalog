@@ -6,7 +6,12 @@ name: "XML project of the day: pick"
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 8 * * *"   # 08:17 UTC: just after midnight in California, morning in Europe
+    # GitHub runs scheduled jobs on a best-effort basis and sometimes skips one, so the pick is
+    # tried several times a day; once today's project is chosen, the later runs change nothing.
+    - cron: "17 8 * * *"    # 08:17 UTC: just after midnight in California, morning in Europe
+    - cron: "17 11 * * *"
+    - cron: "17 14 * * *"
+    - cron: "17 20 * * *"
 
 permissions:
   contents: write
