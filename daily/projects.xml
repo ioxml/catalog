@@ -168,6 +168,7 @@
     <curation>pending</curation>
     <record>
       <change date="2026-12-15" type="found"/>
+      <change date="2026-12-18" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/asciidocfx/AsciidocFX" kind="software" xml:lang="en">
