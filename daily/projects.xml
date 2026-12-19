@@ -205,6 +205,7 @@
     <curation>pending</curation>
     <record>
       <change date="2026-12-15" type="found"/>
+      <change date="2026-12-19" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/opensheetmusicdisplay/opensheetmusicdisplay" kind="software" xml:lang="en">
