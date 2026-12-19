@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xtce" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/xtce" kind="markupLanguage" xml:lang="en">
   <name>XTCE</name>
   <alternateName>XML Telemetric and Command Exchange</alternateName>
   <assetType>Schema</assetType>
@@ -11,10 +11,10 @@
   <url>https://www.omg.org/spec/XTCE/</url>
   <publisher><organization><name>OMG</name></organization></publisher>
   <publisher><organization><name>CCSDS</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#space-systems</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#space-systems</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept629</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ccsds-ndm</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/ccsds-ndm</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

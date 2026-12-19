@@ -2,16 +2,16 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/ata-spec-2300" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/ata-spec-2300" kind="markupLanguage" xml:lang="en">
   <name>ATA Spec 2300</name>
   <assetType>Schema</assetType>
   <description>The Airlines for America standard for flight operations data, such as flight crew manuals, operating procedures and electronic flight bag content, in XML.</description>
   <url>https://publications.airlines.org/</url>
   <publisher><organization><name>Airlines for America</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#flight-operations</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#flight-operations</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept1959</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ata-ispec-2200</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/ata-ispec-2200</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

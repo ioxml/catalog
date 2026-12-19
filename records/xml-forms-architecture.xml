@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xml-forms-architecture" kind="specification" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/xml-forms-architecture" kind="specification" xml:lang="en">
   <name>XML Forms Architecture</name>
   <description>Defines electronic forms using a paper document metaphor. Primarily used by large private- and public-sector organizations. Often embedded in PDFs to provide dynamic, printable forms.</description>
   <documentation>https://pdfa.org/norm-refs/XFA-3_3.pdf</documentation>
@@ -11,18 +11,18 @@
       <name>Adobe Systems Inc</name>
     </organization>
   </publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#syntax-data-model</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#modeling-validation</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#addressing-linking</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#presentation</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#inclusion-assembly</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#user-interfaces-forms</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#industry</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#commerce</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#e-invoicing</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#tax-audit</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#syntax-data-model</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#modeling-validation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#addressing-linking</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#presentation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#inclusion-assembly</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#user-interfaces-forms</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#industry</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#commerce</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#e-invoicing</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#tax-audit</theme>
   <datePublished>1999</datePublished>
   <license>https://spdx.org/licenses/Proprietary</license>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->

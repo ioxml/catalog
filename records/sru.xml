@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/sru" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/sru" kind="markupLanguage" xml:lang="en">
   <name>SRU</name>
   <alternateName>Search/Retrieve via URL</alternateName>
   <assetType>Schema</assetType>
@@ -10,11 +10,11 @@
   <url>https://www.loc.gov/standards/sru/</url>
   <publisher><organization><name>Library of Congress</name></organization></publisher>
   <publisher><organization><name>OASIS</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#protocols-web-services</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#querying</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#libraries</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#protocols-web-services</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#querying</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#libraries</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept514</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/oai-pmh</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/oai-pmh</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

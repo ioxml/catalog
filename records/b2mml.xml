@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/b2mml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/b2mml" kind="markupLanguage" xml:lang="en">
   <name>B2MML</name>
   <alternateName>Business To Manufacturing Markup Language</alternateName>
   <assetType>Schema</assetType>
@@ -10,10 +10,10 @@
   <identifier>ANSI/ISA-95</identifier>
   <identifier schemaAgency="IEC">IEC 62264</identifier>
   <publisher><organization><name>MESA International</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#industrial-automation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#industrial-automation</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept607</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/oagis</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/oagis</relatedLink>
   <distribution>
     <name>Source repository</name>
     <accessUrl>https://github.com/MESAInternational/B2MML-BatchML</accessUrl>

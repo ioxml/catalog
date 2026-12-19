@@ -5,8 +5,8 @@
 // See relay/README.md for setup. Secrets (never in the repository):
 //   GITHUB_TOKEN  fine-grained token with "Issues: read and write" on the catalogue repo
 // Variables:
-//   REPO          e.g. "jeanpaoli/ioxml-catalog"
-//   ALLOWED_ORIGIN e.g. "https://jeanpaoli.github.io"
+//   REPO          e.g. "ioxml/catalog"
+//   ALLOWED_ORIGIN e.g. "https://ioxml.org"
 
 export default {
   async fetch(request, env) {

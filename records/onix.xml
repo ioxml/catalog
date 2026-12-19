@@ -2,19 +2,19 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/onix" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/onix" kind="markupLanguage" xml:lang="en">
   <name>ONIX for Books</name>
   <assetType>Schema</assetType>
   <description>The international standard for book product information: titles, contributors, prices, rights and availability, sent by publishers to retailers, distributors and libraries.</description>
   <url>https://www.editeur.org/83/Overview/</url>
   <publisher><organization><name>EDItEUR</name></organization></publisher>
   <datePublished>2000</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#product-catalogs</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#general-publishing</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#product-catalogs</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#general-publishing</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept4179</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/marcxml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

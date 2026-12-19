@@ -225,6 +225,6 @@
   </StrategicPlanCore>
   <AdministrativeInformation>
     <PublicationDate></PublicationDate>
-    <Source>https://jeanpaoli.github.io/ioxml-catalog/data/plan.xml</Source>
+    <Source>https://ioxml.org/catalog/data/plan.xml</Source>
   </AdministrativeInformation>
 </PerformancePlanOrReport>

@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/tei" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/tei" kind="markupLanguage" xml:lang="en">
   <name>TEI</name>
   <alternateName>Text Encoding Initiative Guidelines</alternateName>
   <assetType>Schema</assetType>
@@ -10,13 +10,13 @@
   <url>https://tei-c.org/</url>
   <documentation>https://tei-c.org/guidelines/p5/</documentation>
   <publisher><organization><name>TEI Consortium</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#modeling-validation</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#scholarly-edition</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#modeling-validation</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#scholarly-edition</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept8324</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept6021</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/mei</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/jats</relatedLink>
   <distribution>
     <name>Source repository</name>
     <accessUrl>https://github.com/TEIC/TEI</accessUrl>

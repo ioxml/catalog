@@ -2,16 +2,16 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/basex" kind="application software" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/basex" kind="application software" xml:lang="en">
   <name>BaseX</name>
   <description>A lightweight, high-performance XML database and XQuery 3.1 processor, with a graphical interface, full-text search and RESTXQ for building web applications directly in XQuery.</description>
   <url>https://basex.org/</url>
   <publisher><organization><name>BaseX GmbH</name></organization></publisher>
   <license>https://spdx.org/licenses/BSD-3-Clause</license>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#querying</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#querying</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept6081</theme>
-  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</relatedLink>
+  <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+  <relatedLink>https://ioxml.org/catalog/entry/exist-db</relatedLink>
   <software>
     <codeRepository>https://github.com/BaseXdb/basex</codeRepository>
   </software>

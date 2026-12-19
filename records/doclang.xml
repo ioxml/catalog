@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/doclang" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/doclang" kind="markupLanguage" xml:lang="en">
   <name>DocLang</name>
   <assetType>Schema</assetType>
   <description>An AI-native document format: a constrained dialect of XML that represents a document's structure, semantics, layout and geometry compactly, so that language models can read it with fewer tokens. It grew out of IBM's Docling project, is co-developed with ABBYY, NVIDIA, Red Hat and HumanSignal, and since June 2026 has been developed as an open specification by an LF AI &amp; Data Foundation working group.</description>
@@ -10,12 +10,12 @@
   <publisher><organization><name>LF AI &amp; Data Foundation, DocLang Specification Working Group</name></organization></publisher>
   <datePublished>2026</datePublished>
   <license>https://spdx.org/licenses/Apache-2.0</license>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#layout-text-recognition</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#ai-document-representation</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#knowledge-data</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#layout-text-recognition</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#ai-document-representation</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#knowledge-data</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept523</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dgml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/dgml</relatedLink>
   <distribution>
     <name>Source repository</name>
     <accessUrl>https://github.com/doclang-project/doclang</accessUrl>

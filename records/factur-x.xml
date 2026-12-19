@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/factur-x" kind="markupLanguage" xml:lang="en">
   <name>Factur-X / ZUGFeRD</name>
   <assetType>Schema</assetType>
   <description>A hybrid e-invoice: a PDF/A-3 file that people can read, with a CII XML invoice embedded for machines. Developed jointly by France's FNFE-MPE and Germany's FeRD.</description>
@@ -10,11 +10,11 @@
   <publisher><organization><name>FNFE-MPE</name></organization></publisher>
   <publisher><organization><name>FeRD</name></organization></publisher>
   <datePublished>2017</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#packaging</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#e-invoicing</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#packaging</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#e-invoicing</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept5657</theme>
-  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/cii</conformsTo>
+  <conformsTo>https://ioxml.org/catalog/entry/cii</conformsTo>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

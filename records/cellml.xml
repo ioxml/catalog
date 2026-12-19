@@ -2,17 +2,17 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/cellml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/cellml" kind="markupLanguage" xml:lang="en">
   <name>CellML</name>
   <description>An XML language for mathematical models of biological processes, such as cardiac cells and metabolic pathways, with equations in MathML. Models are shared through the Physiome Model Repository.</description>
   <url>https://www.cellml.org/</url>
   <publisher><organization><name>CellML project</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#systems-biology</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#systems-biology</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept219</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/sbml</relatedLink>
-  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mathml</conformsTo>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/sed-ml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/sbml</relatedLink>
+  <conformsTo>https://ioxml.org/catalog/entry/mathml</conformsTo>
+  <relatedLink>https://ioxml.org/catalog/entry/sed-ml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

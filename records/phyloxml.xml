@@ -2,16 +2,16 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/phyloxml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/phyloxml" kind="markupLanguage" xml:lang="en">
   <name>phyloXML</name>
   <description>An XML language for phylogenetic trees and associated data: taxonomy, sequences, distributions and events such as gene duplications.</description>
   <documentation>https://doi.org/10.1186/1471-2105-10-356</documentation>
   <publisher><organization><name>phyloXML project</name></organization></publisher>
   <datePublished>2009</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#phylogenetics</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#phylogenetics</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept4044</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/nexml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/nexml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <lifecycle>at-risk</lifecycle>
   <statusNote>The project domain, phyloxml.org, has lapsed and now serves unrelated content. The format is described in the 2009 article in BMC Bioinformatics and is still read and written by tools such as Biopython.</statusNote>

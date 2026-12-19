@@ -2,17 +2,17 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/dicom-native-xml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/dicom-native-xml" kind="markupLanguage" xml:lang="en">
   <name>DICOM Native XML</name>
   <assetType>Schema</assetType>
   <description>The XML representation of DICOM data, the standard for medical images and their metadata. It is defined in Part 19 of the DICOM standard for application hosting and web services.</description>
   <url>https://www.dicomstandard.org/</url>
   <documentation>https://dicom.nema.org/medical/dicom/current/output/chtml/part19/chapter_A.html</documentation>
   <publisher><organization><name>NEMA</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#medical-imaging</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#medical-imaging</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept241</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dicom-sr</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/dicom-sr</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>oneOfSeveral</xmlRole>
   <record>

@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/lido" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/lido" kind="markupLanguage" xml:lang="en">
   <name>LIDO</name>
   <alternateName>Lightweight Information Describing Objects</alternateName>
   <assetType>Schema</assetType>
@@ -10,10 +10,10 @@
   <url>https://cidoc.mini.icom.museum/working-groups/lido/</url>
   <publisher><organization><name>ICOM CIDOC</name></organization></publisher>
   <datePublished>2010</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#museums</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#museums</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept365</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/vra-core</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/vra-core</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

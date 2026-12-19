@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/thermoml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/thermoml" kind="markupLanguage" xml:lang="en">
   <name>ThermoML</name>
   <assetType>Schema</assetType>
   <description>An XML standard for thermophysical and thermochemical property data, developed at NIST and published as an IUPAC standard. Several journals use it to deposit the data of published articles.</description>
@@ -10,11 +10,11 @@
   <publisher><organization><name>NIST</name></organization></publisher>
   <publisher><organization><name>IUPAC</name></organization></publisher>
   <datePublished>2003</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#chemicals-materials</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#chemicals-materials</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept134</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/cml</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/matml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/cml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/matml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

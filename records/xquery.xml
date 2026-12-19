@@ -2,17 +2,17 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xquery" kind="specification" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/xquery" kind="specification" xml:lang="en">
   <name>XQuery</name>
   <alternateName>XML Query Language</alternateName>
   <description>A query and functional programming language for collections of XML (and JSON) data. Widely used in XML databases such as BaseX and eXist-db, and the basis of RESTXQ web applications.</description>
   <url>https://www.w3.org/TR/xquery-31/</url>
   <publisher><organization><name>W3C</name></organization></publisher>
   <datePublished>2007</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#querying</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#transformation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#querying</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#transformation</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/xslt</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

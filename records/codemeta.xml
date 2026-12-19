@@ -2,16 +2,16 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/codemeta" kind="specification" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/codemeta" kind="specification" xml:lang="en">
   <name>CodeMeta</name>
   <assetType>Ontology</assetType>
   <description>A metadata vocabulary for software, based on schema.org and designed for research software citation, discovery and preservation. It is usually written in JSON-LD; Software Heritage also uses its terms in XML deposits.</description>
   <url>https://codemeta.github.io/</url>
   <publisher><organization><name>CodeMeta project</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#generic-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#generic-metadata</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept6081</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/doap</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/doap</relatedLink>
   <distribution>
     <name>Source repository</name>
     <accessUrl>https://github.com/codemeta/codemeta</accessUrl>

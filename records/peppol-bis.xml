@@ -2,16 +2,16 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/peppol-bis" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/peppol-bis" kind="markupLanguage" xml:lang="en">
   <name>Peppol BIS Billing</name>
   <assetType>Schema</assetType>
   <description>The Peppol Business Interoperability Specification for e-invoices: a UBL profile of EN 16931 used for cross-border and public-sector invoicing in Europe, Australia, Singapore and other countries.</description>
   <url>https://docs.peppol.eu/poacc/billing/3.0/</url>
   <publisher><organization><name>OpenPeppol</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#e-invoicing</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#e-invoicing</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept5657</theme>
-  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
+  <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng" kind="specification" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/relax-ng" kind="specification" xml:lang="en">
   <name>RELAX NG</name>
   <description>A schema language for XML based on patterns, with both an XML syntax and a compact non-XML syntax. Simple to learn and expressive; used by TEI, DocBook, OpenDocument and this catalogue's record format.</description>
   <identifier schemaAgency="ISO/IEC">ISO/IEC 19757-2</identifier>
@@ -10,9 +10,9 @@
   <publisher><organization><name>OASIS</name></organization></publisher>
   <publisher><organization><name>ISO/IEC JTC 1/SC 34</name></organization></publisher>
   <datePublished>2001</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#modeling-validation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#modeling-validation</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/schematron</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

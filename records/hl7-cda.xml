@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/hl7-cda" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/hl7-cda" kind="markupLanguage" xml:lang="en">
   <name>HL7 CDA</name>
   <alternateName>Clinical Document Architecture</alternateName>
   <assetType>Schema</assetType>
@@ -11,9 +11,9 @@
   <url>https://www.hl7.org/</url>
   <publisher><organization><name>HL7 International</name></organization></publisher>
   <datePublished>2000</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#clinical-documents</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#clinical-documents</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept241</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept238</theme>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->

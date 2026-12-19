@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xliff" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/xliff" kind="markupLanguage" xml:lang="en">
   <name>XLIFF</name>
   <alternateName>XML Localization Interchange File Format</alternateName>
   <assetType>Schema</assetType>
@@ -11,11 +11,11 @@
   <url>https://www.oasis-open.org/committees/xliff/</url>
   <publisher><organization><name>OASIS XLIFF Technical Committee</name></organization></publisher>
   <datePublished>2002</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#multilingual-terminology</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#terminology-translation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#multilingual-terminology</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#terminology-translation</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept314</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/tmx</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/tmx</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

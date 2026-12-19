@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/dgml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/dgml" kind="markupLanguage" xml:lang="en">
   <name>DGML</name>
   <alternateName>Document Graph Markup Language</alternateName>
   <assetType>Schema</assetType>
@@ -11,13 +11,13 @@
   <documentation>https://github.com/dgml-io/dgml-spec</documentation>
   <publisher><organization><name>DGML open initiative (Docugami and Inveniam)</name></organization></publisher>
   <license>https://spdx.org/licenses/Apache-2.0</license>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#ai-document-representation</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#commerce</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#law-government</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#ai-document-representation</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#commerce</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#law-government</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept523</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/doclang</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/doclang</relatedLink>
   <distribution>
     <name>Source repository</name>
     <accessUrl>https://github.com/dgml-io/dgml</accessUrl>

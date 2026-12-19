@@ -2,19 +2,19 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/landxml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/landxml" kind="markupLanguage" xml:lang="en">
   <name>LandXML</name>
   <assetType>Schema</assetType>
   <description>An XML format for civil engineering and survey data (alignments, surfaces, parcels and pipe networks) exchanged between design and surveying software.</description>
   <url>http://www.landxml.org/</url>
   <publisher><organization><name>LandXML.org</name></organization></publisher>
   <datePublished>2000</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#spatial-3d</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#architecture-3d</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#geospatial</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#spatial-3d</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#architecture-3d</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#geospatial</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept615</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ifcxml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/ifcxml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <lifecycle>dormant</lifecycle>
   <statusNote>The last released version, LandXML 1.2, dates from 2008. Civil design and surveying software still supports it.</statusNote>

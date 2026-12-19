@@ -3,7 +3,7 @@
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:skos="http://www.w3.org/2004/02/skos/core#"
          xmlns:dcterms="http://purl.org/dc/terms/"
-         xml:base="https://jeanpaoli.github.io/ioxml-catalog/vocab/domains">
+         xml:base="https://ioxml.org/catalog/vocab/domains">
   <skos:ConceptScheme rdf:about="">
     <dcterms:title xml:lang="en">IOXML subject domains</dcterms:title>
     <dcterms:description xml:lang="en">Application domains of XML vocabularies. Complements the UNESCO Thesaurus used for subject indexing.</dcterms:description>

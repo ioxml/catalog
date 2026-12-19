@@ -2,17 +2,17 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/fixml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/fixml" kind="markupLanguage" xml:lang="en">
   <name>FIXML</name>
   <assetType>Schema</assetType>
   <description>The XML encoding of the FIX protocol for securities trading: orders, executions, positions and clearing. Clearing houses use it widely for post-trade messages.</description>
   <url>https://www.fixtrading.org/</url>
   <publisher><organization><name>FIX Trading Community</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#financial-reporting</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#financial-reporting</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept663</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/fpml</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/iso-20022</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/fpml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/iso-20022</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>oneOfSeveral</xmlRole>
   <record>

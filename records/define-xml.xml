@@ -2,16 +2,16 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/define-xml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/define-xml" kind="markupLanguage" xml:lang="en">
   <name>Define-XML</name>
   <assetType>Schema</assetType>
   <description>Describes the structure and content of clinical trial datasets submitted to regulators. The US FDA and Japan's PMDA require it for study data submissions.</description>
   <url>https://www.cdisc.org/standards/data-exchange/define-xml</url>
   <publisher><organization><name>CDISC</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#clinical-research</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#clinical-research</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept241</theme>
-  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/cdisc-odm</conformsTo>
+  <conformsTo>https://ioxml.org/catalog/entry/cdisc-odm</conformsTo>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

@@ -2,20 +2,20 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/eclass" kind="specification" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/eclass" kind="specification" xml:lang="en">
   <name>ECLASS</name>
   <assetType>Taxonomy</assetType>
   <description>A classification and product description standard for industrial products and services, with defined properties for each class. ECLASS XML is one of its exchange formats.</description>
   <url>https://eclass.eu/</url>
   <publisher><organization><name>ECLASS e.V.</name></organization></publisher>
   <datePublished>2000</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#knowledge-organization</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#product-engineering</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#product-catalogs</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#knowledge-organization</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#product-engineering</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#product-catalogs</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept607</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/bmecat</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/aas</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/bmecat</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/aas</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>oneOfSeveral</xmlRole>
   <record>

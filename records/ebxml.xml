@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/ebxml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/ebxml" kind="markupLanguage" xml:lang="en">
   <name>ebXML</name>
   <alternateName>Electronic Business using XML</alternateName>
   <assetType>Schema</assetType>
@@ -11,11 +11,11 @@
   <publisher><organization><name>OASIS</name></organization></publisher>
   <publisher><organization><name>UN/CEFACT</name></organization></publisher>
   <datePublished>2001</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#protocols-web-services</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#b2b</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#protocols-web-services</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#b2b</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept5657</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/ubl</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <lifecycle>at-risk</lifecycle>
   <statusNote>Still an ISO standard (ISO 15000), and the ebXML Registry underpins IHE XDS in healthcare. But in e-commerce practice most of its role has gone to UBL and UN/CEFACT CII. Proposed in the project document as an early test case for workplan step 3.</statusNote>

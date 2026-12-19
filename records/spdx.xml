@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/spdx" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/spdx" kind="markupLanguage" xml:lang="en">
   <name>SPDX</name>
   <alternateName>Software Package Data Exchange</alternateName>
   <assetType>Schema</assetType>
@@ -12,10 +12,10 @@
   <documentation>https://spdx.org/licenses/</documentation>
   <publisher><organization><name>Linux Foundation</name></organization></publisher>
   <datePublished>2011</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#preservation-rights</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#generic-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#preservation-rights</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#generic-metadata</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept6081</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/doap</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/doap</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>oneOfSeveral</xmlRole>
   <record>

@@ -4,6 +4,6 @@
 <config>
   <title>IOXML Catalog</title>
   <tagline>A curated directory of XML applications, across every field.</tagline>
-  <base-url>https://jeanpaoli.github.io/ioxml-catalog/</base-url>
-  <repository>jeanpaoli/ioxml-catalog</repository>
+  <base-url>https://ioxml.org/catalog/</base-url>
+  <repository>ioxml/catalog</repository>
 </config>

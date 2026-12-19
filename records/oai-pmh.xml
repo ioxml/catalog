@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/oai-pmh" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/oai-pmh" kind="markupLanguage" xml:lang="en">
   <name>OAI-PMH</name>
   <alternateName>Open Archives Initiative Protocol for Metadata Harvesting</alternateName>
   <assetType>Schema</assetType>
@@ -10,11 +10,11 @@
   <url>https://www.openarchives.org/pmh/</url>
   <publisher><organization><name>Open Archives Initiative</name></organization></publisher>
   <datePublished>2001</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#protocols-web-services</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#preservation-harvesting</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#protocols-web-services</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#preservation-harvesting</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept514</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dublin-core</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/oai-ore</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/dublin-core</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/oai-ore</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

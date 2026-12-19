@@ -2,18 +2,18 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/eag" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/eag" kind="markupLanguage" xml:lang="en">
   <name>EAG</name>
   <alternateName>Encoded Archival Guide</alternateName>
   <assetType>Schema</assetType>
   <description>Encoded Archival Guide: describes archival institutions, with their contact details, holdings, services and opening hours. Archives Portal Europe uses it to present the institutions behind its finding aids.</description>
   <url>https://www.archivesportaleurope.net/</url>
   <publisher><organization><name>Archives Portal Europe Foundation</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#archives</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#archives</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept492</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ead</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/eac-cpf</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/ead</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/eac-cpf</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

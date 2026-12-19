@@ -2,18 +2,18 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/animl" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/animl" kind="markupLanguage" xml:lang="en">
   <name>AnIML</name>
   <alternateName>Analytical Information Markup Language</alternateName>
   <assetType>Schema</assetType>
   <description>Analytical Information Markup Language: an XML format for analytical chemistry and biology data, such as chromatography and spectroscopy results, with their experimental context. It is developed under ASTM subcommittee E13.15.</description>
   <url>https://www.animl.org/</url>
   <publisher><organization><name>ASTM International</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#laboratory-data</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#chemicals-materials</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#laboratory-data</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#chemicals-materials</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept143</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/cml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/cml</relatedLink>
   <distribution>
     <name>Source repository</name>
     <accessUrl>https://sourceforge.net/projects/animl/</accessUrl>

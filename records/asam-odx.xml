@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/asam-odx" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/asam-odx" kind="markupLanguage" xml:lang="en">
   <name>ASAM ODX</name>
   <alternateName>Open Diagnostic data eXchange</alternateName>
   <assetType>Schema</assetType>
@@ -10,10 +10,10 @@
   <identifier schemaAgency="ISO">ISO 22901-1</identifier>
   <url>https://www.asam.net/standards/detail/mcd-2-d/</url>
   <publisher><organization><name>ASAM</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#automotive</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#automotive</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept14291</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/autosar-arxml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/autosar-arxml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

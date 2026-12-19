@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/cgmes" kind="specification" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/cgmes" kind="specification" xml:lang="en">
   <name>CIM / CGMES</name>
   <alternateName>Common Grid Model Exchange Standard</alternateName>
   <assetType>DomainModel</assetType>
@@ -12,12 +12,12 @@
   <url>https://www.entsoe.eu/data/cim/</url>
   <publisher><organization><name>ENTSO-E</name></organization></publisher>
   <publisher><organization><name>IEC TC 57</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#knowledge-organization</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#energy-utilities</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#knowledge-organization</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#energy-utilities</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept9508</theme>
-  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/rdf-xml</conformsTo>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/iec-61850-scl</relatedLink>
+  <conformsTo>https://ioxml.org/catalog/entry/rdf-xml</conformsTo>
+  <relatedLink>https://ioxml.org/catalog/entry/iec-61850-scl</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

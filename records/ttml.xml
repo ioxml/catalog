@@ -2,18 +2,18 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/ttml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/ttml" kind="markupLanguage" xml:lang="en">
   <name>TTML</name>
   <alternateName>Timed Text Markup Language</alternateName>
   <description>Timed Text Markup Language: the W3C format for subtitles and captions, with styling and timing. Its IMSC profiles are used by broadcasters and streaming services.</description>
   <documentation>https://www.w3.org/TR/ttml2/</documentation>
   <publisher><organization><name>W3C</name></organization></publisher>
   <datePublished>2010</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#multimedia-timed-text</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#audiovisual</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#multimedia-timed-text</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#audiovisual</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept478</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/smil</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ebucore</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/smil</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/ebucore</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

@@ -2,17 +2,17 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/xslt" kind="specification" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/xslt" kind="specification" xml:lang="en">
   <name>XSLT</name>
   <alternateName>XSL Transformations</alternateName>
   <description>A language for transforming XML documents into other XML documents, HTML, text or other formats. Version 3.0 (2017) adds streaming, packages and JSON support. This catalogue's own website is generated with XSLT 3.0.</description>
   <url>https://www.w3.org/TR/xslt-30/</url>
   <publisher><organization><name>W3C</name></organization></publisher>
   <datePublished>1999</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#transformation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#transformation</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xproc</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/xquery</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/xproc</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

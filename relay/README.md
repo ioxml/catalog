@@ -18,7 +18,7 @@ Browser (XForms form) ──POST──▶ Relay (Cloudflare Worker) ──▶ Gi
 
    ```bash
    wrangler deploy worker.js --name ioxml-relay --compatibility-date 2026-01-01 \
-     --var REPO:jeanpaoli/ioxml-catalog --var ALLOWED_ORIGIN:https://jeanpaoli.github.io
+     --var REPO:ioxml/catalog --var ALLOWED_ORIGIN:https://ioxml.org
    wrangler secret put GITHUB_TOKEN --name ioxml-relay
    ```
 

@@ -2,18 +2,18 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/pdbml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/pdbml" kind="markupLanguage" xml:lang="en">
   <name>PDBML</name>
   <assetType>Schema</assetType>
   <description>The XML representation of Protein Data Bank entries, the three-dimensional structures of proteins and nucleic acids, derived from the PDBx/mmCIF dictionary.</description>
   <url>https://pdbml.wwpdb.org/</url>
   <publisher><organization><name>wwPDB</name></organization></publisher>
   <datePublished>2005</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#spatial-3d</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#sequences-structures</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#spatial-3d</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#sequences-structures</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept3947</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/uniprot-xml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/uniprot-xml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>oneOfSeveral</xmlRole>
   <record>

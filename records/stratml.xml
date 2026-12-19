@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/stratml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/stratml" kind="markupLanguage" xml:lang="en">
   <name>StratML</name>
   <alternateName>Strategy Markup Language</alternateName>
   <assetType>Schema</assetType>
@@ -11,8 +11,8 @@
   <url>https://stratml.us/</url>
   <publisher><organization><name>StratML Community</name></organization></publisher>
   <publisher><organization><name>ISO</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#law-government</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#law-government</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept452</theme>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>

@@ -2,17 +2,17 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/eml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/eml" kind="markupLanguage" xml:lang="en">
   <name>EML</name>
   <alternateName>Ecological Metadata Language</alternateName>
   <assetType>Schema</assetType>
   <description>Ecological Metadata Language: a metadata standard for ecological and environmental datasets, describing who collected them, where, when, how, and the structure of each table. GBIF and DataONE use it.</description>
   <url>https://eml.ecoinformatics.org/</url>
   <publisher><organization><name>NCEAS</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#descriptive-metadata</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#biodiversity</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#descriptive-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#biodiversity</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept3964</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/darwin-core</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/darwin-core</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

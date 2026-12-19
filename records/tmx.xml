@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/tmx" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/tmx" kind="markupLanguage" xml:lang="en">
   <name>TMX</name>
   <alternateName>Translation Memory eXchange</alternateName>
   <assetType>Schema</assetType>
@@ -10,11 +10,11 @@
   <identifier schemaAgency="ETSI">ETSI GS LIS 002</identifier>
   <documentation>https://gala-global.org/tmx-14b</documentation>
   <publisher><organization><name>LISA</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#multilingual-terminology</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#terminology-translation</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#multilingual-terminology</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#terminology-translation</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept314</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/tbx</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/xliff</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/tbx</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <lifecycle>dormant</lifecycle>
   <statusNote>The specification has not changed since version 1.4b (2005); a 2.0 draft from 2007 was not pursued. LISA, its publisher, closed in 2011 and named ETSI as successor, which republished it as GS LIS 002 in 2013. GALA hosts the 2005 text. Translation tools still read and write TMX.</statusNote>

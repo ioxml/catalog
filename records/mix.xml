@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/mix" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/mix" kind="markupLanguage" xml:lang="en">
   <name>MIX</name>
   <alternateName>NISO Metadata for Images in XML</alternateName>
   <assetType>Schema</assetType>
@@ -11,11 +11,11 @@
   <url>https://www.loc.gov/standards/mix/</url>
   <publisher><organization><name>Library of Congress</name></organization></publisher>
   <publisher><organization><name>NISO</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#technical-metadata</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#digitization-ocr</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#technical-metadata</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#digitization-ocr</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept7411</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/mets</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/premis</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/mets</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/premis</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

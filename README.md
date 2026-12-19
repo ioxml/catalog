@@ -18,7 +18,7 @@ format by [Emmanuel Chateau-Dutier](https://github.com/emchateau), unchanged, wi
 fields. [How the IOXML Catalog uses markup-registry](#how-the-ioxml-catalog-uses-markup-registry),
 at the end of this file, explains how.
 
-**Website:** https://jeanpaoli.github.io/ioxml-catalog/
+**Website:** https://ioxml.org/catalog/ (until the ioxml.org domain is set up: https://ioxml.github.io/catalog/)
 
 ## How it works
 
@@ -112,17 +112,17 @@ Dublin Core `oai_dc` records ready for OAI-PMH (`data/dublin-core.xml`); an **RS
 
 ```xml
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/mei" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/mei" kind="markupLanguage" xml:lang="en">
   <name>MEI</name>
   <alternateName>Music Encoding Initiative</alternateName>
   <assetType>Schema</assetType>
   <description>A community-driven framework for encoding music notation…</description>
   <url>https://music-encoding.org/</url>
   <publisher><organization><name>Music Encoding Initiative</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#music-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#music</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#music-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#music</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept353</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/musicxml</relatedLink>
   <distribution>
     <name>Source repository</name>
     <accessUrl>https://github.com/music-encoding/music-encoding</accessUrl>
@@ -141,7 +141,7 @@ Dublin Core `oai_dc` records ready for OAI-PMH (`data/dublin-core.xml`); an **RS
 Needs Java 11 or later, and the format's submodule: clone with
 
 ```bash
-git clone --recurse-submodules https://github.com/jeanpaoli/ioxml-catalog.git
+git clone --recurse-submodules https://github.com/ioxml/catalog.git
 ```
 
 or, in an existing clone, run `git submodule update --init --recursive`. The XML tools (Saxon-HE, Jing, Xerces, SchXslt2) are

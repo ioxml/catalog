@@ -2,18 +2,18 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/dicom-sr" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/dicom-sr" kind="markupLanguage" xml:lang="en">
   <name>DICOM Structured Reporting</name>
   <assetType>Schema</assetType>
   <description>DICOM's model for structured reports: measurements, findings and coded observations linked to the images they describe. SR documents can be represented in DICOM Native XML and mapped to HL7 CDA.</description>
   <url>https://www.dicomstandard.org/</url>
   <publisher><organization><name>NEMA</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#text-encoding</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#medical-imaging</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#text-encoding</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#medical-imaging</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept241</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/dicom-native-xml</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/hl7-cda</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/dicom-native-xml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/hl7-cda</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>oneOfSeveral</xmlRole>
   <record>

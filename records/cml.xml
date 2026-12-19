@@ -2,18 +2,18 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/cml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/cml" kind="markupLanguage" xml:lang="en">
   <name>CML</name>
   <alternateName>Chemical Markup Language</alternateName>
   <description>Chemical Markup Language: an XML language for chemistry, covering molecules, reactions, spectra, crystallography and computational results. Created by Peter Murray-Rust and Henry Rzepa in the mid-1990s.</description>
   <url>https://www.xml-cml.org/</url>
   <publisher><organization><name>Peter Murray-Rust</name></organization></publisher>
   <publisher><organization><name>Henry Rzepa</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#chemicals-materials</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#chemicals-materials</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept143</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/thermoml</relatedLink>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/animl</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/thermoml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/animl</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

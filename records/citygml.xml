@@ -2,19 +2,19 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/citygml" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/citygml" kind="markupLanguage" xml:lang="en">
   <name>CityGML</name>
   <assetType>Schema</assetType>
   <description>An OGC standard for 3D models of cities and landscapes: buildings, roads, vegetation, water and terrain at several levels of detail. Used for urban planning, energy simulation and city digital twins.</description>
   <url>https://www.ogc.org/standards/citygml/</url>
   <publisher><organization><name>Open Geospatial Consortium</name></organization></publisher>
   <datePublished>2008</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#spatial-3d</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#geospatial</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#architecture-3d</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#spatial-3d</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#geospatial</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#architecture-3d</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept2148</theme>
-  <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/gml</conformsTo>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/ifcxml</relatedLink>
+  <conformsTo>https://ioxml.org/catalog/entry/gml</conformsTo>
+  <relatedLink>https://ioxml.org/catalog/entry/ifcxml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

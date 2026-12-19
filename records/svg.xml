@@ -2,7 +2,7 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/svg" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/svg" kind="markupLanguage" xml:lang="en">
   <name>SVG</name>
   <alternateName>Scalable Vector Graphics</alternateName>
   <assetType>Schema</assetType>
@@ -11,11 +11,11 @@
   <documentation>https://www.w3.org/TR/SVG2/</documentation>
   <publisher><organization><name>W3C</name></organization></publisher>
   <datePublished>2001</datePublished>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#graphics-math</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#presentation</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#graphics</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#graphics-math</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#presentation</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#graphics</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept523</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/mathml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/mathml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>primary</xmlRole>
   <record>

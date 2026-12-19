@@ -2,17 +2,17 @@
 <?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <resource xmlns="urn:markup-registry"
-  id="https://jeanpaoli.github.io/ioxml-catalog/entry/oagis" kind="markupLanguage" xml:lang="en">
+  id="https://ioxml.org/catalog/entry/oagis" kind="markupLanguage" xml:lang="en">
   <name>OAGIS</name>
   <alternateName>Open Applications Group Integration Specification</alternateName>
   <assetType>Schema</assetType>
   <description>Open Applications Group Integration Specification: a library of business messages, the Business Object Documents, for integrating enterprise applications in ordering, inventory, manufacturing and human resources.</description>
   <url>https://oagi.org/</url>
   <publisher><organization><name>Open Applications Group</name></organization></publisher>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/functions#data-exchange</theme>
-  <theme>https://jeanpaoli.github.io/ioxml-catalog/vocab/domains#b2b</theme>
+  <theme>https://ioxml.org/catalog/vocab/functions#data-exchange</theme>
+  <theme>https://ioxml.org/catalog/vocab/domains#b2b</theme>
   <theme>http://vocabularies.unesco.org/thesaurus/concept5657</theme>
-  <relatedLink>https://jeanpaoli.github.io/ioxml-catalog/entry/b2mml</relatedLink>
+  <relatedLink>https://ioxml.org/catalog/entry/b2mml</relatedLink>
   <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
   <xmlRole>oneOfSeveral</xmlRole>
   <record>

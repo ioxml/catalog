@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thank you for contributing! Fill in what you know; curators will complete the rest.
-        Prefer a friendlier form? Use the [website form](https://jeanpaoli.github.io/ioxml-catalog/contribute.html).
+        Prefer a friendlier form? Use the [website form](https://ioxml.org/catalog/contribute.html).
   - type: input
     id: title
     attributes: { label: "Name", placeholder: "e.g. MusicXML, Saxon" }

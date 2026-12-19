@@ -51,7 +51,7 @@
       <keyword>text-preprocessing</keyword>
       <keyword>web-scraping</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/adbar/trafilatura</codeRepository>
@@ -85,7 +85,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>C</programmingLanguage>
       <codeRepository>https://github.com/sparklemotion/nokogiri</codeRepository>
@@ -128,7 +128,7 @@
       <keyword>tickers</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/dgunning/edgartools</codeRepository>
@@ -159,7 +159,7 @@
       <keyword>xliff-editor</keyword>
       <keyword>xliff2</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/vslavik/poedit</codeRepository>
@@ -195,8 +195,8 @@
       <keyword>mermaid</keyword>
       <keyword>plantuml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mathml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mathml</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/asciidocfx/AsciidocFX</codeRepository>
@@ -232,7 +232,7 @@
       <keyword>typescript</keyword>
       <keyword>vexflow</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/opensheetmusicdisplay/opensheetmusicdisplay</codeRepository>
@@ -276,7 +276,7 @@
       <keyword>xml</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/sirixdb/sirix</codeRepository>
@@ -305,7 +305,7 @@
       <keyword>publishing</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/substance/texture</codeRepository>
@@ -339,8 +339,8 @@
       <keyword>sheetmusic</keyword>
       <keyword>svg</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/rism-digital/verovio</codeRepository>
@@ -369,9 +369,9 @@
       <keyword>xpath</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/BaseXdb/basex</codeRepository>
@@ -413,8 +413,8 @@
       <keyword>webid</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/owl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/owl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/AtomGraph/LinkedDataHub</codeRepository>
@@ -452,9 +452,9 @@
       <keyword>xrechnung</keyword>
       <keyword>zugferd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/ZUGFeRD/mustangproject</codeRepository>
@@ -491,13 +491,13 @@
       <keyword>xquery</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xproc</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xproc</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/eXist-db/exist</codeRepository>
@@ -529,9 +529,9 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ant</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ant</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/dita-ot/dita-ot</codeRepository>
@@ -562,7 +562,7 @@
       <keyword>xml</keyword>
       <keyword>xsl-fo</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsl-fo</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsl-fo</conformsTo>
     <software>
       <programmingLanguage>Lua</programmingLanguage>
       <codeRepository>https://github.com/speedata/publisher</codeRepository>
@@ -597,8 +597,8 @@
       <keyword>xrechnung-viewer</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Kotlin</programmingLanguage>
       <codeRepository>https://github.com/ZUGFeRD/quba-viewer</codeRepository>
@@ -633,9 +633,9 @@
       <keyword>xsd</keyword>
       <keyword>xsd-schema</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/itplr-kosit/validator</codeRepository>
@@ -672,10 +672,10 @@
       <keyword>xsl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/cii</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/cii</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/itplr-kosit/xrechnung-visualization</codeRepository>
@@ -710,7 +710,7 @@
       <keyword>marcxml</keyword>
       <keyword>open-source</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/marcxml</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/DigitalPlatform/dp2</codeRepository>
@@ -739,9 +739,9 @@
       <keyword>translation-tool</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tbx</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tmx</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tbx</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tmx</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/maxprograms-com/Swordfish</codeRepository>
@@ -774,12 +774,12 @@
       <keyword>xsd</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xinclude</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/relax-ng</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xinclude</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/lestrrat-go/helium</codeRepository>
@@ -807,7 +807,7 @@
       <keyword>s1000d</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/s1000d</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/s1000d</conformsTo>
     <software>
       <programmingLanguage>C</programmingLanguage>
       <codeRepository>https://github.com/kibook/s1kd-tools</codeRepository>
@@ -837,8 +837,8 @@
       <keyword>xpl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xforms</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xforms</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/ewg118/numishare</codeRepository>
@@ -878,12 +878,12 @@
       <keyword>xslt-developers</keyword>
       <keyword>xslt-stylesheet</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsl-fo</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsl-fo</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/Armatiek/xslweb</codeRepository>
@@ -912,8 +912,8 @@
       <keyword>html5</keyword>
       <keyword>markdown</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/jelovirt/org.lwdita</codeRepository>
@@ -942,8 +942,8 @@
       <keyword>xml</keyword>
       <keyword>xproc</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xproc</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xproc</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/Conal-Tuohy/XProc-Z</codeRepository>
@@ -979,8 +979,8 @@
       <keyword>transformation</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dcat</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dcat</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/SEMICeu/iso-19139-to-dcat-ap</codeRepository>
@@ -1010,8 +1010,8 @@
       <keyword>xsl-transformation</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/define-xml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/define-xml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/lexjansen/define-xml-2.0-stylesheets</codeRepository>
@@ -1043,9 +1043,9 @@
       <keyword>xsl-transformations</keyword>
       <keyword>xslt-files</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/kml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/kml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/thomasleplus/xsl-transformations</codeRepository>
@@ -1071,9 +1071,9 @@
       <keyword>peppol-bis</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/peppol-bis</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/peppol-bis</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/nordicsmartgovernment/nordicsmartgovernment</codeRepository>
@@ -1103,8 +1103,8 @@
       <keyword>premis</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/premis</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/premis</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/britsoftarchive/premissh</codeRepository>
@@ -1130,8 +1130,8 @@
       <keyword>automationml</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/automationml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/automationml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/AutomationML/AML-UA-XSLT</codeRepository>
@@ -1160,8 +1160,8 @@
       <keyword>transformation</keyword>
       <keyword>visualization</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/sbml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/sbml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/insysbio/SbmlViewer</codeRepository>
@@ -1188,7 +1188,7 @@
       <keyword>musicxml</keyword>
       <keyword>omr</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/Lucas0623z/NoteLite</codeRepository>
@@ -1220,8 +1220,8 @@
       <keyword>xpath-queries</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/hbi99/defiant.js</codeRepository>
@@ -1253,7 +1253,7 @@
       <keyword>omml</keyword>
       <keyword>ooxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/transpect/docx2tex</codeRepository>
@@ -1290,7 +1290,7 @@
       <keyword>text-editor</keyword>
       <keyword>word</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/fiduswriter/fiduswriter</codeRepository>
@@ -1333,7 +1333,7 @@
       <keyword>translations</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/box/mojito</codeRepository>
@@ -1372,7 +1372,7 @@
       <keyword>objective-cpp</keyword>
       <keyword>quickbook</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/boostorg/build</codeRepository>
@@ -1406,7 +1406,7 @@
       <keyword>notation</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/music-encoding/music-encoding</codeRepository>
@@ -1450,7 +1450,7 @@
       <keyword>stock-analysis</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/eddmpython/dartlab</codeRepository>
@@ -1481,7 +1481,7 @@
       <keyword>ubl21</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
     <software>
       <programmingLanguage>PHP</programmingLanguage>
       <codeRepository>https://github.com/num-num/ubl-invoice</codeRepository>
@@ -1515,8 +1515,8 @@
       <keyword>xslt</keyword>
       <keyword>xslt-files</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/phax/ph-schematron</codeRepository>
@@ -1545,8 +1545,8 @@
       <keyword>rdf</keyword>
       <keyword>yaz</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/marcxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/lcnetdev/marc2bibframe2</codeRepository>
@@ -1568,7 +1568,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/CC-BY-SA-4.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/PerseusDL/canonical-latinLit</codeRepository>
@@ -1601,7 +1601,7 @@
       <keyword>translation</keyword>
       <keyword>wiktionary</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/karlb/wikdict-gen</codeRepository>
@@ -1634,9 +1634,9 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ant</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ant</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/dita-ot/docs</codeRepository>
@@ -1668,7 +1668,7 @@
       <keyword>social-impact</keyword>
       <keyword>xforms</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xforms</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xforms</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/dimagi/commcare-android</codeRepository>
@@ -1696,8 +1696,8 @@
       <keyword>xquery</keyword>
       <keyword>xquery-ide</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/eXist-db/eXide</codeRepository>
@@ -1734,8 +1734,8 @@
       <keyword>vat</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/Ekwo-ai/ekwo-os</codeRepository>
@@ -1763,8 +1763,8 @@
       <keyword>nodejs</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/Quodatum/basex-node</codeRepository>
@@ -1808,8 +1808,8 @@
       <keyword>xslt</keyword>
       <keyword>xslt-template</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsl-fo</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsl-fo</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/cajuncoding/PdfTemplating.XslFO</codeRepository>
@@ -1838,10 +1838,10 @@
       <keyword>schematron</keyword>
       <keyword>xsl-fo</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsl-fo</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/relax-ng</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsl-fo</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/AntennaHouse/focheck</codeRepository>
@@ -1869,9 +1869,9 @@
       <keyword>xpath</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Clojure</programmingLanguage>
       <codeRepository>https://github.com/eerohele/sigel</codeRepository>
@@ -1905,7 +1905,7 @@
       <keyword>rst</keyword>
       <keyword>word</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
     <software>
       <programmingLanguage>Lua</programmingLanguage>
       <codeRepository>https://github.com/jason-fox/fox.jason.passthrough.pandoc</codeRepository>
@@ -1940,10 +1940,10 @@
       <keyword>xrechnung-validator-automation</keyword>
       <keyword>zugferd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/cii</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/cii</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/backoffice-plus/e-invoice-validator</codeRepository>
@@ -1973,8 +1973,8 @@
       <keyword>xslt</keyword>
       <keyword>xslt-stylesheet</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/define-xml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/define-xml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/lexjansen/define-xml-2.1-stylesheets</codeRepository>
@@ -2015,8 +2015,8 @@
       <keyword>xproc</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xproc</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xproc</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/nlbdev/nordic-epub3-dtbook-migrator</codeRepository>
@@ -2043,9 +2043,9 @@
       <keyword>s1000d</keyword>
       <keyword>schematron</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/s1000d</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/s1000d</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/Docuneering/S1000D-BREX-to-Schematron</codeRepository>
@@ -2089,8 +2089,8 @@
       <keyword>xpath</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>Pascal</programmingLanguage>
       <codeRepository>https://github.com/benibela/xidel</codeRepository>
@@ -2119,7 +2119,7 @@
       <keyword>python</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/KoalixSwitzerland/koalixcrm</codeRepository>
@@ -2156,7 +2156,7 @@
       <keyword>sheet-music</keyword>
       <keyword>sheet-music-viewer</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/Oh-Sheet-Team/oh-sheet</codeRepository>
@@ -2194,7 +2194,7 @@
       <keyword>sec-filings</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/agentii-ai/agentii-investment-intelligence</codeRepository>
@@ -2227,7 +2227,7 @@
       <keyword>translation</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>B4X</programmingLanguage>
       <codeRepository>https://github.com/xulihang/BasicCAT</codeRepository>
@@ -2267,7 +2267,7 @@
       <keyword>objective-cpp</keyword>
       <keyword>quickbook</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/bfgroup/b2</codeRepository>
@@ -2300,9 +2300,9 @@
       <keyword>xml-schema</keyword>
       <keyword>xsd-schema</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
     <software>
       <programmingLanguage>ANTLR</programmingLanguage>
       <codeRepository>https://github.com/OP-TED/eForms-SDK</codeRepository>
@@ -2338,9 +2338,9 @@
       <keyword>musicxml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/cemfi/meico</codeRepository>
@@ -2367,7 +2367,7 @@
       <keyword>marc21</keyword>
       <keyword>marcxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/marcxml</conformsTo>
     <software>
       <programmingLanguage>PHP</programmingLanguage>
       <codeRepository>https://github.com/scriptotek/php-marc</codeRepository>
@@ -2396,8 +2396,8 @@
       <keyword>tei</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/jhellingman/tei2html</codeRepository>
@@ -2424,8 +2424,8 @@
       <keyword>mathml</keyword>
       <keyword>tabular</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mathml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mathml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/transpect/xml2tex</codeRepository>
@@ -2456,8 +2456,8 @@
       <keyword>mathml</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mathml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mathml</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/dginev/latexml-oxide</codeRepository>
@@ -2487,7 +2487,7 @@
       <keyword>xml</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/zorba-processor/zorba</codeRepository>
@@ -2531,8 +2531,8 @@
       <keyword>xslfo</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsl-fo</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsl-fo</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/cajuncoding/ApacheFOP.Serverless</codeRepository>
@@ -2561,8 +2561,8 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xforms</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xforms</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/Saxonica/Saxon-Forms</codeRepository>
@@ -2594,8 +2594,8 @@
       <keyword>treebanks</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/Vincent-Carrier/oxytone</codeRepository>
@@ -2622,7 +2622,7 @@
       <keyword>library</keyword>
       <keyword>router</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/eeditiones/roaster</codeRepository>
@@ -2656,7 +2656,7 @@
       <keyword>visual-studio-code</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/jyjeanne/ditacraft</codeRepository>
@@ -2689,11 +2689,11 @@
       <keyword>ubl</keyword>
       <keyword>xrechnung</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/cii</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/peppol-bis</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/cii</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/peppol-bis</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/easybill/e-invoicing</codeRepository>
@@ -2724,9 +2724,9 @@
       <keyword>xquery</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/willemvlh/saxon-server</codeRepository>
@@ -2758,10 +2758,10 @@
       <keyword>xml-schema</keyword>
       <keyword>zugferd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/LandrixSoftware/validator-configuration-zugferd</codeRepository>
@@ -2798,10 +2798,10 @@
       <keyword>xsd</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/relax-ng</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/knroy/go-xml</codeRepository>
@@ -2845,8 +2845,8 @@
       <keyword>xsd-compiler</keyword>
       <keyword>xsdata</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/polyxml/PolyXML</codeRepository>
@@ -2880,7 +2880,7 @@
       <keyword>mro</keyword>
       <keyword>s1000d</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/s1000d</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/s1000d</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/emirhnkoc/ata-extended-lookup</codeRepository>
@@ -2913,7 +2913,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/gchq/stroom</codeRepository>
@@ -2957,7 +2957,7 @@
       <keyword>yue</keyword>
       <keyword>yue2</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/scragnog/HOT-Step-CPP</codeRepository>
@@ -2986,7 +2986,7 @@
       <keyword>xbrl</keyword>
       <keyword>xbrl-parser</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/manusimidt/py-xbrl</codeRepository>
@@ -3021,7 +3021,7 @@
       <keyword>operating-systems</keyword>
       <keyword>perl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
     <software>
       <codeRepository>https://github.com/shlomif/what-i-learned-from-porting-to-freebsd</codeRepository>
     </software>
@@ -3048,7 +3048,7 @@
       <keyword>translation</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/locize/xliff</codeRepository>
@@ -3080,7 +3080,7 @@
       <keyword>music-notation</keyword>
       <keyword>verovio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/mei-friend/mei-friend</codeRepository>
@@ -3114,7 +3114,7 @@
       <keyword>oclc</keyword>
       <keyword>worldcat</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/marcxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/BookOps-CAT/bookops-worldcat</codeRepository>
@@ -3157,7 +3157,7 @@
       <keyword>tei-xml</keyword>
       <keyword>typo3</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/kitodo/kitodo-presentation</codeRepository>
@@ -3188,7 +3188,7 @@
       <keyword>schematron-validation</keyword>
       <keyword>schematron-validator</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/phax/phorm</codeRepository>
@@ -3224,12 +3224,12 @@
       <keyword>xquery-support</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Kotlin</programmingLanguage>
       <codeRepository>https://github.com/rhdunn/xquery-intellij-plugin</codeRepository>
@@ -3258,7 +3258,7 @@
       <keyword>texture-editor</keyword>
       <keyword>texture-plugin</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/pkp/texture</codeRepository>
@@ -3302,7 +3302,7 @@
       <keyword>windows</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/kotuku-group/kotuku</codeRepository>
@@ -3335,8 +3335,8 @@
       <keyword>html5</keyword>
       <keyword>publishing</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/dita-bootstrap/dita-bootstrap.html</codeRepository>
@@ -3365,7 +3365,7 @@
       <keyword>python</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/delb-xml/delb-existdb</codeRepository>
@@ -3406,11 +3406,11 @@
       <keyword>xslt3</keyword>
       <keyword>zugferd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Pascal</programmingLanguage>
       <codeRepository>https://github.com/landrix/LandrixXML-for-Pascal</codeRepository>
@@ -3438,9 +3438,9 @@
       <keyword>tei</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/relax-ng</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/dracor-org/dracor-schema</codeRepository>
@@ -3481,9 +3481,9 @@
       <keyword>xsd</keyword>
       <keyword>xsd-schema</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
     <software>
       <programmingLanguage>Dockerfile</programmingLanguage>
       <codeRepository>https://github.com/leplusorg/docker-xml</codeRepository>
@@ -3525,10 +3525,10 @@
       <keyword>xsl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/cii</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/cii</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/jcthiele/xrechnung-visualization-codelist-resolve</codeRepository>
@@ -3557,7 +3557,7 @@
       <keyword>xsl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Astro</programmingLanguage>
       <codeRepository>https://github.com/miantiao-me/RSS.Beauty</codeRepository>
@@ -3583,7 +3583,7 @@
       <keyword>music-notation</keyword>
       <keyword>musicxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>LilyPond</programmingLanguage>
       <codeRepository>https://github.com/grame-cncm/libmusicxml</codeRepository>
@@ -3624,7 +3624,7 @@
       <keyword>typescript</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/chrisryugj/korean-dart-mcp</codeRepository>
@@ -3653,7 +3653,7 @@
       <keyword>xliff-manager</keyword>
       <keyword>xliff-validation</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/maxprograms-com/OpenXLIFF</codeRepository>
@@ -3687,7 +3687,7 @@
       <keyword>openmbee</keyword>
       <keyword>sysml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/Open-MBEE/exec-cameo-mdk</codeRepository>
@@ -3715,8 +3715,8 @@
       <keyword>mei-encoding</keyword>
       <keyword>xslt-stylesheet</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/music-encoding/encoding-tools</codeRepository>
@@ -3746,7 +3746,7 @@
       <keyword>parse</keyword>
       <keyword>streaming-api</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/marcxml</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/jiaola/marc4js</codeRepository>
@@ -3776,7 +3776,7 @@
       <keyword>transcription</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/d-flood/criticus</codeRepository>
@@ -3807,8 +3807,8 @@
       <keyword>xml</keyword>
       <keyword>xsd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/ISAITB/xml-validator</codeRepository>
@@ -3848,7 +3848,7 @@
       <keyword>text-mining</keyword>
       <keyword>xml-parser</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/rajdeepmondaldotcom/pmcgrab</codeRepository>
@@ -3870,7 +3870,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/odaata/HisTEI</codeRepository>
@@ -3906,10 +3906,10 @@
       <keyword>xquery</keyword>
       <keyword>xquery-support</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/xqdoc/xqdoc</codeRepository>
@@ -3939,8 +3939,8 @@
       <keyword>hacktoberfest</keyword>
       <keyword>nodejs</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/jelovirt/pdf-generator</codeRepository>
@@ -3972,10 +3972,10 @@
       <keyword>xpath</keyword>
       <keyword>xpointer</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xinclude</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpointer</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/relax-ng</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xinclude</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpointer</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/tayu0110/anyxml</codeRepository>
@@ -4003,9 +4003,9 @@
       <keyword>multi-arch-images</keyword>
       <keyword>tei-xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/peterstadler/existdb-docker</codeRepository>
@@ -4038,10 +4038,10 @@
       <keyword>ubl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/cii</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/ubl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/cii</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/ubl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/svanteschubert/Saxon-HE-enhanced-accuracy</codeRepository>
@@ -4072,8 +4072,8 @@
       <keyword>xrechnung</keyword>
       <keyword>zugferd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/ipax77/pax.XRechnung.NET</codeRepository>
@@ -4108,8 +4108,8 @@
       <keyword>xml-parser</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/C4J/Commander4j-Middleware</codeRepository>
@@ -4131,7 +4131,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/cabo/kramdown-rfc</codeRepository>
@@ -4160,7 +4160,7 @@
       <keyword>music-visualizer</keyword>
       <keyword>musicxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/lenmus/lomse</codeRepository>
@@ -4189,7 +4189,7 @@
       <keyword>xbrl-document</keyword>
       <keyword>xbrl-parser</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/JeffFerguson/gepsio</codeRepository>
@@ -4228,7 +4228,7 @@
       <keyword>xliff</keyword>
       <keyword>xliff2</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/IEvangelist/resource-translator</codeRepository>
@@ -4255,8 +4255,8 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/docbook/xslTNG</codeRepository>
@@ -4298,8 +4298,8 @@
       <keyword>wasm</keyword>
       <keyword>webassembly</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Typst</programmingLanguage>
       <codeRepository>https://github.com/bernsteining/scoryst</codeRepository>
@@ -4326,7 +4326,7 @@
       <keyword>iiif</keyword>
       <keyword>tei</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Shell</programmingLanguage>
       <codeRepository>https://github.com/recogito/recogito-studio</codeRepository>
@@ -4367,9 +4367,9 @@
       <keyword>xml</keyword>
       <keyword>xml-first</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/withanage/heimpt</codeRepository>
@@ -4404,11 +4404,11 @@
       <keyword>xquery</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/ebeshero/UpTransformation</codeRepository>
@@ -4430,7 +4430,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/BSD-2-Clause</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/msDesc/consolidated-tei-schema</codeRepository>
@@ -4459,10 +4459,10 @@
       <keyword>saxon</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/saxon</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/saxon</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/line-o/xbow</codeRepository>
@@ -4495,9 +4495,9 @@
       <keyword>xliff</keyword>
       <keyword>yandex-translate</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/jason-fox/fox.jason.translate.xliff</codeRepository>
@@ -4533,8 +4533,8 @@
       <keyword>python</keyword>
       <keyword>unicode-braille</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mathml</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mathml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/brailix/brailix</codeRepository>
@@ -4562,7 +4562,7 @@
       <keyword>marc21</keyword>
       <keyword>marcxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/marcxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/marcxml</conformsTo>
     <software>
       <programmingLanguage>mIRC Script</programmingLanguage>
       <codeRepository>https://github.com/dchud/mrrc</codeRepository>
@@ -4591,8 +4591,8 @@
       <keyword>library</keyword>
       <keyword>xar</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/eXistSolutions/exist-jwt</codeRepository>
@@ -4619,7 +4619,7 @@
       <keyword>validation</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/relax-ng</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/dholroyd/relaxng-rust</codeRepository>
@@ -4653,9 +4653,9 @@
       <keyword>xrechnung</keyword>
       <keyword>zugferd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/factur-x</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/factur-x</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/facturxapi/en16931-oracles</codeRepository>
@@ -4685,7 +4685,7 @@
       <keyword>optical-music-recognition</keyword>
       <keyword>pyqt6</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Jupyter Notebook</programmingLanguage>
       <codeRepository>https://github.com/Quackone/homr_gui</codeRepository>
@@ -4707,7 +4707,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/CC-BY-SA-4.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/OpenGreekAndLatin/First1KGreek</codeRepository>
@@ -4739,7 +4739,7 @@
       <keyword>sec-filings</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/siqiwang0712-commits/financial-risk-agent</codeRepository>
@@ -4769,7 +4769,7 @@
       <keyword>translation</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/rvanbekkum/vsc-xliff-sync</codeRepository>
@@ -4804,8 +4804,8 @@
       <keyword>plugin</keyword>
       <keyword>verovio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/kpaede/Verovio-Music-Renderer</codeRepository>
@@ -4833,7 +4833,7 @@
       <keyword>tei</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/BCDH/TEI-Completer</codeRepository>
@@ -4877,11 +4877,11 @@
       <keyword>xsd-validation</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/karlkauc/FreeXmlToolkit</codeRepository>
@@ -4903,7 +4903,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/cmsmcq/Aparecium</codeRepository>
@@ -4947,7 +4947,7 @@
       <keyword>flicker</keyword>
       <keyword>ripple</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
     <software>
       <programmingLanguage>Crystal</programmingLanguage>
       <codeRepository>https://github.com/wout/base_x</codeRepository>
@@ -4973,7 +4973,7 @@
       <keyword>jats</keyword>
       <keyword>jats-xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
     <software>
       <programmingLanguage>PHP</programmingLanguage>
       <codeRepository>https://github.com/Vitaliy-1/JATSParser</codeRepository>
@@ -5002,7 +5002,7 @@
       <keyword>linter</keyword>
       <keyword>vale</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
     <software>
       <programmingLanguage>YAML</programmingLanguage>
       <codeRepository>https://github.com/jhradilek/asciidoctor-dita-vale</codeRepository>
@@ -5030,9 +5030,9 @@
       <keyword>tei</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>Jupyter Notebook</programmingLanguage>
       <codeRepository>https://github.com/Pittsburgh-NEH-Institute/Institute-Materials-2020</codeRepository>
@@ -5060,8 +5060,8 @@
       <keyword>dragonquest</keyword>
       <keyword>reverse-engineering</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/showa-yojyo/dqbook</codeRepository>
@@ -5093,7 +5093,7 @@
       <keyword>xslt-templates</keyword>
       <keyword>xsltproc</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/DesignLiquido/xslt-processor</codeRepository>
@@ -5123,7 +5123,7 @@
       <keyword>xml</keyword>
       <keyword>xml-dom</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/webern/mx</codeRepository>
@@ -5151,7 +5151,7 @@
       <keyword>python37</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/kanedata/ixbrl-parse</codeRepository>
@@ -5187,7 +5187,7 @@
       <keyword>trabalhista</keyword>
       <keyword>tributario</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/AlissonSantos1/brasil-legal-skills</codeRepository>
@@ -5217,7 +5217,7 @@
       <keyword>sql-instrumentation-toolkit</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/j-sieben/PIT</codeRepository>
@@ -5251,7 +5251,7 @@
       <keyword>text-collection</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <codeRepository>https://github.com/pruizf/disco</codeRepository>
     </software>
@@ -5272,7 +5272,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/ediarum/ediarum.DB</codeRepository>
@@ -5302,8 +5302,8 @@
       <keyword>scielo-xml</keyword>
       <keyword>xml-schema</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/jats</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/jats</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/scieloorg/packtools</codeRepository>
@@ -5331,8 +5331,8 @@
       <keyword>thumbnailator</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/expkg-zone58/ex-thumbnailator</codeRepository>
@@ -5361,7 +5361,7 @@
       <keyword>dita</keyword>
       <keyword>dita-ot</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
     <software>
       <programmingLanguage>Ruby</programmingLanguage>
       <codeRepository>https://github.com/jhradilek/asciidoctor-dita-topic</codeRepository>
@@ -5387,8 +5387,8 @@
       <keyword>schematron</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/schematron</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/schematron</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/Deutsche-Digitale-Bibliothek/ddb-metadata-schematron-validation</codeRepository>
@@ -5428,8 +5428,8 @@
       <keyword>skos-rdf</keyword>
       <keyword>skos-xl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/exist-db</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/skos</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/exist-db</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/skos</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/magellanmeta-ai/magellan-exist-glossary</codeRepository>
@@ -5462,7 +5462,7 @@
       <keyword>suse</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/openSUSE/docbuild</codeRepository>
@@ -5503,7 +5503,7 @@
       <keyword>ux</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/AtomGraph/Web-Client</codeRepository>
@@ -5532,7 +5532,7 @@
       <keyword>musicxml</keyword>
       <keyword>web-audio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/infojunkie/musicxml-player</codeRepository>
@@ -5568,7 +5568,7 @@
       <keyword>securities</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/matthelmer/edinet-tools</codeRepository>
@@ -5598,7 +5598,7 @@
       <keyword>square-notation</keyword>
       <keyword>verovio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/DDMAL/Neon</codeRepository>
@@ -5628,7 +5628,7 @@
       <keyword>translation</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>PowerShell</programmingLanguage>
       <codeRepository>https://github.com/rvanbekkum/ps-xliff-sync</codeRepository>
@@ -5672,8 +5672,8 @@
       <keyword>xml-parser</keyword>
       <keyword>xpath</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
     <software>
       <programmingLanguage>4D</programmingLanguage>
       <codeRepository>https://github.com/pierpaolosichera/NormaTEI</codeRepository>
@@ -5695,7 +5695,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/dracor-org/dracor-api</codeRepository>
@@ -5727,7 +5727,7 @@
       <keyword>sphinx-doc</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/ansys/pyconverter-xml2py</codeRepository>
@@ -5754,8 +5754,8 @@
       <keyword>openapi</keyword>
       <keyword>restxq</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/acdh-oeaw/openapi4restxq</codeRepository>
@@ -5788,8 +5788,8 @@
       <keyword>suse</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/docbook</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/relax-ng</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/docbook</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/relax-ng</conformsTo>
     <software>
       <programmingLanguage>Shell</programmingLanguage>
       <codeRepository>https://github.com/openSUSE/geekodoc</codeRepository>
@@ -5818,7 +5818,7 @@
       <keyword>wso2</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/ballerina-platform/module-ballerina-xslt</codeRepository>
@@ -5853,7 +5853,7 @@
       <keyword>tablature</keyword>
       <keyword>tabs</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/FlatIO/embed-client</codeRepository>
@@ -5895,7 +5895,7 @@
       <keyword>typescript</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/stefanoamorelli/sec-edgar-toolkit</codeRepository>
@@ -5924,8 +5924,8 @@
       <keyword>music-notation</keyword>
       <keyword>xsl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/rettinghaus/MEILER</codeRepository>
@@ -5969,7 +5969,7 @@
       <keyword>xaml-markup-extension</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/wieslawsoltes/ProTranslate</codeRepository>
@@ -6006,7 +6006,7 @@
       <keyword>xml</keyword>
       <keyword>xml-schema</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/Living-with-machines/alto2txt</codeRepository>
@@ -6028,7 +6028,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/eeditiones/jinks</codeRepository>
@@ -6054,7 +6054,7 @@
       <keyword>manuscripts</keyword>
       <keyword>tei</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>XML</programmingLanguage>
       <codeRepository>https://github.com/wellcomecollection/wellcome-collection-tei</codeRepository>
@@ -6081,7 +6081,7 @@
       <keyword>publishing</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/dita</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/dita</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/rmraya/Conversa</codeRepository>
@@ -6108,8 +6108,8 @@
       <keyword>mvc</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/AdamSteffanick/mvc-xquery</codeRepository>
@@ -6134,7 +6134,7 @@
     <keywords>
       <keyword>converter</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/mybatis/ibatis2mybatis</codeRepository>
@@ -6172,8 +6172,8 @@
       <keyword>xpath</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>ANTLR</programmingLanguage>
       <codeRepository>https://github.com/kaby76/Trash</codeRepository>
@@ -6201,7 +6201,7 @@
       <keyword>omr</keyword>
       <keyword>optical-music-recognition</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/clquwu/Clarity-OMR</codeRepository>
@@ -6228,7 +6228,7 @@
       <keyword>xbrl</keyword>
       <keyword>xbrl-document</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/massive-com/xbrl-parser</codeRepository>
@@ -6259,7 +6259,7 @@
       <keyword>transposons</keyword>
       <keyword>variant-calling</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/tjiangHIT/rMETL</codeRepository>
@@ -6286,7 +6286,7 @@
       <keyword>xliff</keyword>
       <keyword>xliff2</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/daniel-sc/xliff-simple-merge</codeRepository>
@@ -6308,7 +6308,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/AndrewSales/XQS</codeRepository>
@@ -6336,7 +6336,7 @@
       <keyword>tei</keyword>
       <keyword>tei-xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/recogito/tei-standoffconverter-js</codeRepository>
@@ -6364,8 +6364,8 @@
       <keyword>permissions</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/basex</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/basex</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/willhoeft-it/basex-oauth2</codeRepository>
@@ -6409,7 +6409,7 @@
       <keyword>txt</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/firebearstudio/magento2-import-export-sample-files</codeRepository>
@@ -6442,7 +6442,7 @@
       <keyword>orchestral-score</keyword>
       <keyword>sheet-music</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/2033672081-glitch/NoteLens</codeRepository>
@@ -6484,8 +6484,8 @@
       <keyword>yaml</keyword>
       <keyword>yamllint</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>C</programmingLanguage>
       <codeRepository>https://github.com/libxmq/xmq</codeRepository>
@@ -6511,7 +6511,7 @@
       <keyword>vscode-extension</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/xbrlus/xule</codeRepository>
@@ -6542,7 +6542,7 @@
       <keyword>mpm-toolbox</keyword>
       <keyword>music</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/axelberndt/MPM-Toolbox</codeRepository>
@@ -6564,7 +6564,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/dots-suite/dots</codeRepository>
@@ -6592,7 +6592,7 @@
       <keyword>mods</keyword>
       <keyword>tei</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/slub/mets-mods2tei</codeRepository>
@@ -6636,7 +6636,7 @@
       <keyword>windows</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>Dart</programmingLanguage>
       <codeRepository>https://github.com/KhazP/Localization-Comparison-Tool</codeRepository>
@@ -6658,7 +6658,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/MichielCM/xsd2html2xml</codeRepository>
@@ -6695,7 +6695,7 @@
       <keyword>sheet-music</keyword>
       <keyword>transformer</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/kobimusic/copisteria</codeRepository>
@@ -6722,7 +6722,7 @@
       <keyword>ixbrl</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/cybermaggedon/ixbrl-reporter</codeRepository>
@@ -6763,8 +6763,8 @@
       <keyword>sheet-music</keyword>
       <keyword>smufl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Dart</programmingLanguage>
       <codeRepository>https://github.com/alessonqueirozdev-hub/flutter_notemus</codeRepository>
@@ -6786,7 +6786,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/DrRataplan/prettier-plugin-xquery</codeRepository>
@@ -6819,7 +6819,7 @@
       <keyword>tei</keyword>
       <keyword>tei-xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/SCDH/oxbytei</codeRepository>
@@ -6849,7 +6849,7 @@
       <keyword>typo3</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>PHP</programmingLanguage>
       <codeRepository>https://github.com/andersundsehr/grumphp-config</codeRepository>
@@ -6878,7 +6878,7 @@
       <keyword>ngx-http-xslt</keyword>
       <keyword>webdav</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/EvilVir/Nginx-Autoindex</codeRepository>
@@ -6912,7 +6912,7 @@
       <keyword>typescript</keyword>
       <keyword>web-audio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/Romanticjojo/Syrinx</codeRepository>
@@ -6947,7 +6947,7 @@
       <keyword>xbrl-csv</keyword>
       <keyword>xbrl-xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/dgm9704/Xoxo</codeRepository>
@@ -6978,7 +6978,7 @@
       <keyword>puppeteer</keyword>
       <keyword>scraping</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/engmsilva/scraping-das-mei</codeRepository>
@@ -7007,7 +7007,7 @@
       <keyword>linguistics</keyword>
       <keyword>neo-latin</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/nevenjovanovic/croatiae-auctores-latini-textus</codeRepository>
@@ -7040,8 +7040,8 @@
       <keyword>tei-xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/saw-leipzig/csv2cmi</codeRepository>
@@ -7075,9 +7075,9 @@
       <keyword>xslt</keyword>
       <keyword>xslt3</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/tim-riep/go-xslt</codeRepository>
@@ -7121,7 +7121,7 @@
       <keyword>xliff</keyword>
       <keyword>xss</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/ecogetaway/oss-language-inclusion</codeRepository>
@@ -7151,7 +7151,7 @@
       <keyword>xrechnung</keyword>
       <keyword>zugferd</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/bitbetterde/paperless-ngx-erechnung</codeRepository>
@@ -7181,8 +7181,8 @@
       <keyword>xpath</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/DeltaXML/vscode-xslt-tokenizer</codeRepository>
@@ -7209,7 +7209,7 @@
       <keyword>music-i18n</keyword>
       <keyword>musicxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/infojunkie/ireal-musicxml</codeRepository>
@@ -7253,7 +7253,7 @@
       <keyword>semantic-layer</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/RoboFinSystems/robosystems</codeRepository>
@@ -7293,7 +7293,7 @@
       <keyword>synthesia</keyword>
       <keyword>video-processing</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/adalkiran/lumachords</codeRepository>
@@ -7315,7 +7315,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/Quodatum/xqdoca</codeRepository>
@@ -7343,8 +7343,8 @@
       <keyword>tei</keyword>
       <keyword>tei-publisher</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/stazh/briefedition-escher</codeRepository>
@@ -7377,7 +7377,7 @@
       <keyword>weblate</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/anatolykopyl/mdx2xliff</codeRepository>
@@ -7399,7 +7399,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/BSD-2-Clause</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/sjones4/confluence-to-github</codeRepository>
@@ -7431,9 +7431,9 @@
       <keyword>xquery</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>C</programmingLanguage>
       <codeRepository>https://github.com/itod/panthro</codeRepository>
@@ -7468,7 +7468,7 @@
       <keyword>transposition</keyword>
       <keyword>typescript</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/madisonrickert/ableton-sheet-music-extension</codeRepository>
@@ -7512,7 +7512,7 @@
       <keyword>stock-market</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/zoharbabin/edgar_analytics</codeRepository>
@@ -7539,8 +7539,8 @@
       <keyword>mei</keyword>
       <keyword>tei</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/pfefferniels/probstuecke-digital</codeRepository>
@@ -7562,7 +7562,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/timathom/marc-schema</codeRepository>
@@ -7590,7 +7590,7 @@
       <keyword>image-viewer</keyword>
       <keyword>tei</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/silencesys/dh--image-annotation-tool</codeRepository>
@@ -7634,7 +7634,7 @@
       <keyword>xcstrings</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/Murzav/xcstrings-mcp</codeRepository>
@@ -7656,7 +7656,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/PRImA-Research-Lab/PAGE-XML</codeRepository>
@@ -7690,7 +7690,7 @@
       <keyword>sheet-music</keyword>
       <keyword>typesetting</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/madderscientist/jpFun</codeRepository>
@@ -7726,7 +7726,7 @@
       <keyword>tech-ml-dataset</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Clojure</programmingLanguage>
       <codeRepository>https://github.com/clojure-finance/edgarjure</codeRepository>
@@ -7764,7 +7764,7 @@
       <keyword>tex</keyword>
       <keyword>verovio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/manolisky/nota</codeRepository>
@@ -7793,7 +7793,7 @@
       <keyword>scholarly-editing</keyword>
       <keyword>tei</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/DigitalHumanitiesCraft/agentic-edition-pipeline</codeRepository>
@@ -7820,7 +7820,7 @@
       <keyword>xquery</keyword>
       <keyword>xquery-lang</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/phoenixmldb/phoenixmldb-xquery</codeRepository>
@@ -7846,7 +7846,7 @@
       <keyword>golang</keyword>
       <keyword>xliff</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xliff</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xliff</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/st3fan/xliff</codeRepository>
@@ -7876,7 +7876,7 @@
       <keyword>xhtml5</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/projectEndings/staticSearch</codeRepository>
@@ -7912,7 +7912,7 @@
       <keyword>qt5</keyword>
       <keyword>swig</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/canorusmusic/canorus</codeRepository>
@@ -7951,7 +7951,7 @@
       <keyword>securities</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/ajtgjmdjp/edinet-mcp</codeRepository>
@@ -7990,7 +7990,7 @@
       <keyword>vercel</keyword>
       <keyword>web-performance</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/lightlifedev/next-enterprise-ecommerce</codeRepository>
@@ -8020,8 +8020,8 @@
       <keyword>xslt</keyword>
       <keyword>xslt3</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/SCDH/dts-transformations</codeRepository>
@@ -8048,7 +8048,7 @@
       <keyword>tarot-cards</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/searge/tarot</codeRepository>
@@ -8078,8 +8078,8 @@
       <keyword>xpath2</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/StefH/XPath2.Net</codeRepository>
@@ -8111,7 +8111,7 @@
       <keyword>score</keyword>
       <keyword>singing-voice-synthesis</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/0x2b3bfa0/python-blobopera</codeRepository>
@@ -8155,7 +8155,7 @@
       <keyword>text-mining</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/gokhandogan180385/story-vs-numbers</codeRepository>
@@ -8182,7 +8182,7 @@
       <keyword>financeiro</keyword>
       <keyword>mei</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <codeRepository>https://github.com/Sideral-Tech/Pejota</codeRepository>
     </software>
@@ -8211,8 +8211,8 @@
       <keyword>web-development</keyword>
       <keyword>webapp</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>XQuery</programmingLanguage>
       <codeRepository>https://github.com/humboldtdigital/ProHD</codeRepository>
@@ -8234,7 +8234,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/kermitt2/Pub2TEI</codeRepository>
@@ -8263,7 +8263,7 @@
       <keyword>musicxml</keyword>
       <keyword>xml-serialization</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/Audiveris/proxymusic</codeRepository>
@@ -8307,7 +8307,7 @@
       <keyword>utility</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/catalyst-cooperative/ferc-xbrl-extractor</codeRepository>
@@ -8334,7 +8334,7 @@
       <keyword>mei</keyword>
       <keyword>python</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/jonathan-laco/Sistema-Financeiro</codeRepository>
@@ -8368,7 +8368,7 @@
       <keyword>tei-xml-files</keyword>
       <keyword>textual-criticism</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/emmcarbe/torchio</codeRepository>
@@ -8412,7 +8412,7 @@
       <keyword>xml-editor</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/XIMDEX/xcms</codeRepository>
@@ -8449,7 +8449,7 @@
       <keyword>score</keyword>
       <keyword>sibelius</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/tskovlund/mcp-score</codeRepository>
@@ -8489,7 +8489,7 @@
       <keyword>xbrl-parser</keyword>
       <keyword>xml-parser</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/stefanoamorelli/crabrl</codeRepository>
@@ -8518,7 +8518,7 @@
       <keyword>react</keyword>
       <keyword>verovio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/sherlock-iremus/sherlock-tonalities</codeRepository>
@@ -8551,7 +8551,7 @@
       <keyword>teinte</keyword>
       <keyword>verne</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/tei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/tei</conformsTo>
     <software>
       <codeRepository>https://github.com/oeuvres/verne</codeRepository>
     </software>
@@ -8579,7 +8579,7 @@
       <keyword>xsl-stylesheets</keyword>
       <keyword>xslt2</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/filak/hOCR-to-ALTO</codeRepository>
@@ -8604,7 +8604,7 @@
     <keywords>
       <keyword>musicxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/stringsync/musicxml</codeRepository>
@@ -8635,8 +8635,8 @@
       <keyword>xml-parsing</keyword>
       <keyword>xml-schema</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xsd</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xsd</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/altova/RaptorXML-Examples</codeRepository>
@@ -8669,7 +8669,7 @@
       <keyword>nunjucks</keyword>
       <keyword>website</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/siennamw/music-crash-courses</codeRepository>
@@ -8703,7 +8703,7 @@
       <keyword>xslt</keyword>
       <keyword>zim</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/xxyzz/wiktionary_stardict</codeRepository>
@@ -8740,7 +8740,7 @@
       <keyword>spectral-analysis</keyword>
       <keyword>vamp</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Jupyter Notebook</programmingLanguage>
       <codeRepository>https://github.com/gesellkammer/maelzel</codeRepository>
@@ -8769,7 +8769,7 @@
       <keyword>large-language-models</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Jupyter Notebook</programmingLanguage>
       <codeRepository>https://github.com/The-FinAI/FinTagging</codeRepository>
@@ -8806,8 +8806,8 @@
       <keyword>svg</keyword>
       <keyword>verovio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/mei</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/mei</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/samuelbradshaw/chorister-js</codeRepository>
@@ -8829,7 +8829,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/PeerJ/jats-conversion</codeRepository>
@@ -8858,7 +8858,7 @@
       <keyword>python</keyword>
       <keyword>python-library</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/MarcTheSpark/pymusicxml</codeRepository>
@@ -8884,7 +8884,7 @@
       <keyword>vscode-extension</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>CSS</programmingLanguage>
       <codeRepository>https://github.com/xbrlus/xule-editor</codeRepository>
@@ -8906,7 +8906,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/pkielgithub/SchemaLightener</codeRepository>
@@ -8950,7 +8950,7 @@
       <keyword>tuning</keyword>
       <keyword>typescript</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/Zachacious/MusicTheoryJS</codeRepository>
@@ -8993,7 +8993,7 @@
       <keyword>three-statement-model</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/datayoga-io/tracemodel</codeRepository>
@@ -9015,7 +9015,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/fogbeam/Quoddy</codeRepository>
@@ -9049,7 +9049,7 @@
       <keyword>vite</keyword>
       <keyword>web-audio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/gigliof/bach-to-basics</codeRepository>
@@ -9078,7 +9078,7 @@
       <keyword>xbrl</keyword>
       <keyword>xbrl-parser</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/aimabel-ai/esrs-xbrl-parser</codeRepository>
@@ -9104,7 +9104,7 @@
       <keyword>javascript</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/egh/xjslt</codeRepository>
@@ -9146,7 +9146,7 @@
       <keyword>webmidi</keyword>
       <keyword>wled</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/ztbishop/piano-trainer-studio</codeRepository>
@@ -9181,7 +9181,7 @@
       <keyword>typescript</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/cyanheads/secedgar-mcp-server</codeRepository>
@@ -9211,7 +9211,7 @@
       <keyword>report</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/dreizehnutters/NmapView</codeRepository>
@@ -9245,7 +9245,7 @@
       <keyword>parser</keyword>
       <keyword>parsing</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/hedgetechllc/musicxml</codeRepository>
@@ -9278,7 +9278,7 @@
       <keyword>streamlit-dashboard</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/Autonomy-Data-Unit/germ-demo</codeRepository>
@@ -9300,7 +9300,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Unlicense</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/phpcfdi/resources-sat-xml</codeRepository>
@@ -9331,7 +9331,7 @@
       <keyword>music21</keyword>
       <keyword>musicxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/melodysium/harmonimation</codeRepository>
@@ -9359,7 +9359,7 @@
       <keyword>xbrl</keyword>
       <keyword>xbrl-parser</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/exitplanner/xbrl-parser</codeRepository>
@@ -9392,7 +9392,7 @@
       <keyword>xslt</keyword>
       <keyword>xslt-stylesheet</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>CSS</programmingLanguage>
       <codeRepository>https://github.com/fileformat/rss.style</codeRepository>
@@ -9431,7 +9431,7 @@
       <keyword>vexflow</keyword>
       <keyword>web-midi</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/ya-luotao/dacapo</codeRepository>
@@ -9475,7 +9475,7 @@
       <keyword>xbrl</keyword>
       <keyword>zusammenfassende-meldung</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/encircle360-oss/steuerbote</codeRepository>
@@ -9497,7 +9497,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/vlmantova/bookml</codeRepository>
@@ -9533,7 +9533,7 @@
       <keyword>swift-package</keyword>
       <keyword>swiftui</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Swift</programmingLanguage>
       <codeRepository>https://github.com/jiyimeta/swift-sheet-music</codeRepository>
@@ -9567,7 +9567,7 @@
       <keyword>multi-agent</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/matthelmer/kabu-agent</codeRepository>
@@ -9606,8 +9606,8 @@
       <keyword>xq</keyword>
       <keyword>xquery</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xquery</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xquery</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/spali/go-xq</codeRepository>
@@ -9638,7 +9638,7 @@
       <keyword>xsl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Ruby</programmingLanguage>
       <codeRepository>https://github.com/yegor256/xcop</codeRepository>
@@ -9682,7 +9682,7 @@
       <keyword>sheetmusic</keyword>
       <keyword>tflite</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/Luckolite/Score-Reader</codeRepository>
@@ -9711,7 +9711,7 @@
       <keyword>llm-evaluation</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Jupyter Notebook</programmingLanguage>
       <codeRepository>https://github.com/The-FinAI/FinAuditing</codeRepository>
@@ -9739,7 +9739,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/EPA-WG/custom-element</codeRepository>
@@ -9770,7 +9770,7 @@
       <keyword>piano</keyword>
       <keyword>transcription</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/mqtik/muse</codeRepository>
@@ -9807,7 +9807,7 @@
       <keyword>typescript</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/yesc97/biopharma-catalyst-mcp</codeRepository>
@@ -9829,7 +9829,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/asoio/ksef-xslt</codeRepository>
@@ -9862,7 +9862,7 @@
       <keyword>python-client</keyword>
       <keyword>score</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/FlatIO/api-client-python</codeRepository>
@@ -9906,7 +9906,7 @@
       <keyword>statistics</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/arhancanli/canlicapital</codeRepository>
@@ -9932,7 +9932,7 @@
       <keyword>si-ubl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/peppolautoriteit-nl/validation</codeRepository>
@@ -9962,7 +9962,7 @@
       <keyword>omr</keyword>
       <keyword>python</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/Tsukamotoshio/SumisoraOMR</codeRepository>
@@ -9990,8 +9990,8 @@
       <keyword>xpath</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/FrendsPlatform/Frends.Xml</codeRepository>
@@ -10031,7 +10031,7 @@
       <keyword>typescript</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/RoboFinSystems/roboinvestor-app</codeRepository>
@@ -10053,7 +10053,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/CC0-1.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/lcnetdev/bibframe2marc</codeRepository>
@@ -10096,7 +10096,7 @@
       <keyword>web-midi</keyword>
       <keyword>webassembly</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/KunalGehlot/OpenTiles</codeRepository>
@@ -10140,7 +10140,7 @@
       <keyword>regulatory-reporting</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/nKiNk/openKINDart</codeRepository>
@@ -10162,7 +10162,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/FaultierSP/zugferd_rust</codeRepository>
@@ -10196,7 +10196,7 @@
       <keyword>python</keyword>
       <keyword>stem-separation</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/revoydotdev/demixer</codeRepository>
@@ -10228,7 +10228,7 @@
       <keyword>tool-calling</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/AmirDehkordi/FundamentalTracker</codeRepository>
@@ -10259,7 +10259,7 @@
       <keyword>xslt</keyword>
       <keyword>xunit</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>C#</programmingLanguage>
       <codeRepository>https://github.com/gabrielweyer/xunit-to-junit</codeRepository>
@@ -10295,7 +10295,7 @@
       <keyword>vue</keyword>
       <keyword>wails</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/HAYASAKA7/HAYA-TAB</codeRepository>
@@ -10331,7 +10331,7 @@
       <keyword>xbrl-parser</keyword>
       <keyword>xbrl-taxonomy</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/baimmm6767/sec-data</codeRepository>
@@ -10363,7 +10363,7 @@
       <keyword>quickstart</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/boostorg/docca</codeRepository>
@@ -10396,7 +10396,7 @@
       <keyword>python</keyword>
       <keyword>sheet-music</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/jzjzzzzzzz/PDFtoMSCZ</codeRepository>
@@ -10435,7 +10435,7 @@
       <keyword>typescript</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/xang1234/market-agent</codeRepository>
@@ -10478,7 +10478,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/andre-st/amazon-wishless</codeRepository>
@@ -10513,7 +10513,7 @@
       <keyword>python</keyword>
       <keyword>smb-dataset</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Jupyter Notebook</programmingLanguage>
       <codeRepository>https://github.com/dasrinkana/notes2tone</codeRepository>
@@ -10547,7 +10547,7 @@
       <keyword>streamlit</keyword>
       <keyword>xbrl</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xbrl</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xbrl</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/Cesium1377/ai-financial-intelligence-platform</codeRepository>
@@ -10575,7 +10575,7 @@
       <keyword>libxslt</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Go</programmingLanguage>
       <codeRepository>https://github.com/wamuir/go-xslt</codeRepository>
@@ -10618,7 +10618,7 @@
       <keyword>sheet-music</keyword>
       <keyword>vexflow</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/IlyaSkorik/scoreflow</codeRepository>
@@ -10640,7 +10640,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/oasis-open/dita-stylesheets</codeRepository>
@@ -10683,7 +10683,7 @@
       <keyword>remote-mcp</keyword>
       <keyword>sheet-music</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/HaiyiMei/scorestarling-plugins</codeRepository>
@@ -10705,7 +10705,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/evt-project/evt-builder</codeRepository>
@@ -10739,7 +10739,7 @@
       <keyword>sheet-music</keyword>
       <keyword>verovio</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/narnau/yapscore</codeRepository>
@@ -10768,7 +10768,7 @@
       <keyword>xsl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/yegor256/xsline</codeRepository>
@@ -10801,7 +10801,7 @@
       <keyword>sequencer</keyword>
       <keyword>yue2</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/li-Ko-Ko/Lingfeng</codeRepository>
@@ -10832,7 +10832,7 @@
       <keyword>xslt</keyword>
       <keyword>xslt-stylesheet</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/jmangori/CDISC-ODM-XML-CRF-SDTM-Annotations</codeRepository>
@@ -10866,7 +10866,7 @@
       <keyword>pdf</keyword>
       <keyword>sheet-music</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/starpacker/music_translator</codeRepository>
@@ -10892,7 +10892,7 @@
       <keyword>json-schema</keyword>
       <keyword>xacml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/authzforce/xacml-json-model</codeRepository>
@@ -10925,7 +10925,7 @@
       <keyword>osc</keyword>
       <keyword>ruby</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Ruby</programmingLanguage>
       <codeRepository>https://github.com/javier-sy/musa-dsl</codeRepository>
@@ -10953,7 +10953,7 @@
       <keyword>php</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>PHP</programmingLanguage>
       <codeRepository>https://github.com/osnosn/autoindex</codeRepository>
@@ -10983,7 +10983,7 @@
       <keyword>omr</keyword>
       <keyword>recognition</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/CVC-DAG/comref-converter</codeRepository>
@@ -11024,7 +11024,7 @@
       <keyword>xsl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Ruby</programmingLanguage>
       <codeRepository>https://github.com/planio-gmbh/plaintext</codeRepository>
@@ -11058,7 +11058,7 @@
       <keyword>sheet-music</keyword>
       <keyword>windows-app</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/tomermayost/pdf2musescore</codeRepository>
@@ -11080,7 +11080,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/ediarum/ediarum.BASE.edit</codeRepository>
@@ -11118,7 +11118,7 @@
       <keyword>score-synchronization</keyword>
       <keyword>score-visualization</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>PHP</programmingLanguage>
       <codeRepository>https://github.com/Planetbiru/MusicXML</codeRepository>
@@ -11140,7 +11140,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/EUPL-1.2</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/OP-TED/ted-xml-data-converter</codeRepository>
@@ -11171,7 +11171,7 @@
       <keyword>music-production</keyword>
       <keyword>musicxml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/shuaige121/melody-to-arrangement</codeRepository>
@@ -11193,7 +11193,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/LEMS/LEMS</codeRepository>
@@ -11227,7 +11227,7 @@
       <keyword>musicxml</keyword>
       <keyword>python</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/cumakurt/sirenum</codeRepository>
@@ -11253,7 +11253,7 @@
       <keyword>dita-ot-plugin</keyword>
       <keyword>terminology</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/stefan-jung/org.jung.terminology</codeRepository>
@@ -11287,7 +11287,7 @@
       <keyword>web-audio</keyword>
       <keyword>web-midi</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>TypeScript</programmingLanguage>
       <codeRepository>https://github.com/sunstrikes/auto-fingering</codeRepository>
@@ -11315,7 +11315,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/bartneck/swiML</codeRepository>
@@ -11347,7 +11347,7 @@
       <keyword>wasm</keyword>
       <keyword>webassembly</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/kent-tokyo/acorde</codeRepository>
@@ -11376,7 +11376,7 @@
       <keyword>mycore</keyword>
       <keyword>research-data-repository</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/MyCoRe-Org/mir</codeRepository>
@@ -11408,7 +11408,7 @@
       <keyword>tkinter</keyword>
       <keyword>windows</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/Messansio/vertSheet</codeRepository>
@@ -11430,7 +11430,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/sts4i/sts4i-tools</codeRepository>
@@ -11464,7 +11464,7 @@
       <keyword>pdf</keyword>
       <keyword>sibelius</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Python</programmingLanguage>
       <codeRepository>https://github.com/jhenin/ungrave</codeRepository>
@@ -11493,7 +11493,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/KWARC/rust-libxslt</codeRepository>
@@ -11523,7 +11523,7 @@
       <keyword>rust</keyword>
       <keyword>tauri</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>Rust</programmingLanguage>
       <codeRepository>https://github.com/Sreyas-Sreelal/acoustino</codeRepository>
@@ -11545,7 +11545,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/doriantaylor/xslt-rdfa</codeRepository>
@@ -11587,7 +11587,7 @@
       <keyword>tool</keyword>
       <keyword>tools</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/yuuhipro/PiezoPlay</codeRepository>
@@ -11609,7 +11609,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/doriantaylor/xslt-transclusion</codeRepository>
@@ -11644,7 +11644,7 @@
       <keyword>vue</keyword>
       <keyword>vuejs</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/musicxml</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/musicxml</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/dt1/butternotes</codeRepository>
@@ -11673,7 +11673,7 @@
       <keyword>productivity</keyword>
       <keyword>tool</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/mrwatson-de/fmCheckMate-XSLT</codeRepository>
@@ -11695,7 +11695,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/cimug-org/CIMTool-Builders-Library</codeRepository>
@@ -11717,7 +11717,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/Wilfred/ReVo-utilities</codeRepository>
@@ -11752,7 +11752,7 @@
       <keyword>xlsx</keyword>
       <keyword>xlsxwriter</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/PubData2XL/PubData2XL</codeRepository>
@@ -11774,7 +11774,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/AGPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/wmjordan/longyusheng.org</codeRepository>
@@ -11804,7 +11804,7 @@
       <keyword>xsl</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/objectionary/xax</codeRepository>
@@ -11841,7 +11841,7 @@
       <keyword>webassembly</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/spcbeck/xhtml5x</codeRepository>
@@ -11863,7 +11863,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/majlis-erc/manuForma</codeRepository>
@@ -11885,7 +11885,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/JohnWCartmell/ERScript</codeRepository>
@@ -11907,7 +11907,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/gchq/stroom-content</codeRepository>
@@ -11929,7 +11929,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/ajnyga/embedGalley</codeRepository>
@@ -11951,7 +11951,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/galtm/xslt-accumulator-tools</codeRepository>
@@ -11982,7 +11982,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/ieg-dhr/DigitaleEditorikDMGK</codeRepository>
@@ -12004,7 +12004,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/sgmlguru/xproc-batch</codeRepository>
@@ -12026,7 +12026,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/GoyaPtyLtd/BaseElements-DDR-XSLT</codeRepository>
@@ -12051,7 +12051,7 @@
     <keywords>
       <keyword>dita-ot-plugin</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/oxygenxml/dita-export-map</codeRepository>
@@ -12083,7 +12083,7 @@
       <keyword>xslt</keyword>
       <keyword>xslt-stylesheet</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/tarachom/Configurator3</codeRepository>
@@ -12112,7 +12112,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/lazy-eggplant/vs.templ</codeRepository>
@@ -12134,7 +12134,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/AKS-DHLAB/TEI-RAG</codeRepository>
@@ -12156,7 +12156,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/laboratory50/espd-docbook</codeRepository>
@@ -12178,7 +12178,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/ykzts/coloring-xml.xslt</codeRepository>
@@ -12200,7 +12200,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/austriapro/ebinterface-mappings</codeRepository>
@@ -12222,7 +12222,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/oxygenxml/dita-refactoring-examples</codeRepository>
@@ -12248,7 +12248,7 @@
       <keyword>xml</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/mricaud/xml-utilities</codeRepository>
@@ -12270,7 +12270,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/navikt/tjenestespesifikasjoner</codeRepository>
@@ -12300,7 +12300,7 @@
       <keyword>stylesheets</keyword>
       <keyword>validation-schema</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/erc-dharma/project-documentation</codeRepository>
@@ -12333,7 +12333,7 @@
       <keyword>xsl</keyword>
       <keyword>yealink</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/blacksenator/fbcontactconv</codeRepository>
@@ -12355,7 +12355,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/shoedler/vscode-xsl-transform</codeRepository>
@@ -12386,7 +12386,7 @@
       <keyword>youtube-playlist</keyword>
       <keyword>youtube-video</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>PHP</programmingLanguage>
       <codeRepository>https://github.com/pgooood/youtube-playlists-viewer</codeRepository>
@@ -12415,7 +12415,7 @@
       <keyword>svg</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>HTML</programmingLanguage>
       <codeRepository>https://github.com/AndreasHeese/4sg</codeRepository>
@@ -12437,7 +12437,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/greystate/XSLT-Reference</codeRepository>
@@ -12459,7 +12459,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/SingleFaceToIndustry/bis_presentation_xslt</codeRepository>
@@ -12481,7 +12481,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/GPL-3.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/Virgile-Dauge/facturix</codeRepository>
@@ -12510,7 +12510,7 @@
       <keyword>sat</keyword>
       <keyword>xml</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/tuxsoul/sat-cfdi</codeRepository>
@@ -12541,7 +12541,7 @@
       <keyword>system-engineering</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/antonysigma/mbse-lite</codeRepository>
@@ -12563,7 +12563,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/MIT</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/VinceFINET/sf-xslt-transformer</codeRepository>
@@ -12585,7 +12585,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/GPL-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/ACSPRI/queXML</codeRepository>
@@ -12607,7 +12607,7 @@
       </person>
     </publisher>
     <license>https://spdx.org/licenses/CC0-1.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/SmolSoftBoi/sdscom-xsl</codeRepository>
@@ -12629,7 +12629,7 @@
       </organization>
     </publisher>
     <license>https://spdx.org/licenses/Apache-2.0</license>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>XSLT</programmingLanguage>
       <codeRepository>https://github.com/sonar-xsl/Sonar-XSL-Plugin</codeRepository>
@@ -12659,7 +12659,7 @@
       <keyword>xslcompiledtransform</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Visual Basic .NET</programmingLanguage>
       <codeRepository>https://github.com/perez987/HTML-from-XML-XSL-with-VisualStudio</codeRepository>
@@ -12686,7 +12686,7 @@
       <keyword>static-analysis</keyword>
       <keyword>xslt</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>Java</programmingLanguage>
       <codeRepository>https://github.com/polystat/far</codeRepository>
@@ -12715,7 +12715,7 @@
       <keyword>xslt</keyword>
       <keyword>xslt-stylesheet</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xslt</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xslt</conformsTo>
     <software>
       <programmingLanguage>JavaScript</programmingLanguage>
       <codeRepository>https://github.com/mertkayikci/xslt-web-editor</codeRepository>
@@ -12776,7 +12776,7 @@
       <keyword>xml-parser</keyword>
       <keyword>xpath</keyword>
     </keywords>
-    <conformsTo>https://jeanpaoli.github.io/ioxml-catalog/entry/xpath</conformsTo>
+    <conformsTo>https://ioxml.org/catalog/entry/xpath</conformsTo>
     <software>
       <programmingLanguage>C++</programmingLanguage>
       <codeRepository>https://github.com/zeux/pugixml</codeRepository>
