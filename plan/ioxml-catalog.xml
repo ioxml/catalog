@@ -55,6 +55,10 @@
       <Description>The best way to demonstrate the value of XML technologies is to use them: the directory itself is built with XML technologies only.</Description>
     </Value>
     <Value>
+      <Name>Built with the help of Claude</Name>
+      <Description>The code, the records and the pages were written with the help of Claude, an AI model. People lead the project: they decide what it does, check the work, and curate every entry.</Description>
+    </Value>
+    <Value>
       <Name>Human curation</Name>
       <Description>An authoritative directory needs human curation. The catalogue follows a hybrid model: suggestions, whether submitted by people or one day harvested automatically, become candidate entries, and are published only after a curator has validated them. Every record shows its curation state: the seed entries of this prototype are marked Draft until a curator reviews them.</Description>
     </Value>

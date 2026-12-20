@@ -421,7 +421,7 @@
               <div class="cols">
                 <div>
                   <b>IOXML Catalog</b>
-                  <p>{$tagline} Curated by people, built with XML technologies.</p>
+                  <p>{$tagline} Curated by people, built with XML technologies and with the help of Claude.</p>
                 </div>
                 <div>
                   <b>Browse</b>

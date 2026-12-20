@@ -2,7 +2,8 @@
 
 A curated directory of XML applications across every field: standards and vocabularies,
 languages, software and projects. It is built with XML technologies only, as part of the IOXML
-community initiative.
+community initiative. It was built with the help of Claude; people lead the project and curate its
+entries.
 
 This catalogue was developed from a document describing the needs for an XML standards and
 tools registry, spearheaded by [Emmanuel Chateau-Dutier](https://github.com/emchateau). This
