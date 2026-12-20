@@ -69,7 +69,7 @@
     </div>
   </xsl:template>
 
-  <!-- The card on the home page, below the search -->
+  <!-- The card on the home page, below the introduction and search -->
   <xsl:template name="pick-card">
     <xsl:for-each select="$todays-pick">
       <xsl:variable name="full" select="f:pick-repo(.)"/>
@@ -77,20 +77,16 @@
           || '&amp;body=' || encode-for-uri('Opening this issue hides ' || $full || ' from the home page of the IOXML Catalog '
           || '(XML project of the day), if you are a curator. If you are not, a curator will read it.'
           || codepoints-to-string(10) || codepoints-to-string(10) || 'Why (optional): ')"/>
-      <article class="pick" aria-label="XML project of the day">
-        <div class="pick-label">XML project of the day <span>{format-date(f:pick-date(.), '[D] [MNn] [Y]')}</span></div>
-        <h3><a href="{r:url[1]}">{r:name[1]}</a><small>{$full}</small></h3>
+      <section class="today" aria-labelledby="today-h">
+        <h2 id="today-h">XML project of the day <span class="date">{format-date(f:pick-date(.), '[MNn] [D]')}</span></h2>
+        <p class="today-name"><a href="{r:url[1]}">{r:name[1]}</a><xsl:text> </xsl:text><span class="repo">{$full}</span></p>
         <p>{r:description[1]}</p>
         <xsl:call-template name="pick-chips"><xsl:with-param name="p" select="."/></xsl:call-template>
-        <div class="pick-links">
-          <a class="go" href="{r:url[1]}">View the project →</a>
-          <a class="past" href="daily.html">Past picks →</a>
-        </div>
-        <div class="pick-hide">
+        <p class="today-links"><a href="{r:url[1]}">View the project</a><a href="daily.html">Past picks</a></p>
+        <p class="pick-hide">
           {if (f:pick-curation(.) = 'approved') then 'Chosen by a curator.' else 'Chosen automatically from public repositories.'}
-          <a href="{$hide-url}">Hide this pick</a> (curators only)
-        </div>
-      </article>
+          <a href="{$hide-url}">Hide this pick</a> (curators only)</p>
+      </section>
     </xsl:for-each>
   </xsl:template>
 

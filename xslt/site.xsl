@@ -340,9 +340,8 @@
   </xsl:template>
 
   <!-- ============================================================ -->
-  <!-- Page shell                                                   -->
+  <!-- Page shell                                                    -->
   <!-- ============================================================ -->
-
   <xsl:template name="page">
     <xsl:param name="file" as="xs:string"/>
     <xsl:param name="title" as="xs:string"/>
@@ -373,64 +372,54 @@
           <xsl:sequence select="$head"/>
         </head>
         <body>
-          <header class="site-header{if ($dark) then ' on-dark' else ''}">
+          <a class="skip" href="#main">Skip to content</a>
+          <header class="site-header">
             <div class="wrap">
-              <a class="brand" href="{$root}index.html">
-                <img class="brand-mark" src="{$root}assets/logo.svg" alt=""/>
-                <span class="brand-name">IO<span>XML</span> Catalog</span>
-              </a>
+              <a class="brand" href="{$root}index.html">IOXML Catalog</a>
               <nav class="nav" aria-label="Main">
-                <xsl:for-each select="(['entries', 'Entries'], ['functions', 'Functions'], ['domains', 'Domains'],
+                <xsl:for-each select="(['entries', 'All entries'], ['functions', 'By function'], ['domains', 'By field'],
                                        ['stewardship', 'Status'], ['about', 'About'])">
                   <a href="{$root}{?1}.html">
-                    <xsl:if test="?1 = $current"><xsl:attribute name="class">current</xsl:attribute></xsl:if>
-                    {?2}
-                  </a>
+                    <xsl:if test="?1 = $current"><xsl:attribute name="aria-current">page</xsl:attribute></xsl:if>{?2}</a>
                 </xsl:for-each>
-                <a class="cta" href="{$root}contribute.html">Suggest<span class="cta-long"> an application</span></a>
+                <a class="cta" href="{$root}contribute.html">Suggest an application</a>
               </nav>
             </div>
           </header>
-          <main>
+          <main id="main">
             <xsl:sequence select="$content"/>
           </main>
           <footer class="site-footer">
             <div class="wrap">
               <div class="cols">
                 <div>
-                  <a class="brand" href="{$root}index.html">
-                    <img class="brand-mark" src="{$root}assets/logo.svg" alt=""/>
-                    <span class="brand-name">IO<span>XML</span> Catalog</span>
-                  </a>
-                  <p>{$tagline} Curated by people, built entirely with XML technologies.</p>
+                  <b>IOXML Catalog</b>
+                  <p>{$tagline} Curated by people, built with XML technologies.</p>
                 </div>
                 <div>
-                  <h4>Explore</h4>
+                  <b>Browse</b>
                   <a href="{$root}entries.html">All entries</a>
                   <a href="{$root}functions.html">By function</a>
-                  <a href="{$root}domains.html">By domain</a>
+                  <a href="{$root}domains.html">By field</a>
                   <a href="{$root}stewardship.html">Lifecycle status</a>
                   <a href="{$root}daily.html">XML project of the day</a>
                 </div>
                 <div>
-                  <h4>Project</h4>
-                  <a href="{$root}about.html">About the catalogue</a>
+                  <b>Project</b>
+                  <a href="{$root}about.html">About the catalog</a>
                   <a href="{$root}contribute.html">Suggest an application</a>
                   <a href="{$repo-url}">Source on GitHub</a>
                 </div>
                 <div>
-                  <h4>Open data</h4>
+                  <b>Open data</b>
                   <a href="{$root}data/catalog.rdf">DCAT</a>
                   <a href="{$root}data/registry.xml">Registry XML</a>
                   <a href="{$root}data/dublin-core.xml">Dublin Core</a>
-                  <a href="{$root}rss.xml">RSS feed</a>
-                  <a href="{$root}feed.xml">Atom feed</a>
+                  <a href="{$root}rss.xml">RSS</a> <a href="{$root}feed.xml">Atom</a>
                 </div>
               </div>
-              <div class="fine">
-                <span>Generated with XSLT 3.0 from {count($entries)} XML records in the markup-registry format · validated with RELAX NG and Schematron</span>
-                <span>Updated {format-date($last-modified, '[MNn] [D], [Y]')}</span>
-              </div>
+              <p class="fine">Generated with XSLT 3.0 from {count($entries)} XML records, validated with RELAX NG
+                and Schematron. Updated {format-date($last-modified, '[MNn] [D], [Y]')}.</p>
             </div>
           </footer>
         </body>
@@ -488,40 +477,29 @@
 
   <xsl:template match="r:resource" mode="card">
     <xsl:param name="root" select="''"/>
-    <xsl:variable name="groups" select="f:entry-groups(.)"/>
     <xsl:variable name="status" select="f:status(.)"/>
     <xsl:variable name="search" select="lower-case(string-join((r:name, r:alternateName, r:description,
         f:publishers(.), r:identifier, f:functions(.) ! f:label($F, .),
         f:domains(.) ! f:label($D, .), f:pathways(.) ! f:label($P, .),
         f:type-labels(.), f:subjects(.) ! f:subject-label(.)), ' '))"/>
-    <a class="card" href="{$root}entry/{f:key(.)}.html" data-search="{$search}"
-       data-groups="{$groups}" data-functions="{f:functions(.)}"
+    <tr class="card" data-search="{$search}"
+       data-groups="{f:entry-groups(.)}" data-functions="{f:functions(.)}"
        data-domains="{distinct-values((f:domains(.), f:entry-domain-groups(.)))}"
        data-status="{$status}" data-role="{f:role(.)}" data-type="{f:type-group(.)}"
        data-pathways="{f:pathways(.)}">
-      <div class="top">
-        <div>
-          <div class="type-line">{f:type-labels(.)}</div>
-          <h3>{f:title(.)}</h3>
-          <xsl:if test="r:alternateName"><div class="alt">{r:alternateName[1]}</div></xsl:if>
-        </div>
-        <xsl:if test="$status != 'active'">
-          <span class="badge s-{$status}">{f:label($S, $status)}</span>
-        </xsl:if>
-      </div>
-      <p class="desc">{r:description[1]}</p>
-      <div class="chips">
-        <xsl:for-each select="f:functions(.)">
-          <span class="chip g-{f:group($F, .)}"><span class="dot"></span>{f:label($F, .)}</span>
-        </xsl:for-each>
-        <xsl:if test="f:role(.) = 'one-of-several'">
-          <span class="chip plain">XML + other formats</span>
-        </xsl:if>
-        <xsl:for-each select="f:pathways(.)">
-          <span class="chip pathway p-{.}">{if (. = 'ai') then 'AI' else f:label($P, .)}</span>
-        </xsl:for-each>
-      </div>
-    </a>
+      <td class="name">
+        <a href="{$root}entry/{f:key(.)}.html">{f:title(.)}</a>
+        <xsl:if test="r:alternateName"><span class="alt">{r:alternateName[1]}</span></xsl:if>
+      </td>
+      <td class="what">
+        <span class="desc">{r:description[1]}</span>
+        <span class="meta">{f:type-labels(.)}<xsl:if test="exists(f:publishers(.))"> · {string-join(f:publishers(.), ', ')}</xsl:if></span>
+      </td>
+      <td class="fn">
+        <xsl:for-each select="f:functions(.)"><span>{f:label($F, .)}</span></xsl:for-each>
+      </td>
+      <td class="st"><span class="status s-{$status}">{f:label($S, $status)}</span></td>
+    </tr>
   </xsl:template>
 
   <xsl:template name="entry-chip">
@@ -542,208 +520,136 @@
   <!-- Home                                                         -->
   <!-- ============================================================ -->
 
-  <!-- Hero: one real element per vocabulary (entry id, element name). The first entries are the
-       ones shown without JavaScript; assets/hero.js picks 12 at random on each visit. -->
-  <xsl:variable name="hero-tags" as="array(xs:string)*" select="(
-      ['dgml', 'dg:chunk'], ['tei', 'persName'], ['ubl', 'Invoice'], ['musicxml', 'score-partwise'],
-      ['sbml', 'reaction'], ['s1000d', 'dmodule'], ['mathml', 'mfrac'], ['hl7-cda', 'ClinicalDocument'],
-      ['ead', 'archdesc'], ['jats', 'article-title'], ['darwin-core', 'dwc:scientificName'], ['stratml', 'Goal'],
-      ['automationml', 'InternalElement'], ['alto', 'String'], ['svg', 'circle'], ['xbrl', 'xbrli:context'],
-      ['mei', 'note'], ['dita', 'topic'], ['docbook', 'chapter'], ['mets', 'mets:fileSec'],
-      ['premis', 'premis:event'], ['xslt', 'xsl:template'], ['xproc', 'p:declare-step'], ['schematron', 'sch:assert'],
-      ['skos', 'skos:prefLabel'], ['dublin-core', 'dc:creator'], ['xforms', 'xf:input'], ['relax-ng', 'element'])"/>
+  <!-- The XML record shown beside the introduction: a real record, a different one each day,
+       shortened to a few elements. -->
+  <xsl:variable name="hero-record" as="element(r:resource)?"
+      select="$entries[(xs:integer(format-date(current-date(), '[d]')) mod count($entries)) + 1]"/>
+
+  <xsl:template name="hero-code">
+    <xsl:for-each select="$hero-record">
+      <aside class="hero-code" aria-hidden="true">
+        <div class="hc-bar"><i/><i/><i/><span>records/{f:key(.)}.xml</span></div>
+        <pre>
+          <span class="ln"><span class="t">&lt;resource</span><xsl:text> </xsl:text><span class="a">kind</span>=<span class="v">"{@kind}"</span><span class="t">&gt;</span></span>
+          <xsl:apply-templates select="(r:name, r:alternateName[1], r:assetType[1], r:publisher[1], r:xmlRole)" mode="hero-xml">
+            <xsl:with-param name="indent" select="'  '"/>
+          </xsl:apply-templates>
+          <span class="ln c">  &lt;!-- … --&gt;</span>
+          <span class="ln"><span class="t">&lt;/resource&gt;</span></span>
+        </pre>
+        <p class="hc-foot"><span class="ok">&#10003; RELAX NG</span><span class="ok">&#10003; Schematron</span><span>1 of {count($entries)} records</span></p>
+      </aside>
+    </xsl:for-each>
+  </xsl:template>
+
+  <xsl:template match="*" mode="hero-xml">
+    <xsl:param name="indent" as="xs:string"/>
+    <xsl:choose>
+      <xsl:when test="*">
+        <span class="ln">{$indent}<span class="t">&lt;{local-name()}&gt;</span></span>
+        <xsl:apply-templates select="*" mode="hero-xml">
+          <xsl:with-param name="indent" select="$indent || '  '"/>
+        </xsl:apply-templates>
+        <span class="ln">{$indent}<span class="t">&lt;/{local-name()}&gt;</span></span>
+      </xsl:when>
+      <xsl:otherwise>
+        <span class="ln">{$indent}<span class="t">&lt;{local-name()}&gt;</span><xsl:choose>
+            <xsl:when test="self::r:name[parent::r:resource]"><b>{.}</b></xsl:when>
+            <xsl:otherwise>{.}</xsl:otherwise>
+          </xsl:choose><span class="t">&lt;/{local-name()}&gt;</span></span>
+      </xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
 
   <xsl:template name="home">
     <xsl:call-template name="page">
       <xsl:with-param name="file" select="'index.html'"/>
       <xsl:with-param name="title" select="$site-title"/>
-      <xsl:with-param name="dark" select="true()"/>
-      <xsl:with-param name="scripts" select="'hero.js'"/>
       <xsl:with-param name="content">
-        <section class="hero">
-          <div class="wrap hero-grid">
-            <div class="hero-main">
-            <div class="eyebrow">A directory of XML applications</div>
-            <h1>Every field runs on <em>XML</em>.</h1>
-            <p class="lede">From medieval manuscripts to aircraft maintenance, from e-invoices to
-              documents prepared for AI: a curated directory of XML applications (standards and
-              vocabularies, languages, software and projects) at work in every field.</p>
+        <div class="wrap">
+          <section class="intro">
+            <xsl:call-template name="hero-code"/>
+            <p class="intro-badge">{count($entries)} XML applications · curated by people</p>
+            <h1>IOXML Catalog</h1>
+            <p class="lede">A curated directory of {count($entries)} XML applications: standards, vocabularies,
+              languages and software, in every field from archives and publishing to health, finance
+              and aircraft maintenance.</p>
             <form class="search" action="entries.html" method="get" role="search">
-              <xsl:sequence select="f:icon('search')"/>
-              <label class="sr-only" for="hero-q">Search the catalogue</label>
-              <input id="hero-q" name="q" type="search" placeholder="Search applications, publishers, fields…" autocomplete="off"/>
-              <button type="submit">Search</button>
+              <label for="hero-q">Search the catalog</label>
+              <div class="search-row">
+                <input id="hero-q" name="q" type="search" placeholder="For example: invoice, music, TEI, Library of Congress" autocomplete="off"/>
+                <button type="submit">Search</button>
+              </div>
             </form>
-            <div class="search-hint">Try
-              <a href="domains.html#health">{f:label($D, 'health')}</a>
-              <a href="functions.html#ai">{f:label($F, 'ai')}</a>
-              <a href="domains.html#commerce">{f:label($D, 'commerce')}</a>
-              <a href="domains.html#art-culture">{f:label($D, 'art-culture')}</a>
-              <a href="domains.html#music">{f:label($D, 'music')}</a>
-            </div>
-            <xsl:call-template name="pick-card"/>
-            </div>
-            <!-- Real element names from catalogued vocabularies, each linking to its entry -->
-            <div class="tag-cloud" aria-label="Elements from XML vocabularies in the catalogue">
-              <xsl:for-each select="$hero-tags">
-                <xsl:variable name="e" select="f:entry(?1)"/>
-                <xsl:if test="$e">
-                  <a class="xtag g-{f:entry-groups($e)[1]}" href="entry/{?1}.html"
-                     title="{f:title($e)}">
-                    <xsl:if test="position() gt 12"><xsl:attribute name="hidden">hidden</xsl:attribute></xsl:if>
-                    <code><span class="b">&lt;</span>{?2}<span class="b">&gt;</span></code>
-                    <small>{f:title($e)}</small>
-                  </a>
-                </xsl:if>
-              </xsl:for-each>
-            </div>
-            <div class="stats">
-              <div class="stat"><b>{count($entries)}</b><span>XML applications</span></div>
-              <div class="stat"><b>{count(distinct-values($entries ! f:entry-domain-groups(.)))}</b><span>fields of use</span></div>
-              <div class="stat"><b>{count(distinct-values($entries ! f:functions(.)))}</b><span>technical functions</span></div>
-              <div class="stat"><b>{count(f:with-type-group('standards'))}</b><span>standards, languages and vocabularies</span></div>
-              <div class="stat"><b>{count(f:with-type-group('software'))}</b><span>software tools</span></div>
-            </div>
-          </div>
-        </section>
+            <p class="or">Or <a href="entries.html">see all {count($entries)} entries</a>.</p>
+          </section>
 
-        <section class="block">
-          <div class="wrap">
-            <div class="section-head">
-              <div>
-                <h2>Browse by function</h2>
-                <p>What does the technology do? Seven families, from the syntax itself and XML for AI to
-                  the applications built on it.</p>
-              </div>
-              <a class="more" href="functions.html">Full classification</a>
-            </div>
-            <div class="groups">
-              <xsl:for-each select="f:top($F)">
-                <xsl:variable name="g" select="f:id(.)"/>
-                <a class="group-card g-{$g}" href="entries.html?group={$g}">
-                  <span class="icon"><xsl:sequence select="f:icon($g)"/></span>
-                  <h3>{skos:prefLabel}</h3>
-                  <p>{skos:definition}</p>
-                  <div class="meta">
-                    <span>{f:plural(count(f:children($F, $g)), 'function')}</span>
-                    <b>{f:plural(count(f:with-function-group($g)), 'entry')} →</b>
-                  </div>
-                </a>
-              </xsl:for-each>
-            </div>
-          </div>
-        </section>
-
-        <section class="block">
-          <div class="wrap">
-            <div class="section-head">
-              <div>
-                <h2>Browse by field</h2>
-                <p>Archives and airlines, hospitals and stock exchanges, laboratories and orchestras.</p>
-              </div>
-              <a class="more" href="domains.html">All domains</a>
-            </div>
-            <div class="domains-grid">
-              <xsl:for-each select="f:top($D)">
-                <xsl:variable name="g" select="f:id(.)"/>
-                <a class="domain-tile" href="domains.html#{$g}">
-                  <xsl:call-template name="monogram"><xsl:with-param name="g" select="$g"/></xsl:call-template>
-                  <div>
-                    <b>{skos:prefLabel}</b>
-                    <span>{f:plural(count(f:with-domain-group($g)), 'entry')} · {count(f:children($D, $g))} areas</span>
-                  </div>
-                </a>
-              </xsl:for-each>
-            </div>
-          </div>
-        </section>
-
-        <section class="block">
-          <div class="wrap">
-            <div class="section-head">
-              <div>
-                <h2>Browse by kind</h2>
-                <p>Markup languages, specifications, software. Kinds come from the markup-registry
-                  format, asset types from ADMS.</p>
-              </div>
-            </div>
-            <div class="type-grid">
-              <xsl:for-each select="$type-groups">
-                <xsl:variable name="g" select="?1"/>
-                <xsl:variable name="in-group" select="f:with-type-group($g)"/>
-                <div class="type-col">
-                  <a class="type-head" href="entries.html?type={$g}">
-                    <b>{?2}</b><span>{f:plural(count($in-group), 'entry')} →</span>
-                  </a>
-                  <div class="chips">
-                    <xsl:for-each select="map:keys($kind-labels)[. = $in-group/@kind/tokenize(.)]">
-                      <xsl:sort select="$kind-labels(.)"/>
-                      <xsl:variable name="k" select="."/>
-                      <a class="chip plain" href="entries.html?q={encode-for-uri(lower-case($kind-labels($k)))}">{$kind-labels($k)} · {count($in-group[tokenize(@kind) = $k])}</a>
-                    </xsl:for-each>
-                    <xsl:for-each select="distinct-values($in-group/r:assetType)">
-                      <xsl:sort select="."/>
-                      <xsl:variable name="t" select="."/>
-                      <xsl:variable name="label" select="string((f:asset-type($t)/skos:prefLabel[@xml:lang = 'en'], $t)[1])"/>
-                      <a class="chip plain" href="entries.html?q={encode-for-uri(lower-case($label))}" title="ADMS asset type">{$label} · {count($in-group[r:assetType = $t])}</a>
-                    </xsl:for-each>
-                  </div>
-                </div>
-              </xsl:for-each>
-            </div>
-          </div>
-        </section>
-
-        <section class="block">
-          <div class="wrap">
-            <a class="status-strip" href="stewardship.html">
-              <b>Lifecycle status</b>
-              <xsl:for-each select="f:top($S)">
-                <xsl:variable name="n" select="count($entries[f:status(.) = f:id(current())])"/>
-                <xsl:if test="$n"><span class="badge s-{f:id(.)}">{$n} {skos:prefLabel}</span></xsl:if>
-              </xsl:for-each>
-              <span class="more">Why the catalogue tracks status</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="block">
-          <div class="wrap">
-            <div class="stack">
-              <div>
-                <div class="eyebrow">How it is built</div>
-                <h2>Built with what it catalogues</h2>
-                <p>Every record is an XML file in the markup-registry format, which builds on
-                  schema.org, CodeMeta and ADMS; it is validated with RELAX NG and Schematron, classified with SKOS and the UNESCO
-                  Thesaurus, and turned into this website by XSLT 3.0. The contribution form is written
-                  in XForms, and the project's plan in StratML.</p>
-              </div>
-              <div class="stack-list">
-                <xsl:for-each select="(['', 'markup-registry', 'Record format'], ['relax-ng', 'RELAX NG', 'Record schema'],
-                                       ['schematron', 'Schematron', 'Business rules'], ['saxon', 'XSLT 3.0', 'Site generation, with Saxon'],
-                                       ['skos', 'SKOS', 'Classifications'], ['adms', 'ADMS', 'Asset types, status, DCAT export'],
-                                       ['', 'SPDX', 'License identifiers'], ['xforms', 'XForms', 'Contribution form'],
-                                       ['stratml', 'StratML', 'Project plan'])">
-                  <a class="stack-item" href="{if (?1) then 'entry/' || ?1 || '.html' else 'about.html#standards'}">
-                    <b>{?2}</b><span>{?3}</span>
-                  </a>
+          <xsl:call-template name="pick-card"/>
+          <section class="browse">
+            <div>
+              <h2>By function</h2>
+              <p class="hint">What the technology does</p>
+              <ul class="count-list">
+                <xsl:for-each select="f:top($F)">
+                  <xsl:variable name="g" select="f:id(.)"/>
+                  <li><a href="entries.html?group={$g}">{skos:prefLabel}</a><span>{count(f:with-function-group($g))}</span></li>
                 </xsl:for-each>
-              </div>
+              </ul>
+              <p class="more"><a href="functions.html">All functions and their subdivisions</a></p>
             </div>
-          </div>
-        </section>
+            <div>
+              <h2>By field</h2>
+              <p class="hint">Where it is used</p>
+              <ul class="count-list">
+                <xsl:for-each select="f:top($D)">
+                  <xsl:variable name="g" select="f:id(.)"/>
+                  <li><a href="entries.html?domain={$g}">{skos:prefLabel}</a><span>{count(f:with-domain-group($g))}</span></li>
+                </xsl:for-each>
+              </ul>
+              <p class="more"><a href="domains.html">All fields and areas</a></p>
+            </div>
+            <div>
+              <h2>By kind</h2>
+              <p class="hint">What sort of thing it is</p>
+              <ul class="count-list">
+                <xsl:for-each select="$type-groups">
+                  <li><a href="entries.html?type={?1}">{?2}</a><span>{count(f:with-type-group(?1))}</span></li>
+                </xsl:for-each>
+              </ul>
+              <h2 class="second">By status</h2>
+              <ul class="count-list">
+                <xsl:for-each select="f:top($S)">
+                  <xsl:variable name="n" select="count($entries[f:status(.) = f:id(current())])"/>
+                  <xsl:if test="$n"><li><a href="entries.html?status={f:id(.)}">{skos:prefLabel}</a><span>{$n}</span></li></xsl:if>
+                </xsl:for-each>
+              </ul>
+              <p class="more"><a href="stewardship.html">Why the catalog tracks status</a></p>
+            </div>
+          </section>
 
-        <section class="block">
-          <div class="wrap">
-            <div class="cta-band">
-              <div>
-                <h2>Know an XML application that belongs here?</h2>
-                <p>Suggest it in a few minutes. A curator reviews every entry before it is published.</p>
-              </div>
-              <a class="button accent" href="contribute.html">Suggest an application <xsl:sequence select="f:icon('arrow')"/></a>
+          <section class="recent">
+            <h2>Recently added</h2>
+            <ul class="recent-list">
+              <xsl:for-each select="(sort($entries, (), function($e) { xs:string(f:created($e)) || f:title($e) }) => reverse())[position() le 6]">
+                <li><a href="entry/{f:key(.)}.html">{f:title(.)}</a><span>{r:alternateName[1][. != f:title(current())]}</span><time>{format-date(f:created(.), '[MNn] [D]')}</time></li>
+              </xsl:for-each>
+            </ul>
+          </section>
+
+          <section class="about-strip">
+            <div>
+              <h2>About the catalog</h2>
+              <p>Every entry is an XML record in the markup-registry format. Records are validated with
+                RELAX NG and Schematron, classified with SKOS and the UNESCO Thesaurus, and turned into this
+                website with XSLT 3.0. <a href="about.html">Read more about the project</a>.</p>
             </div>
-          </div>
-        </section>
+            <div>
+              <h2>Know an application that belongs here?</h2>
+              <p>Suggest it with a short form. A curator reviews every entry before it is published.</p>
+              <p><a class="button" href="contribute.html">Suggest an application</a></p>
+            </div>
+          </section>
+        </div>
       </xsl:with-param>
     </xsl:call-template>
   </xsl:template>
@@ -759,73 +665,54 @@
       <xsl:with-param name="current" select="'entries'"/>
       <xsl:with-param name="scripts" select="'catalog.js'"/>
       <xsl:with-param name="content">
-        <div class="page-head">
-          <div class="wrap">
-            <div class="eyebrow">The catalogue</div>
+        <div class="wrap">
+          <div class="page-head">
             <h1>All entries</h1>
-            <p class="lede">{count($entries)} XML applications (standards, languages, vocabularies
-              and software), each described by a structured record. Search, or filter by kind,
-              function, field, pathway and status.</p>
+            <p class="lede">{count($entries)} XML applications. Type to search, or narrow the list with the filters.</p>
           </div>
-        </div>
-        <div class="toolbar">
-          <div class="wrap">
+          <div class="filters">
             <div class="row">
               <label class="field-search">
-                <xsl:sequence select="f:icon('search')"/>
-                <span class="sr-only">Search</span>
-                <input id="q" type="search" placeholder="Search by name, publisher, kind, standard number, subject…" autocomplete="off"/>
+                <span class="label">Search</span>
+                <input id="q" type="search" placeholder="Name, publisher, standard number, subject" autocomplete="off"/>
               </label>
-              <select id="f-type" aria-label="Kind">
-                <option value="">All kinds</option>
-                <xsl:for-each select="$type-groups">
-                  <option value="{?1}">{?2}</option>
-                </xsl:for-each>
-              </select>
-              <select id="f-pathway" aria-label="Pathway">
-                <option value="">All pathways</option>
-                <xsl:for-each select="f:top($P)">
-                  <option value="{f:id(.)}">{skos:prefLabel}</option>
-                </xsl:for-each>
-              </select>
-              <select id="f-domain" aria-label="Field">
-                <option value="">All fields</option>
-                <xsl:for-each select="f:top($D)">
-                  <option value="{f:id(.)}">{skos:prefLabel}</option>
-                </xsl:for-each>
-              </select>
-              <select id="f-status" aria-label="Status">
-                <option value="">Any status</option>
-                <xsl:for-each select="f:top($S)">
-                  <option value="{f:id(.)}">{skos:prefLabel}</option>
-                </xsl:for-each>
-              </select>
-              <select id="f-role" aria-label="Role of XML">
-                <option value="">XML role: any</option>
-                <option value="primary">XML is the main format</option>
-                <option value="one-of-several">XML is one of several formats</option>
-              </select>
             </div>
-            <div class="row filter-chips">
+            <div class="row selects">
+              <label><span class="label">Kind</span>
+                <select id="f-type"><option value="">All kinds</option>
+                  <xsl:for-each select="$type-groups"><option value="{?1}">{?2}</option></xsl:for-each></select></label>
+              <label><span class="label">Field</span>
+                <select id="f-domain"><option value="">All fields</option>
+                  <xsl:for-each select="f:top($D)"><option value="{f:id(.)}">{skos:prefLabel}</option></xsl:for-each></select></label>
+              <label><span class="label">Status</span>
+                <select id="f-status"><option value="">Any status</option>
+                  <xsl:for-each select="f:top($S)"><option value="{f:id(.)}">{skos:prefLabel}</option></xsl:for-each></select></label>
+              <label><span class="label">Pathway</span>
+                <select id="f-pathway"><option value="">All pathways</option>
+                  <xsl:for-each select="f:top($P)"><option value="{f:id(.)}">{skos:prefLabel}</option></xsl:for-each></select></label>
+              <label><span class="label">Role of XML</span>
+                <select id="f-role"><option value="">Any</option>
+                  <option value="primary">The main format</option>
+                  <option value="one-of-several">One of several formats</option></select></label>
+            </div>
+            <div class="row functions" role="group" aria-label="Function">
+              <span class="label">Function</span>
               <xsl:for-each select="f:top($F)">
-                <button type="button" class="g-{f:id(.)}" data-group-filter="{f:id(.)}" aria-pressed="false">
-                  <span class="dot"></span>{skos:prefLabel}
-                </button>
+                <button type="button" data-group-filter="{f:id(.)}" aria-pressed="false">{skos:prefLabel}</button>
               </xsl:for-each>
-              <button type="button" id="f-reset">Clear filters</button>
+              <button type="button" id="f-reset" class="reset">Clear all filters</button>
             </div>
           </div>
-        </div>
-        <div class="wrap">
           <p class="result-count" id="result-count" aria-live="polite">Showing all {count($entries)} entries</p>
-          <div class="cards" id="entry-list">
-            <xsl:apply-templates select="$entries" mode="card"/>
-          </div>
+          <table class="entries">
+            <thead><tr><th scope="col">Name</th><th scope="col">Description</th><th scope="col">Function</th><th scope="col">Status</th></tr></thead>
+            <tbody id="entry-list">
+              <xsl:apply-templates select="$entries" mode="card"/>
+            </tbody>
+          </table>
           <div class="empty" id="empty">
-            <h3>Nothing matches yet</h3>
-            <p>Perhaps it belongs in the catalogue? <a href="contribute.html">Suggest an application</a>.</p>
+            <p><b>No entry matches.</b> Try fewer words, or <a href="contribute.html">suggest an application</a>.</p>
           </div>
-          <div style="height:72px"></div>
         </div>
       </xsl:with-param>
     </xsl:call-template>
@@ -1005,7 +892,7 @@
                 arranging stewardship or custody.</p></div></div>
             <div class="watch-list">
               <xsl:for-each select="$entries[f:status(.) != 'active']">
-                <a class="watch-item" href="entry/{f:key(.)}.html" style="background:#fffbeb">
+                <a class="watch-item" href="entry/{f:key(.)}.html">
                   <h3>{f:title(.)} <span class="badge s-{f:status(.)}">{f:label($S, f:status(.))}</span></h3>
                   <p>{r:statusNote}</p>
                 </a>
@@ -1188,14 +1075,12 @@
 
 
   <!-- ============================================================ -->
-  <!-- Entry pages                                                  -->
+  <!-- Entry page                                                    -->
   <!-- ============================================================ -->
-
   <xsl:template match="r:resource" mode="entry-page">
     <xsl:variable name="e" select="."/>
     <xsl:variable name="key" select="f:key(.)"/>
     <xsl:variable name="status" select="f:status(.)"/>
-    <xsl:variable name="g1" select="f:entry-groups(.)[1]"/>
     <xsl:variable name="backlinks" select="$entries[f:links(.) = current()/@id][not(@id = f:links(current()))]"/>
     <xsl:call-template name="page">
       <xsl:with-param name="file" select="'entry/' || $key || '.html'"/>
@@ -1204,143 +1089,78 @@
       <xsl:with-param name="root" select="'../'"/>
       <xsl:with-param name="current" select="'entries'"/>
       <xsl:with-param name="content">
-        <div class="entry-head g-{$g1}">
-          <div class="wrap">
-            <div class="crumbs"><a href="../entries.html">Entries</a> /
-              <a href="../functions.html#{$g1}">{f:label($F, $g1)}</a></div>
-            <div class="title-row">
-              <h1>{f:title(.)}</h1>
-            </div>
-            <xsl:if test="r:alternateName"><div class="alt">{string-join(r:alternateName, ' · ')}</div></xsl:if>
-            <div class="badges">
-              <span class="badge type">{f:type-labels(.)}</span>
-              <xsl:for-each select="f:pathways(.)">
-                <a class="badge pathway-badge" href="../pathway-{.}.html">{f:label($P, .)}</a>
-              </xsl:for-each>
-              <span class="badge s-{$status}">{f:label($S, $status)}</span>
-              <span class="badge role">{if (f:role(.) = 'primary') then 'XML is the main format' else 'XML is one of several formats'}</span>
-              <xsl:if test="f:draft(.)">
-                <span class="badge draft" title="Not yet reviewed by a curator">Draft record</span>
-              </xsl:if>
-            </div>
+        <div class="wrap entry">
+          <p class="crumbs"><a href="../entries.html">All entries</a> › {f:title(.)}</p>
+          <h1>{f:title(.)}</h1>
+          <xsl:if test="r:alternateName"><p class="alt">{string-join(r:alternateName, ' · ')}</p></xsl:if>
+          <p class="tags">
+            <span class="status s-{$status}">{f:label($S, $status)}</span>
+            <span>{f:type-labels(.)}</span>
+            <span>{if (f:role(.) = 'primary') then 'XML is the main format' else 'XML is one of several formats'}</span>
+            <xsl:if test="f:draft(.)"><span class="draft">Draft: not yet reviewed</span></xsl:if>
+          </p>
+
+          <div class="description">
+            <xsl:for-each select="r:description"><p>{.}</p></xsl:for-each>
           </div>
-        </div>
-        <div class="wrap entry-body">
-          <div>
-            <div class="prose"><xsl:for-each select="r:description"><p>{.}</p></xsl:for-each></div>
-            <xsl:if test="r:statusNote">
-              <div class="callout">
-                <xsl:sequence select="f:icon('alert')"/>
-                <div><b>{f:label($S, $status)}.</b> {r:statusNote}</div>
-              </div>
-            </xsl:if>
-            <xsl:if test="f:links(.)[f:entry(f:link-key(.))] or $backlinks">
-              <h2 class="subhead">Related entries</h2>
-              <div class="related">
-                <xsl:for-each select="f:links(.)[f:entry(f:link-key(.))]">
-                  <a href="{f:link-key(.)}.html"><small>{$relation-labels(local-name())}</small><b>{f:title(f:entry(f:link-key(.)))}</b></a>
-                </xsl:for-each>
-                <xsl:for-each select="$backlinks">
-                  <a href="{f:key(.)}.html"><small>Referenced by</small><b>{f:title(.)}</b></a>
-                </xsl:for-each>
-              </div>
-            </xsl:if>
-            <!-- Neighbours: entries of the same field when the entry has one (a short list),
-                 otherwise entries of the same technical function. -->
-            <xsl:variable name="domain" select="string(f:domains(.)[1])"/>
-            <xsl:variable name="siblings" select="(if ($domain) then f:with-domain($domain)
-              else f:with-function(f:functions(.)[1]))[not(@id = $e/@id)]"/>
-            <xsl:if test="$siblings">
-            <h2 class="subhead">Also in {if ($domain) then f:label($D, $domain) else f:label($F, f:functions(.)[1])}</h2>
-            <div class="chips">
-              <xsl:for-each select="$siblings">
-                <xsl:call-template name="entry-chip">
-                  <xsl:with-param name="e" select="."/><xsl:with-param name="root" select="'../'"/>
-                </xsl:call-template>
+          <xsl:if test="r:statusNote">
+            <div class="note"><b>{f:label($S, $status)}.</b> {r:statusNote}</div>
+          </xsl:if>
+
+          <h2>Details</h2>
+          <dl class="details">
+            <xsl:if test="r:publisher"><dt>Maintained by</dt><dd>{string-join(f:publishers(.), ', ')}</dd></xsl:if>
+            <xsl:if test="r:url"><dt>Website</dt><dd><a href="{r:url[1]}">{f:host(r:url[1])}</a></dd></xsl:if>
+            <xsl:if test="r:documentation[not(*)]"><dt>Specification</dt><dd>
+              <xsl:for-each select="r:documentation[not(*)]"><a href="{.}">{f:host(.)}</a><xsl:if test="position() != last()">, </xsl:if></xsl:for-each></dd></xsl:if>
+            <xsl:variable name="sources" select="(r:software/r:codeRepository, r:distribution/r:accessUrl)"/>
+            <xsl:if test="$sources"><dt>Source</dt><dd>
+              <xsl:for-each select="$sources"><a href="{.}">{f:host(.)}</a><xsl:if test="position() != last()">, </xsl:if></xsl:for-each></dd></xsl:if>
+            <xsl:if test="r:identifier"><dt>Standard</dt><dd>{string-join(r:identifier, ', ')}</dd></xsl:if>
+            <xsl:if test="r:datePublished"><dt>First published</dt><dd>{r:datePublished[1]}</dd></xsl:if>
+            <xsl:if test="r:license[not(*)]"><dt>License</dt><dd>
+              <xsl:for-each select="r:license[not(*)]"><a href="{.}">{replace(., '^https://spdx.org/licenses/', '')}</a><xsl:if test="position() != last()">, </xsl:if></xsl:for-each></dd></xsl:if>
+            <dt>Kind</dt><dd>{string-join(tokenize(@kind) ! $kind-labels(.), ', ')}<xsl:if test="r:assetType">
+              (ADMS: {string-join(r:assetType ! string((f:asset-type(.)/skos:prefLabel[@xml:lang = 'en'], .)[1]), ', ')})</xsl:if></dd>
+            <dt>Function</dt><dd>
+              <xsl:for-each select="f:functions(.)"><a href="../functions.html#{.}">{f:label($F, .)}</a><xsl:if test="position() != last()">, </xsl:if></xsl:for-each></dd>
+            <xsl:if test="exists(f:domains(.))"><dt>Field</dt><dd>
+              <xsl:for-each select="f:domains(.)"><a href="../domains.html#{.}">{f:label($D, f:group($D, .))}<xsl:if test="f:group($D, .) != ."> › {f:label($D, .)}</xsl:if></a><xsl:if test="position() != last()">, </xsl:if></xsl:for-each></dd></xsl:if>
+            <xsl:if test="exists(f:subjects(.))"><dt>Subjects</dt><dd>
+              <xsl:for-each select="f:subjects(.)"><a href="{replace(., '^http:', 'https:')}">{f:subject-label(.)}</a><xsl:if test="position() != last()">, </xsl:if></xsl:for-each>
+              <span class="muted"> (UNESCO Thesaurus)</span></dd></xsl:if>
+            <xsl:if test="exists(f:pathways(.))"><dt>Pathway</dt><dd>
+              <xsl:for-each select="f:pathways(.)"><a href="../pathway-{.}.html">{f:label($P, .)}</a><xsl:if test="position() != last()">, </xsl:if></xsl:for-each></dd></xsl:if>
+          </dl>
+
+          <xsl:if test="f:links(.)[f:entry(f:link-key(.))] or $backlinks">
+            <h2>Related entries</h2>
+            <ul class="related">
+              <xsl:for-each select="f:links(.)[f:entry(f:link-key(.))]">
+                <li><a href="{f:link-key(.)}.html">{f:title(f:entry(f:link-key(.)))}</a><xsl:text> — </xsl:text><span class="muted">{lower-case($relation-labels(local-name()))}</span></li>
               </xsl:for-each>
-            </div>
-            </xsl:if>
+              <xsl:for-each select="$backlinks">
+                <li><a href="{f:key(.)}.html">{f:title(.)}</a><xsl:text> — </xsl:text><span class="muted">refers to this entry</span></li>
+              </xsl:for-each>
+            </ul>
+          </xsl:if>
+          <xsl:variable name="domain" select="string(f:domains(.)[1])"/>
+          <xsl:variable name="siblings" select="(if ($domain) then f:with-domain($domain)
+            else f:with-function(f:functions(.)[1]))[not(@id = $e/@id)]"/>
+          <xsl:if test="$siblings">
+            <h2>Also in {if ($domain) then f:label($D, $domain) else f:label($F, f:functions(.)[1])}</h2>
+            <ul class="related">
+              <xsl:for-each select="$siblings"><li><a href="{f:key(.)}.html">{f:title(.)}</a></li></xsl:for-each>
+            </ul>
+          </xsl:if>
+
+          <div class="record">
+            <p>This entry comes from the record <a href="../records/{$key}.xml">records/{$key}.xml</a>.
+              Created {format-date(f:created(.), '[MNn] [D], [Y]')}, updated {format-date(f:modified(.), '[MNn] [D], [Y]')}.</p>
+            <p><a href="{$repo-url}/issues/new?title={encode-for-uri('Correction: ' || f:title(.))}">Suggest a correction</a>
+              · <a href="{$repo-url}/blob/main/records/{$key}.xml">History of this record</a><xsl:if test="f:type-group(.) = 'software'">
+              · <a href="{$key}.codemeta.json">CodeMeta</a></xsl:if></p>
           </div>
-          <aside>
-            <div class="panel">
-              <h3>At a glance</h3>
-              <dl class="facts">
-                <div><dt>Kind</dt><dd>{string-join(tokenize(@kind) ! $kind-labels(.), ', ')}</dd></div>
-                <xsl:if test="r:assetType"><div><dt>Asset type</dt><dd>
-                  <xsl:for-each select="r:assetType">
-                    <xsl:variable name="t" select="f:asset-type(.)"/>
-                    <a href="{($t/@rdf:about, 'http://purl.org/adms/assettype/' || .)[1]}" title="{$t/skos:definition[@xml:lang = 'en']}">{($t/skos:prefLabel[@xml:lang = 'en'], .)[1]}</a><xsl:if test="position() != last()">, </xsl:if>
-                  </xsl:for-each></dd></div></xsl:if>
-                <xsl:if test="r:publisher"><div><dt>Maintained by</dt><dd>{string-join(f:publishers(.), ', ')}</dd></div></xsl:if>
-                <xsl:if test="r:datePublished"><div><dt>First published</dt><dd>{r:datePublished[1]}</dd></div></xsl:if>
-                <xsl:if test="r:identifier"><div><dt>Standard</dt><dd>{string-join(r:identifier, ', ')}</dd></div></xsl:if>
-                <xsl:if test="r:url"><div><dt>Website</dt><dd><a href="{r:url[1]}">{f:host(r:url[1])}</a></dd></div></xsl:if>
-                <xsl:if test="r:documentation[not(*)]"><div><dt>Specification</dt><dd>
-                  <xsl:for-each select="r:documentation[not(*)]">
-                    <a href="{.}">{f:host(.)}</a><xsl:if test="position() != last()">, </xsl:if>
-                  </xsl:for-each></dd></div></xsl:if>
-                <xsl:variable name="sources" select="(r:software/r:codeRepository, r:distribution/r:accessUrl)"/>
-                <xsl:if test="$sources"><div><dt>Source</dt><dd>
-                  <xsl:for-each select="$sources">
-                    <a href="{.}">{f:host(.)}</a><xsl:if test="position() != last()">, </xsl:if>
-                  </xsl:for-each></dd></div></xsl:if>
-                <xsl:if test="r:license[not(*)]"><div><dt>License</dt><dd>
-                  <xsl:for-each select="r:license[not(*)]">
-                    <a href="{.}">{replace(., '^https://spdx.org/licenses/', '')}</a><xsl:if test="position() != last()">, </xsl:if>
-                  </xsl:for-each></dd></div></xsl:if>
-              </dl>
-            </div>
-            <div class="panel">
-              <h3>Classification</h3>
-              <div class="group-label">Function</div>
-              <div class="chips">
-                <xsl:for-each select="f:functions(.)">
-                  <a class="chip g-{f:group($F, .)}" href="../functions.html#{.}"><span class="dot"></span>{f:label($F, .)}</a>
-                </xsl:for-each>
-              </div>
-              <xsl:if test="exists(f:domains(.))">
-                <div class="group-label">Field</div>
-                <div class="chips">
-                  <xsl:for-each select="f:domains(.)">
-                    <a class="chip plain" href="../domains.html#{.}">{f:label($D, f:group($D, .))}<xsl:if test="f:group($D, .) != ."> › {f:label($D, .)}</xsl:if></a>
-                  </xsl:for-each>
-                </div>
-              </xsl:if>
-              <xsl:if test="exists(f:pathways(.))">
-                <div class="group-label">Pathway</div>
-                <div class="chips">
-                  <xsl:for-each select="f:pathways(.)">
-                    <a class="chip pathway p-{.}" href="../pathway-{.}.html">{f:label($P, .)}</a>
-                  </xsl:for-each>
-                </div>
-              </xsl:if>
-              <xsl:if test="exists(f:subjects(.))">
-                <div class="group-label">Subjects · UNESCO Thesaurus</div>
-                <div class="chips">
-                  <xsl:for-each select="f:subjects(.)">
-                    <a class="chip plain ext" href="{replace(., '^http:', 'https:')}" rel="noopener">{f:subject-label(.)}</a>
-                  </xsl:for-each>
-                </div>
-              </xsl:if>
-            </div>
-            <div class="panel">
-              <h3>This record</h3>
-              <div class="record-links" style="margin-top:14px">
-                <a href="../records/{$key}.xml">View the XML record <span>.xml</span></a>
-                <xsl:if test="f:type-group(.) = 'software'">
-                  <a href="{$key}.codemeta.json">CodeMeta description <span>.json</span></a>
-                </xsl:if>
-                <a href="{$repo-url}/blob/main/records/{$key}.xml">See its history on GitHub <span>git</span></a>
-                <a href="{$repo-url}/issues/new?title={encode-for-uri('Correction: ' || f:title(.))}&amp;body={encode-for-uri('What should be corrected in records/' || $key || '.xml?&#10;&#10;')}">Suggest a correction <span>→</span></a>
-              </div>
-              <div class="record-meta">
-                Created {format-date(f:created(.), '[MNn] [D], [Y]')} ·
-                updated {format-date(f:modified(.), '[MNn] [D], [Y]')}<br/>
-                {if (f:draft(.)) then 'Draft: not yet reviewed by a curator.' else 'Reviewed by a curator.'}
-                Format: <a href="../about.html#standards">markup-registry</a>.
-              </div>
-            </div>
-          </aside>
         </div>
       </xsl:with-param>
     </xsl:call-template>
