@@ -59,7 +59,11 @@
       <codeRepository>https://github.com/adbar/trafilatura</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
       <change date="2026-12-15" type="shown"/>
     </record>
   </resource>
@@ -91,7 +95,11 @@
       <codeRepository>https://github.com/sparklemotion/nokogiri</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
       <change date="2026-12-16" type="shown"/>
     </record>
   </resource>
@@ -132,7 +140,11 @@
       <codeRepository>https://github.com/dgunning/edgartools</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
       <change date="2026-12-17" type="shown"/>
     </record>
   </resource>
@@ -161,7 +173,11 @@
       <codeRepository>https://github.com/vslavik/poedit</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
       <change date="2026-12-18" type="shown"/>
     </record>
   </resource>
@@ -196,7 +212,11 @@
       <codeRepository>https://github.com/asciidocfx/AsciidocFX</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
       <change date="2026-12-19" type="shown"/>
     </record>
   </resource>
@@ -230,7 +250,11 @@
       <codeRepository>https://github.com/opensheetmusicdisplay/opensheetmusicdisplay</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
       <change date="2026-12-20" type="shown"/>
     </record>
   </resource>
@@ -273,7 +297,11 @@
       <codeRepository>https://github.com/sirixdb/sirix</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/substance/texture" kind="software" xml:lang="en">
@@ -300,7 +328,11 @@
       <codeRepository>https://github.com/substance/texture</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/rism-digital/verovio" kind="software" xml:lang="en">
@@ -333,7 +365,11 @@
       <codeRepository>https://github.com/rism-digital/verovio</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/BaseXdb/basex" kind="software" xml:lang="en">
@@ -362,7 +398,11 @@
       <codeRepository>https://github.com/BaseXdb/basex</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AtomGraph/LinkedDataHub" kind="software" xml:lang="en">
@@ -403,7 +443,11 @@
       <codeRepository>https://github.com/AtomGraph/LinkedDataHub</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ZUGFeRD/mustangproject" kind="software" xml:lang="en">
@@ -441,7 +485,11 @@
       <codeRepository>https://github.com/ZUGFeRD/mustangproject</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/eXist-db/exist" kind="software" xml:lang="en">
@@ -482,7 +530,11 @@
       <codeRepository>https://github.com/eXist-db/exist</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dita-ot/dita-ot" kind="software" xml:lang="en">
@@ -514,7 +566,11 @@
       <codeRepository>https://github.com/dita-ot/dita-ot</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/speedata/publisher" kind="software" xml:lang="en">
@@ -543,7 +599,11 @@
       <codeRepository>https://github.com/speedata/publisher</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ZUGFeRD/quba-viewer" kind="software" xml:lang="en">
@@ -577,7 +637,11 @@
       <codeRepository>https://github.com/ZUGFeRD/quba-viewer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/itplr-kosit/validator" kind="software" xml:lang="en">
@@ -612,7 +676,11 @@
       <codeRepository>https://github.com/itplr-kosit/validator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/itplr-kosit/xrechnung-visualization" kind="software" xml:lang="en">
@@ -650,7 +718,11 @@
       <codeRepository>https://github.com/itplr-kosit/xrechnung-visualization</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/DigitalPlatform/dp2" kind="software" xml:lang="en">
@@ -683,7 +755,11 @@
       <codeRepository>https://github.com/DigitalPlatform/dp2</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/maxprograms-com/Swordfish" kind="software" xml:lang="en">
@@ -712,7 +788,11 @@
       <codeRepository>https://github.com/maxprograms-com/Swordfish</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lestrrat-go/helium" kind="software" xml:lang="en">
@@ -748,7 +828,11 @@
       <codeRepository>https://github.com/lestrrat-go/helium</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kibook/s1kd-tools" kind="software" xml:lang="en">
@@ -774,7 +858,11 @@
       <codeRepository>https://github.com/kibook/s1kd-tools</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ewg118/numishare" kind="software" xml:lang="en">
@@ -803,7 +891,11 @@
       <codeRepository>https://github.com/ewg118/numishare</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Armatiek/xslweb" kind="software" xml:lang="en">
@@ -846,7 +938,11 @@
       <codeRepository>https://github.com/Armatiek/xslweb</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jelovirt/org.lwdita" kind="software" xml:lang="en">
@@ -874,7 +970,11 @@
       <codeRepository>https://github.com/jelovirt/org.lwdita</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Conal-Tuohy/XProc-Z" kind="software" xml:lang="en">
@@ -902,7 +1002,11 @@
       <codeRepository>https://github.com/Conal-Tuohy/XProc-Z</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/SEMICeu/iso-19139-to-dcat-ap" kind="software" xml:lang="en">
@@ -937,7 +1041,11 @@
       <codeRepository>https://github.com/SEMICeu/iso-19139-to-dcat-ap</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lexjansen/define-xml-2.0-stylesheets" kind="software" xml:lang="en">
@@ -966,7 +1074,11 @@
       <codeRepository>https://github.com/lexjansen/define-xml-2.0-stylesheets</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/thomasleplus/xsl-transformations" kind="software" xml:lang="en">
@@ -998,7 +1110,11 @@
       <codeRepository>https://github.com/thomasleplus/xsl-transformations</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/nordicsmartgovernment/nordicsmartgovernment" kind="software" xml:lang="en">
@@ -1024,7 +1140,11 @@
       <codeRepository>https://github.com/nordicsmartgovernment/nordicsmartgovernment</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/britsoftarchive/premissh" kind="software" xml:lang="en">
@@ -1053,7 +1173,11 @@
       <codeRepository>https://github.com/britsoftarchive/premissh</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AutomationML/AML-UA-XSLT" kind="software" xml:lang="en">
@@ -1078,7 +1202,11 @@
       <codeRepository>https://github.com/AutomationML/AML-UA-XSLT</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/insysbio/SbmlViewer" kind="software" xml:lang="en">
@@ -1106,7 +1234,11 @@
       <codeRepository>https://github.com/insysbio/SbmlViewer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Lucas0623z/NoteLite" kind="software" xml:lang="en">
@@ -1131,7 +1263,11 @@
       <codeRepository>https://github.com/Lucas0623z/NoteLite</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/hbi99/defiant.js" kind="software" xml:lang="en">
@@ -1162,7 +1298,11 @@
       <codeRepository>https://github.com/hbi99/defiant.js</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/transpect/docx2tex" kind="software" xml:lang="en">
@@ -1192,7 +1332,11 @@
       <codeRepository>https://github.com/transpect/docx2tex</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/fiduswriter/fiduswriter" kind="software" xml:lang="en">
@@ -1227,7 +1371,11 @@
       <codeRepository>https://github.com/fiduswriter/fiduswriter</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/box/mojito" kind="software" xml:lang="en">
@@ -1268,7 +1416,11 @@
       <codeRepository>https://github.com/box/mojito</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/boostorg/build" kind="software" xml:lang="en">
@@ -1305,7 +1457,11 @@
       <codeRepository>https://github.com/boostorg/build</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/music-encoding/music-encoding" kind="software" xml:lang="en">
@@ -1337,7 +1493,11 @@
       <codeRepository>https://github.com/music-encoding/music-encoding</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/eddmpython/dartlab" kind="software" xml:lang="en">
@@ -1379,7 +1539,11 @@
       <codeRepository>https://github.com/eddmpython/dartlab</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/num-num/ubl-invoice" kind="software" xml:lang="en">
@@ -1408,7 +1572,11 @@
       <codeRepository>https://github.com/num-num/ubl-invoice</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/phax/ph-schematron" kind="software" xml:lang="en">
@@ -1441,7 +1609,11 @@
       <codeRepository>https://github.com/phax/ph-schematron</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lcnetdev/marc2bibframe2" kind="software" xml:lang="en">
@@ -1469,7 +1641,11 @@
       <codeRepository>https://github.com/lcnetdev/marc2bibframe2</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/PerseusDL/canonical-latinLit" kind="software" xml:lang="en">
@@ -1489,7 +1665,11 @@
       <codeRepository>https://github.com/PerseusDL/canonical-latinLit</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/karlb/wikdict-gen" kind="software" xml:lang="en">
@@ -1520,7 +1700,11 @@
       <codeRepository>https://github.com/karlb/wikdict-gen</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dita-ot/docs" kind="software" xml:lang="en">
@@ -1553,7 +1737,11 @@
       <codeRepository>https://github.com/dita-ot/docs</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dimagi/commcare-android" kind="software" xml:lang="en">
@@ -1583,7 +1771,11 @@
       <codeRepository>https://github.com/dimagi/commcare-android</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/eXist-db/eXide" kind="software" xml:lang="en">
@@ -1610,7 +1802,11 @@
       <codeRepository>https://github.com/eXist-db/eXide</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Ekwo-ai/ekwo-os" kind="software" xml:lang="en">
@@ -1646,7 +1842,11 @@
       <codeRepository>https://github.com/Ekwo-ai/ekwo-os</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Quodatum/basex-node" kind="software" xml:lang="en">
@@ -1673,7 +1873,11 @@
       <codeRepository>https://github.com/Quodatum/basex-node</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cajuncoding/PdfTemplating.XslFO" kind="software" xml:lang="en">
@@ -1716,7 +1920,11 @@
       <codeRepository>https://github.com/cajuncoding/PdfTemplating.XslFO</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AntennaHouse/focheck" kind="software" xml:lang="en">
@@ -1746,7 +1954,11 @@
       <codeRepository>https://github.com/AntennaHouse/focheck</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/eerohele/sigel" kind="software" xml:lang="en">
@@ -1774,7 +1986,11 @@
       <codeRepository>https://github.com/eerohele/sigel</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jason-fox/fox.jason.passthrough.pandoc" kind="software" xml:lang="en">
@@ -1806,7 +2022,11 @@
       <codeRepository>https://github.com/jason-fox/fox.jason.passthrough.pandoc</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/backoffice-plus/e-invoice-validator" kind="software" xml:lang="en">
@@ -1842,7 +2062,11 @@
       <codeRepository>https://github.com/backoffice-plus/e-invoice-validator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lexjansen/define-xml-2.1-stylesheets" kind="software" xml:lang="en">
@@ -1871,7 +2095,11 @@
       <codeRepository>https://github.com/lexjansen/define-xml-2.1-stylesheets</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/nlbdev/nordic-epub3-dtbook-migrator" kind="software" xml:lang="en">
@@ -1911,7 +2139,11 @@
       <codeRepository>https://github.com/nlbdev/nordic-epub3-dtbook-migrator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Docuneering/S1000D-BREX-to-Schematron" kind="software" xml:lang="en">
@@ -1938,7 +2170,11 @@
       <codeRepository>https://github.com/Docuneering/S1000D-BREX-to-Schematron</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/benibela/xidel" kind="software" xml:lang="en">
@@ -1981,7 +2217,11 @@
       <codeRepository>https://github.com/benibela/xidel</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/KoalixSwitzerland/koalixcrm" kind="software" xml:lang="en">
@@ -2008,7 +2248,11 @@
       <codeRepository>https://github.com/KoalixSwitzerland/koalixcrm</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Oh-Sheet-Team/oh-sheet" kind="software" xml:lang="en">
@@ -2043,7 +2287,11 @@
       <codeRepository>https://github.com/Oh-Sheet-Team/oh-sheet</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/agentii-ai/agentii-investment-intelligence" kind="software" xml:lang="en">
@@ -2079,7 +2327,11 @@
       <codeRepository>https://github.com/agentii-ai/agentii-investment-intelligence</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/xulihang/BasicCAT" kind="software" xml:lang="en">
@@ -2110,7 +2362,11 @@
       <codeRepository>https://github.com/xulihang/BasicCAT</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/bfgroup/b2" kind="software" xml:lang="en">
@@ -2148,7 +2404,11 @@
       <codeRepository>https://github.com/bfgroup/b2</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/OP-TED/eForms-SDK" kind="software" xml:lang="en">
@@ -2181,7 +2441,11 @@
       <codeRepository>https://github.com/OP-TED/eForms-SDK</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cemfi/meico" kind="software" xml:lang="en">
@@ -2217,7 +2481,11 @@
       <codeRepository>https://github.com/cemfi/meico</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/scriptotek/php-marc" kind="software" xml:lang="en">
@@ -2242,7 +2510,11 @@
       <codeRepository>https://github.com/scriptotek/php-marc</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jhellingman/tei2html" kind="software" xml:lang="en">
@@ -2270,7 +2542,11 @@
       <codeRepository>https://github.com/jhellingman/tei2html</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/transpect/xml2tex" kind="software" xml:lang="en">
@@ -2296,7 +2572,11 @@
       <codeRepository>https://github.com/transpect/xml2tex</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dginev/latexml-oxide" kind="software" xml:lang="en">
@@ -2326,7 +2606,11 @@
       <codeRepository>https://github.com/dginev/latexml-oxide</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/zorba-processor/zorba" kind="software" xml:lang="en">
@@ -2354,7 +2638,11 @@
       <codeRepository>https://github.com/zorba-processor/zorba</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cajuncoding/ApacheFOP.Serverless" kind="software" xml:lang="en">
@@ -2397,7 +2685,11 @@
       <codeRepository>https://github.com/cajuncoding/ApacheFOP.Serverless</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Saxonica/Saxon-Forms" kind="software" xml:lang="en">
@@ -2425,7 +2717,11 @@
       <codeRepository>https://github.com/Saxonica/Saxon-Forms</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Vincent-Carrier/oxytone" kind="software" xml:lang="en">
@@ -2456,7 +2752,11 @@
       <codeRepository>https://github.com/Vincent-Carrier/oxytone</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/eeditiones/roaster" kind="software" xml:lang="en">
@@ -2481,7 +2781,11 @@
       <codeRepository>https://github.com/eeditiones/roaster</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jyjeanne/ditacraft" kind="software" xml:lang="en">
@@ -2513,7 +2817,11 @@
       <codeRepository>https://github.com/jyjeanne/ditacraft</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/easybill/e-invoicing" kind="software" xml:lang="en">
@@ -2548,7 +2856,11 @@
       <codeRepository>https://github.com/easybill/e-invoicing</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/willemvlh/saxon-server" kind="software" xml:lang="en">
@@ -2579,7 +2891,11 @@
       <codeRepository>https://github.com/willemvlh/saxon-server</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/LandrixSoftware/validator-configuration-zugferd" kind="software" xml:lang="en">
@@ -2612,7 +2928,11 @@
       <codeRepository>https://github.com/LandrixSoftware/validator-configuration-zugferd</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/knroy/go-xml" kind="software" xml:lang="en">
@@ -2650,7 +2970,11 @@
       <codeRepository>https://github.com/knroy/go-xml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/polyxml/PolyXML" kind="software" xml:lang="en">
@@ -2693,7 +3017,11 @@
       <codeRepository>https://github.com/polyxml/PolyXML</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/emirhnkoc/ata-extended-lookup" kind="software" xml:lang="en">
@@ -2725,7 +3053,11 @@
       <codeRepository>https://github.com/emirhnkoc/ata-extended-lookup</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/gchq/stroom" kind="software" xml:lang="en">
@@ -2756,7 +3088,11 @@
       <codeRepository>https://github.com/gchq/stroom</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/scragnog/HOT-Step-CPP" kind="software" xml:lang="en">
@@ -2798,7 +3134,11 @@
       <codeRepository>https://github.com/scragnog/HOT-Step-CPP</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/manusimidt/py-xbrl" kind="software" xml:lang="en">
@@ -2825,7 +3165,11 @@
       <codeRepository>https://github.com/manusimidt/py-xbrl</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/shlomif/what-i-learned-from-porting-to-freebsd" kind="software" xml:lang="en">
@@ -2857,7 +3201,11 @@
       <codeRepository>https://github.com/shlomif/what-i-learned-from-porting-to-freebsd</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/locize/xliff" kind="software" xml:lang="en">
@@ -2883,7 +3231,11 @@
       <codeRepository>https://github.com/locize/xliff</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/mei-friend/mei-friend" kind="software" xml:lang="en">
@@ -2913,7 +3265,11 @@
       <codeRepository>https://github.com/mei-friend/mei-friend</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/BookOps-CAT/bookops-worldcat" kind="software" xml:lang="en">
@@ -2945,7 +3301,11 @@
       <codeRepository>https://github.com/BookOps-CAT/bookops-worldcat</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kitodo/kitodo-presentation" kind="software" xml:lang="en">
@@ -2986,7 +3346,11 @@
       <codeRepository>https://github.com/kitodo/kitodo-presentation</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/phax/phorm" kind="software" xml:lang="en">
@@ -3015,7 +3379,11 @@
       <codeRepository>https://github.com/phax/phorm</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/rhdunn/xquery-intellij-plugin" kind="software" xml:lang="en">
@@ -3054,7 +3422,11 @@
       <codeRepository>https://github.com/rhdunn/xquery-intellij-plugin</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/pkp/texture" kind="software" xml:lang="en">
@@ -3081,7 +3453,11 @@
       <codeRepository>https://github.com/pkp/texture</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kotuku-group/kotuku" kind="software" xml:lang="en">
@@ -3123,7 +3499,11 @@
       <codeRepository>https://github.com/kotuku-group/kotuku</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dita-bootstrap/dita-bootstrap.html" kind="software" xml:lang="en">
@@ -3155,7 +3535,11 @@
       <codeRepository>https://github.com/dita-bootstrap/dita-bootstrap.html</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/delb-xml/delb-existdb" kind="software" xml:lang="en">
@@ -3182,7 +3566,11 @@
       <codeRepository>https://github.com/delb-xml/delb-existdb</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/landrix/LandrixXML-for-Pascal" kind="software" xml:lang="en">
@@ -3225,7 +3613,11 @@
       <codeRepository>https://github.com/landrix/LandrixXML-for-Pascal</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dracor-org/dracor-schema" kind="software" xml:lang="en">
@@ -3253,7 +3645,11 @@
       <codeRepository>https://github.com/dracor-org/dracor-schema</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/leplusorg/docker-xml" kind="software" xml:lang="en">
@@ -3294,7 +3690,11 @@
       <codeRepository>https://github.com/leplusorg/docker-xml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jcthiele/xrechnung-visualization-codelist-resolve" kind="software" xml:lang="en">
@@ -3337,7 +3737,11 @@
       <codeRepository>https://github.com/jcthiele/xrechnung-visualization-codelist-resolve</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/miantiao-me/RSS.Beauty" kind="software" xml:lang="en">
@@ -3364,7 +3768,11 @@
       <codeRepository>https://github.com/miantiao-me/RSS.Beauty</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/grame-cncm/libmusicxml" kind="software" xml:lang="en">
@@ -3388,7 +3796,11 @@
       <codeRepository>https://github.com/grame-cncm/libmusicxml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/chrisryugj/korean-dart-mcp" kind="software" xml:lang="en">
@@ -3427,7 +3839,11 @@
       <codeRepository>https://github.com/chrisryugj/korean-dart-mcp</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/maxprograms-com/OpenXLIFF" kind="software" xml:lang="en">
@@ -3454,7 +3870,11 @@
       <codeRepository>https://github.com/maxprograms-com/OpenXLIFF</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Open-MBEE/exec-cameo-mdk" kind="software" xml:lang="en">
@@ -3486,7 +3906,11 @@
       <codeRepository>https://github.com/Open-MBEE/exec-cameo-mdk</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/music-encoding/encoding-tools" kind="software" xml:lang="en">
@@ -3513,7 +3937,11 @@
       <codeRepository>https://github.com/music-encoding/encoding-tools</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jiaola/marc4js" kind="software" xml:lang="en">
@@ -3541,7 +3969,11 @@
       <codeRepository>https://github.com/jiaola/marc4js</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/d-flood/criticus" kind="software" xml:lang="en">
@@ -3569,7 +4001,11 @@
       <codeRepository>https://github.com/d-flood/criticus</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ISAITB/xml-validator" kind="software" xml:lang="en">
@@ -3599,7 +4035,11 @@
       <codeRepository>https://github.com/ISAITB/xml-validator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/rajdeepmondaldotcom/pmcgrab" kind="software" xml:lang="en">
@@ -3637,7 +4077,11 @@
       <codeRepository>https://github.com/rajdeepmondaldotcom/pmcgrab</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/odaata/HisTEI" kind="software" xml:lang="en">
@@ -3657,7 +4101,11 @@
       <codeRepository>https://github.com/odaata/HisTEI</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/xqdoc/xqdoc" kind="software" xml:lang="en">
@@ -3694,7 +4142,11 @@
       <codeRepository>https://github.com/xqdoc/xqdoc</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jelovirt/pdf-generator" kind="software" xml:lang="en">
@@ -3723,7 +4175,11 @@
       <codeRepository>https://github.com/jelovirt/pdf-generator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/tayu0110/anyxml" kind="software" xml:lang="en">
@@ -3756,7 +4212,11 @@
       <codeRepository>https://github.com/tayu0110/anyxml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/peterstadler/existdb-docker" kind="software" xml:lang="en">
@@ -3784,7 +4244,11 @@
       <codeRepository>https://github.com/peterstadler/existdb-docker</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/svanteschubert/Saxon-HE-enhanced-accuracy" kind="software" xml:lang="en">
@@ -3818,7 +4282,11 @@
       <codeRepository>https://github.com/svanteschubert/Saxon-HE-enhanced-accuracy</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ipax77/pax.XRechnung.NET" kind="software" xml:lang="en">
@@ -3848,7 +4316,11 @@
       <codeRepository>https://github.com/ipax77/pax.XRechnung.NET</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/C4J/Commander4j-Middleware" kind="software" xml:lang="en">
@@ -3882,7 +4354,11 @@
       <codeRepository>https://github.com/C4J/Commander4j-Middleware</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cabo/kramdown-rfc" kind="software" xml:lang="en">
@@ -3902,7 +4378,11 @@
       <codeRepository>https://github.com/cabo/kramdown-rfc</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lenmus/lomse" kind="software" xml:lang="en">
@@ -3929,7 +4409,11 @@
       <codeRepository>https://github.com/lenmus/lomse</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/JeffFerguson/gepsio" kind="software" xml:lang="en">
@@ -3956,7 +4440,11 @@
       <codeRepository>https://github.com/JeffFerguson/gepsio</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/IEvangelist/resource-translator" kind="software" xml:lang="en">
@@ -3993,7 +4481,11 @@
       <codeRepository>https://github.com/IEvangelist/resource-translator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/docbook/xslTNG" kind="software" xml:lang="en">
@@ -4019,7 +4511,11 @@
       <codeRepository>https://github.com/docbook/xslTNG</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/bernsteining/scoryst" kind="software" xml:lang="en">
@@ -4060,7 +4556,11 @@
       <codeRepository>https://github.com/bernsteining/scoryst</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/recogito/recogito-studio" kind="software" xml:lang="en">
@@ -4085,7 +4585,11 @@
       <codeRepository>https://github.com/recogito/recogito-studio</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/withanage/heimpt" kind="software" xml:lang="en">
@@ -4126,7 +4630,11 @@
       <codeRepository>https://github.com/withanage/heimpt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ebeshero/UpTransformation" kind="software" xml:lang="en">
@@ -4163,7 +4671,11 @@
       <codeRepository>https://github.com/ebeshero/UpTransformation</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/msDesc/consolidated-tei-schema" kind="software" xml:lang="en">
@@ -4183,7 +4695,11 @@
       <codeRepository>https://github.com/msDesc/consolidated-tei-schema</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/line-o/xbow" kind="software" xml:lang="en">
@@ -4213,7 +4729,11 @@
       <codeRepository>https://github.com/line-o/xbow</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jason-fox/fox.jason.translate.xliff" kind="software" xml:lang="en">
@@ -4246,7 +4766,11 @@
       <codeRepository>https://github.com/jason-fox/fox.jason.translate.xliff</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/brailix/brailix" kind="software" xml:lang="en">
@@ -4281,7 +4805,11 @@
       <codeRepository>https://github.com/brailix/brailix</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dchud/mrrc" kind="software" xml:lang="en">
@@ -4307,7 +4835,11 @@
       <codeRepository>https://github.com/dchud/mrrc</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/eXistSolutions/exist-jwt" kind="software" xml:lang="en">
@@ -4335,7 +4867,11 @@
       <codeRepository>https://github.com/eXistSolutions/exist-jwt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dholroyd/relaxng-rust" kind="software" xml:lang="en">
@@ -4360,7 +4896,11 @@
       <codeRepository>https://github.com/dholroyd/relaxng-rust</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/facturxapi/en16931-oracles" kind="software" xml:lang="en">
@@ -4394,7 +4934,11 @@
       <codeRepository>https://github.com/facturxapi/en16931-oracles</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Quackone/homr_gui" kind="software" xml:lang="en">
@@ -4422,7 +4966,11 @@
       <codeRepository>https://github.com/Quackone/homr_gui</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/OpenGreekAndLatin/First1KGreek" kind="software" xml:lang="en">
@@ -4442,7 +4990,11 @@
       <codeRepository>https://github.com/OpenGreekAndLatin/First1KGreek</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/siqiwang0712-commits/financial-risk-agent" kind="software" xml:lang="en">
@@ -4472,7 +5024,11 @@
       <codeRepository>https://github.com/siqiwang0712-commits/financial-risk-agent</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/rvanbekkum/vsc-xliff-sync" kind="software" xml:lang="en">
@@ -4500,7 +5056,11 @@
       <codeRepository>https://github.com/rvanbekkum/vsc-xliff-sync</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kpaede/Verovio-Music-Renderer" kind="software" xml:lang="en">
@@ -4534,7 +5094,11 @@
       <codeRepository>https://github.com/kpaede/Verovio-Music-Renderer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/BCDH/TEI-Completer" kind="software" xml:lang="en">
@@ -4560,7 +5124,11 @@
       <codeRepository>https://github.com/BCDH/TEI-Completer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/karlkauc/FreeXmlToolkit" kind="software" xml:lang="en">
@@ -4606,7 +5174,11 @@
       <codeRepository>https://github.com/karlkauc/FreeXmlToolkit</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cmsmcq/Aparecium" kind="software" xml:lang="en">
@@ -4626,7 +5198,11 @@
       <codeRepository>https://github.com/cmsmcq/Aparecium</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/wout/base_x" kind="software" xml:lang="en">
@@ -4668,7 +5244,11 @@
       <codeRepository>https://github.com/wout/base_x</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Vitaliy-1/JATSParser" kind="software" xml:lang="en">
@@ -4692,7 +5272,11 @@
       <codeRepository>https://github.com/Vitaliy-1/JATSParser</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jhradilek/asciidoctor-dita-vale" kind="software" xml:lang="en">
@@ -4719,7 +5303,11 @@
       <codeRepository>https://github.com/jhradilek/asciidoctor-dita-vale</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Pittsburgh-NEH-Institute/Institute-Materials-2020" kind="software" xml:lang="en">
@@ -4747,7 +5335,11 @@
       <codeRepository>https://github.com/Pittsburgh-NEH-Institute/Institute-Materials-2020</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/showa-yojyo/dqbook" kind="software" xml:lang="en">
@@ -4774,7 +5366,11 @@
       <codeRepository>https://github.com/showa-yojyo/dqbook</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/DesignLiquido/xslt-processor" kind="software" xml:lang="en">
@@ -4804,7 +5400,11 @@
       <codeRepository>https://github.com/DesignLiquido/xslt-processor</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/webern/mx" kind="software" xml:lang="en">
@@ -4832,7 +5432,11 @@
       <codeRepository>https://github.com/webern/mx</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kanedata/ixbrl-parse" kind="software" xml:lang="en">
@@ -4858,7 +5462,11 @@
       <codeRepository>https://github.com/kanedata/ixbrl-parse</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AlissonSantos1/brasil-legal-skills" kind="software" xml:lang="en">
@@ -4892,7 +5500,11 @@
       <codeRepository>https://github.com/AlissonSantos1/brasil-legal-skills</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/j-sieben/PIT" kind="software" xml:lang="en">
@@ -4920,7 +5532,11 @@
       <codeRepository>https://github.com/j-sieben/PIT</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/pruizf/disco" kind="software" xml:lang="en">
@@ -4951,7 +5567,11 @@
       <codeRepository>https://github.com/pruizf/disco</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ediarum/ediarum.DB" kind="software" xml:lang="en">
@@ -4971,7 +5591,11 @@
       <codeRepository>https://github.com/ediarum/ediarum.DB</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/scieloorg/packtools" kind="software" xml:lang="en">
@@ -5000,7 +5624,11 @@
       <codeRepository>https://github.com/scieloorg/packtools</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/expkg-zone58/ex-thumbnailator" kind="software" xml:lang="en">
@@ -5027,7 +5655,11 @@
       <codeRepository>https://github.com/expkg-zone58/ex-thumbnailator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jhradilek/asciidoctor-dita-topic" kind="software" xml:lang="en">
@@ -5054,7 +5686,11 @@
       <codeRepository>https://github.com/jhradilek/asciidoctor-dita-topic</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Deutsche-Digitale-Bibliothek/ddb-metadata-schematron-validation" kind="software" xml:lang="en">
@@ -5079,7 +5715,11 @@
       <codeRepository>https://github.com/Deutsche-Digitale-Bibliothek/ddb-metadata-schematron-validation</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/magellanmeta-ai/magellan-exist-glossary" kind="software" xml:lang="en">
@@ -5118,7 +5758,11 @@
       <codeRepository>https://github.com/magellanmeta-ai/magellan-exist-glossary</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/openSUSE/docbuild" kind="software" xml:lang="en">
@@ -5149,7 +5793,11 @@
       <codeRepository>https://github.com/openSUSE/docbuild</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AtomGraph/Web-Client" kind="software" xml:lang="en">
@@ -5188,7 +5836,11 @@
       <codeRepository>https://github.com/AtomGraph/Web-Client</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/infojunkie/musicxml-player" kind="software" xml:lang="en">
@@ -5215,7 +5867,11 @@
       <codeRepository>https://github.com/infojunkie/musicxml-player</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/matthelmer/edinet-tools" kind="software" xml:lang="en">
@@ -5249,7 +5905,11 @@
       <codeRepository>https://github.com/matthelmer/edinet-tools</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/DDMAL/Neon" kind="software" xml:lang="en">
@@ -5277,7 +5937,11 @@
       <codeRepository>https://github.com/DDMAL/Neon</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/rvanbekkum/ps-xliff-sync" kind="software" xml:lang="en">
@@ -5305,7 +5969,11 @@
       <codeRepository>https://github.com/rvanbekkum/ps-xliff-sync</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/pierpaolosichera/NormaTEI" kind="software" xml:lang="en">
@@ -5348,7 +6016,11 @@
       <codeRepository>https://github.com/pierpaolosichera/NormaTEI</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dracor-org/dracor-api" kind="software" xml:lang="en">
@@ -5368,7 +6040,11 @@
       <codeRepository>https://github.com/dracor-org/dracor-api</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ansys/pyconverter-xml2py" kind="software" xml:lang="en">
@@ -5398,7 +6074,11 @@
       <codeRepository>https://github.com/ansys/pyconverter-xml2py</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/acdh-oeaw/openapi4restxq" kind="software" xml:lang="en">
@@ -5424,7 +6104,11 @@
       <codeRepository>https://github.com/acdh-oeaw/openapi4restxq</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/openSUSE/geekodoc" kind="software" xml:lang="en">
@@ -5456,7 +6140,11 @@
       <codeRepository>https://github.com/openSUSE/geekodoc</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ballerina-platform/module-ballerina-xslt" kind="software" xml:lang="en">
@@ -5483,7 +6171,11 @@
       <codeRepository>https://github.com/ballerina-platform/module-ballerina-xslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/FlatIO/embed-client" kind="software" xml:lang="en">
@@ -5516,7 +6208,11 @@
       <codeRepository>https://github.com/FlatIO/embed-client</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/stefanoamorelli/sec-edgar-toolkit" kind="software" xml:lang="en">
@@ -5556,7 +6252,11 @@
       <codeRepository>https://github.com/stefanoamorelli/sec-edgar-toolkit</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/rettinghaus/MEILER" kind="software" xml:lang="en">
@@ -5584,7 +6284,11 @@
       <codeRepository>https://github.com/rettinghaus/MEILER</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/wieslawsoltes/ProTranslate" kind="software" xml:lang="en">
@@ -5626,7 +6330,11 @@
       <codeRepository>https://github.com/wieslawsoltes/ProTranslate</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Living-with-machines/alto2txt" kind="software" xml:lang="en">
@@ -5661,7 +6369,11 @@
       <codeRepository>https://github.com/Living-with-machines/alto2txt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/eeditiones/jinks" kind="software" xml:lang="en">
@@ -5681,7 +6393,11 @@
       <codeRepository>https://github.com/eeditiones/jinks</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/wellcomecollection/wellcome-collection-tei" kind="software" xml:lang="en">
@@ -5705,7 +6421,11 @@
       <codeRepository>https://github.com/wellcomecollection/wellcome-collection-tei</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/rmraya/Conversa" kind="software" xml:lang="en">
@@ -5730,7 +6450,11 @@
       <codeRepository>https://github.com/rmraya/Conversa</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AdamSteffanick/mvc-xquery" kind="software" xml:lang="en">
@@ -5756,7 +6480,11 @@
       <codeRepository>https://github.com/AdamSteffanick/mvc-xquery</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/mybatis/ibatis2mybatis" kind="software" xml:lang="en">
@@ -5779,7 +6507,11 @@
       <codeRepository>https://github.com/mybatis/ibatis2mybatis</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kaby76/Trash" kind="software" xml:lang="en">
@@ -5816,7 +6548,11 @@
       <codeRepository>https://github.com/kaby76/Trash</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/clquwu/Clarity-OMR" kind="software" xml:lang="en">
@@ -5842,7 +6578,11 @@
       <codeRepository>https://github.com/clquwu/Clarity-OMR</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/massive-com/xbrl-parser" kind="software" xml:lang="en">
@@ -5867,7 +6607,11 @@
       <codeRepository>https://github.com/massive-com/xbrl-parser</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/tjiangHIT/rMETL" kind="software" xml:lang="en">
@@ -5896,7 +6640,11 @@
       <codeRepository>https://github.com/tjiangHIT/rMETL</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/daniel-sc/xliff-simple-merge" kind="software" xml:lang="en">
@@ -5921,7 +6669,11 @@
       <codeRepository>https://github.com/daniel-sc/xliff-simple-merge</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AndrewSales/XQS" kind="software" xml:lang="en">
@@ -5941,7 +6693,11 @@
       <codeRepository>https://github.com/AndrewSales/XQS</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/recogito/tei-standoffconverter-js" kind="software" xml:lang="en">
@@ -5967,7 +6723,11 @@
       <codeRepository>https://github.com/recogito/tei-standoffconverter-js</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/willhoeft-it/basex-oauth2" kind="software" xml:lang="en">
@@ -5994,7 +6754,11 @@
       <codeRepository>https://github.com/willhoeft-it/basex-oauth2</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/firebearstudio/magento2-import-export-sample-files" kind="software" xml:lang="en">
@@ -6036,7 +6800,11 @@
       <codeRepository>https://github.com/firebearstudio/magento2-import-export-sample-files</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/2033672081-glitch/NoteLens" kind="software" xml:lang="en">
@@ -6067,7 +6835,11 @@
       <codeRepository>https://github.com/2033672081-glitch/NoteLens</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/libxmq/xmq" kind="software" xml:lang="en">
@@ -6108,7 +6880,11 @@
       <codeRepository>https://github.com/libxmq/xmq</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/xbrlus/xule" kind="software" xml:lang="en">
@@ -6132,7 +6908,11 @@
       <codeRepository>https://github.com/xbrlus/xule</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/axelberndt/MPM-Toolbox" kind="software" xml:lang="en">
@@ -6161,7 +6941,11 @@
       <codeRepository>https://github.com/axelberndt/MPM-Toolbox</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dots-suite/dots" kind="software" xml:lang="en">
@@ -6181,7 +6965,11 @@
       <codeRepository>https://github.com/dots-suite/dots</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/slub/mets-mods2tei" kind="software" xml:lang="en">
@@ -6207,7 +6995,11 @@
       <codeRepository>https://github.com/slub/mets-mods2tei</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/KhazP/Localization-Comparison-Tool" kind="software" xml:lang="en">
@@ -6249,7 +7041,11 @@
       <codeRepository>https://github.com/KhazP/Localization-Comparison-Tool</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/MichielCM/xsd2html2xml" kind="software" xml:lang="en">
@@ -6269,7 +7065,11 @@
       <codeRepository>https://github.com/MichielCM/xsd2html2xml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kobimusic/copisteria" kind="software" xml:lang="en">
@@ -6304,7 +7104,11 @@
       <codeRepository>https://github.com/kobimusic/copisteria</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cybermaggedon/ixbrl-reporter" kind="software" xml:lang="en">
@@ -6329,7 +7133,11 @@
       <codeRepository>https://github.com/cybermaggedon/ixbrl-reporter</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/alessonqueirozdev-hub/flutter_notemus" kind="software" xml:lang="en">
@@ -6369,7 +7177,11 @@
       <codeRepository>https://github.com/alessonqueirozdev-hub/flutter_notemus</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/DrRataplan/prettier-plugin-xquery" kind="software" xml:lang="en">
@@ -6389,7 +7201,11 @@
       <codeRepository>https://github.com/DrRataplan/prettier-plugin-xquery</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/SCDH/oxbytei" kind="software" xml:lang="en">
@@ -6420,7 +7236,11 @@
       <codeRepository>https://github.com/SCDH/oxbytei</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/andersundsehr/grumphp-config" kind="software" xml:lang="en">
@@ -6448,7 +7268,11 @@
       <codeRepository>https://github.com/andersundsehr/grumphp-config</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/EvilVir/Nginx-Autoindex" kind="software" xml:lang="en">
@@ -6475,7 +7299,11 @@
       <codeRepository>https://github.com/EvilVir/Nginx-Autoindex</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Romanticjojo/Syrinx" kind="software" xml:lang="en">
@@ -6507,7 +7335,11 @@
       <codeRepository>https://github.com/Romanticjojo/Syrinx</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dgm9704/Xoxo" kind="software" xml:lang="en">
@@ -6540,7 +7372,11 @@
       <codeRepository>https://github.com/dgm9704/Xoxo</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/engmsilva/scraping-das-mei" kind="software" xml:lang="en">
@@ -6569,7 +7405,11 @@
       <codeRepository>https://github.com/engmsilva/scraping-das-mei</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/nevenjovanovic/croatiae-auctores-latini-textus" kind="software" xml:lang="en">
@@ -6596,7 +7436,11 @@
       <codeRepository>https://github.com/nevenjovanovic/croatiae-auctores-latini-textus</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/saw-leipzig/csv2cmi" kind="software" xml:lang="en">
@@ -6628,7 +7472,11 @@
       <codeRepository>https://github.com/saw-leipzig/csv2cmi</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/tim-riep/go-xslt" kind="software" xml:lang="en">
@@ -6662,7 +7510,11 @@
       <codeRepository>https://github.com/tim-riep/go-xslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ecogetaway/oss-language-inclusion" kind="software" xml:lang="en">
@@ -6704,7 +7556,11 @@
       <codeRepository>https://github.com/ecogetaway/oss-language-inclusion</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/bitbetterde/paperless-ngx-erechnung" kind="software" xml:lang="en">
@@ -6732,7 +7588,11 @@
       <codeRepository>https://github.com/bitbetterde/paperless-ngx-erechnung</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/DeltaXML/vscode-xslt-tokenizer" kind="software" xml:lang="en">
@@ -6761,7 +7621,11 @@
       <codeRepository>https://github.com/DeltaXML/vscode-xslt-tokenizer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/infojunkie/ireal-musicxml" kind="software" xml:lang="en">
@@ -6786,7 +7650,11 @@
       <codeRepository>https://github.com/infojunkie/ireal-musicxml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/RoboFinSystems/robosystems" kind="software" xml:lang="en">
@@ -6828,7 +7696,11 @@
       <codeRepository>https://github.com/RoboFinSystems/robosystems</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/adalkiran/lumachords" kind="software" xml:lang="en">
@@ -6866,7 +7738,11 @@
       <codeRepository>https://github.com/adalkiran/lumachords</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Quodatum/xqdoca" kind="software" xml:lang="en">
@@ -6886,7 +7762,11 @@
       <codeRepository>https://github.com/Quodatum/xqdoca</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/stazh/briefedition-escher" kind="software" xml:lang="en">
@@ -6913,7 +7793,11 @@
       <codeRepository>https://github.com/stazh/briefedition-escher</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/anatolykopyl/mdx2xliff" kind="software" xml:lang="en">
@@ -6944,7 +7828,11 @@
       <codeRepository>https://github.com/anatolykopyl/mdx2xliff</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/sjones4/confluence-to-github" kind="software" xml:lang="en">
@@ -6964,7 +7852,11 @@
       <codeRepository>https://github.com/sjones4/confluence-to-github</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/itod/panthro" kind="software" xml:lang="en">
@@ -6996,7 +7888,11 @@
       <codeRepository>https://github.com/itod/panthro</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/madisonrickert/ableton-sheet-music-extension" kind="software" xml:lang="en">
@@ -7029,7 +7925,11 @@
       <codeRepository>https://github.com/madisonrickert/ableton-sheet-music-extension</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/zoharbabin/edgar_analytics" kind="software" xml:lang="en">
@@ -7071,7 +7971,11 @@
       <codeRepository>https://github.com/zoharbabin/edgar_analytics</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/pfefferniels/probstuecke-digital" kind="software" xml:lang="en">
@@ -7097,7 +8001,11 @@
       <codeRepository>https://github.com/pfefferniels/probstuecke-digital</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/timathom/marc-schema" kind="software" xml:lang="en">
@@ -7117,7 +8025,11 @@
       <codeRepository>https://github.com/timathom/marc-schema</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/silencesys/dh--image-annotation-tool" kind="software" xml:lang="en">
@@ -7143,7 +8055,11 @@
       <codeRepository>https://github.com/silencesys/dh--image-annotation-tool</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Murzav/xcstrings-mcp" kind="software" xml:lang="en">
@@ -7185,7 +8101,11 @@
       <codeRepository>https://github.com/Murzav/xcstrings-mcp</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/PRImA-Research-Lab/PAGE-XML" kind="software" xml:lang="en">
@@ -7205,7 +8125,11 @@
       <codeRepository>https://github.com/PRImA-Research-Lab/PAGE-XML</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/madderscientist/jpFun" kind="software" xml:lang="en">
@@ -7237,7 +8161,11 @@
       <codeRepository>https://github.com/madderscientist/jpFun</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/clojure-finance/edgarjure" kind="software" xml:lang="en">
@@ -7271,7 +8199,11 @@
       <codeRepository>https://github.com/clojure-finance/edgarjure</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/manolisky/nota" kind="software" xml:lang="en">
@@ -7307,7 +8239,11 @@
       <codeRepository>https://github.com/manolisky/nota</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/DigitalHumanitiesCraft/agentic-edition-pipeline" kind="software" xml:lang="en">
@@ -7334,7 +8270,11 @@
       <codeRepository>https://github.com/DigitalHumanitiesCraft/agentic-edition-pipeline</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/phoenixmldb/phoenixmldb-xquery" kind="software" xml:lang="en">
@@ -7359,7 +8299,11 @@
       <codeRepository>https://github.com/phoenixmldb/phoenixmldb-xquery</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/st3fan/xliff" kind="software" xml:lang="en">
@@ -7383,7 +8327,11 @@
       <codeRepository>https://github.com/st3fan/xliff</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/projectEndings/staticSearch" kind="software" xml:lang="en">
@@ -7411,7 +8359,11 @@
       <codeRepository>https://github.com/projectEndings/staticSearch</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/canorusmusic/canorus" kind="software" xml:lang="en">
@@ -7445,7 +8397,11 @@
       <codeRepository>https://github.com/canorusmusic/canorus</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ajtgjmdjp/edinet-mcp" kind="software" xml:lang="en">
@@ -7482,7 +8438,11 @@
       <codeRepository>https://github.com/ajtgjmdjp/edinet-mcp</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lightlifedev/next-enterprise-ecommerce" kind="software" xml:lang="en">
@@ -7519,7 +8479,11 @@
       <codeRepository>https://github.com/lightlifedev/next-enterprise-ecommerce</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/SCDH/dts-transformations" kind="software" xml:lang="en">
@@ -7548,7 +8512,11 @@
       <codeRepository>https://github.com/SCDH/dts-transformations</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/searge/tarot" kind="software" xml:lang="en">
@@ -7573,7 +8541,11 @@
       <codeRepository>https://github.com/searge/tarot</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/StefH/XPath2.Net" kind="software" xml:lang="en">
@@ -7602,7 +8574,11 @@
       <codeRepository>https://github.com/StefH/XPath2.Net</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/0x2b3bfa0/python-blobopera" kind="software" xml:lang="en">
@@ -7632,7 +8608,11 @@
       <codeRepository>https://github.com/0x2b3bfa0/python-blobopera</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/gokhandogan180385/story-vs-numbers" kind="software" xml:lang="en">
@@ -7674,7 +8654,11 @@
       <codeRepository>https://github.com/gokhandogan180385/story-vs-numbers</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Sideral-Tech/Pejota" kind="software" xml:lang="en">
@@ -7698,7 +8682,11 @@
       <codeRepository>https://github.com/Sideral-Tech/Pejota</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/humboldtdigital/ProHD" kind="software" xml:lang="en">
@@ -7727,7 +8715,11 @@
       <codeRepository>https://github.com/humboldtdigital/ProHD</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kermitt2/Pub2TEI" kind="software" xml:lang="en">
@@ -7747,7 +8739,11 @@
       <codeRepository>https://github.com/kermitt2/Pub2TEI</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Audiveris/proxymusic" kind="software" xml:lang="en">
@@ -7774,7 +8770,11 @@
       <codeRepository>https://github.com/Audiveris/proxymusic</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/catalyst-cooperative/ferc-xbrl-extractor" kind="software" xml:lang="en">
@@ -7816,7 +8816,11 @@
       <codeRepository>https://github.com/catalyst-cooperative/ferc-xbrl-extractor</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jonathan-laco/Sistema-Financeiro" kind="software" xml:lang="en">
@@ -7841,7 +8845,11 @@
       <codeRepository>https://github.com/jonathan-laco/Sistema-Financeiro</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/emmcarbe/torchio" kind="software" xml:lang="en">
@@ -7873,7 +8881,11 @@
       <codeRepository>https://github.com/emmcarbe/torchio</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/XIMDEX/xcms" kind="software" xml:lang="en">
@@ -7915,7 +8927,11 @@
       <codeRepository>https://github.com/XIMDEX/xcms</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/tskovlund/mcp-score" kind="software" xml:lang="en">
@@ -7950,7 +8966,11 @@
       <codeRepository>https://github.com/tskovlund/mcp-score</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/stefanoamorelli/crabrl" kind="software" xml:lang="en">
@@ -7988,7 +9008,11 @@
       <codeRepository>https://github.com/stefanoamorelli/crabrl</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/sherlock-iremus/sherlock-tonalities" kind="software" xml:lang="en">
@@ -8015,7 +9039,11 @@
       <codeRepository>https://github.com/sherlock-iremus/sherlock-tonalities</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/oeuvres/verne" kind="software" xml:lang="en">
@@ -8045,7 +9073,11 @@
       <codeRepository>https://github.com/oeuvres/verne</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/filak/hOCR-to-ALTO" kind="software" xml:lang="en">
@@ -8072,7 +9104,11 @@
       <codeRepository>https://github.com/filak/hOCR-to-ALTO</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/stringsync/musicxml" kind="software" xml:lang="en">
@@ -8095,7 +9131,11 @@
       <codeRepository>https://github.com/stringsync/musicxml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/altova/RaptorXML-Examples" kind="software" xml:lang="en">
@@ -8125,7 +9165,11 @@
       <codeRepository>https://github.com/altova/RaptorXML-Examples</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/siennamw/music-crash-courses" kind="software" xml:lang="en">
@@ -8156,7 +9200,11 @@
       <codeRepository>https://github.com/siennamw/music-crash-courses</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/xxyzz/wiktionary_stardict" kind="software" xml:lang="en">
@@ -8188,7 +9236,11 @@
       <codeRepository>https://github.com/xxyzz/wiktionary_stardict</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/gesellkammer/maelzel" kind="software" xml:lang="en">
@@ -8223,7 +9275,11 @@
       <codeRepository>https://github.com/gesellkammer/maelzel</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/The-FinAI/FinTagging" kind="software" xml:lang="en">
@@ -8250,7 +9306,11 @@
       <codeRepository>https://github.com/The-FinAI/FinTagging</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/samuelbradshaw/chorister-js" kind="software" xml:lang="en">
@@ -8286,7 +9346,11 @@
       <codeRepository>https://github.com/samuelbradshaw/chorister-js</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/PeerJ/jats-conversion" kind="software" xml:lang="en">
@@ -8306,7 +9370,11 @@
       <codeRepository>https://github.com/PeerJ/jats-conversion</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/MarcTheSpark/pymusicxml" kind="software" xml:lang="en">
@@ -8333,7 +9401,11 @@
       <codeRepository>https://github.com/MarcTheSpark/pymusicxml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/xbrlus/xule-editor" kind="software" xml:lang="en">
@@ -8357,7 +9429,11 @@
       <codeRepository>https://github.com/xbrlus/xule-editor</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/pkielgithub/SchemaLightener" kind="software" xml:lang="en">
@@ -8377,7 +9453,11 @@
       <codeRepository>https://github.com/pkielgithub/SchemaLightener</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Zachacious/MusicTheoryJS" kind="software" xml:lang="en">
@@ -8419,7 +9499,11 @@
       <codeRepository>https://github.com/Zachacious/MusicTheoryJS</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/datayoga-io/tracemodel" kind="software" xml:lang="en">
@@ -8460,7 +9544,11 @@
       <codeRepository>https://github.com/datayoga-io/tracemodel</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/fogbeam/Quoddy" kind="software" xml:lang="en">
@@ -8480,7 +9568,11 @@
       <codeRepository>https://github.com/fogbeam/Quoddy</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/gigliof/bach-to-basics" kind="software" xml:lang="en">
@@ -8512,7 +9604,11 @@
       <codeRepository>https://github.com/gigliof/bach-to-basics</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/aimabel-ai/esrs-xbrl-parser" kind="software" xml:lang="en">
@@ -8539,7 +9635,11 @@
       <codeRepository>https://github.com/aimabel-ai/esrs-xbrl-parser</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/egh/xjslt" kind="software" xml:lang="en">
@@ -8563,7 +9663,11 @@
       <codeRepository>https://github.com/egh/xjslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ztbishop/piano-trainer-studio" kind="software" xml:lang="en">
@@ -8603,7 +9707,11 @@
       <codeRepository>https://github.com/ztbishop/piano-trainer-studio</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cyanheads/secedgar-mcp-server" kind="software" xml:lang="en">
@@ -8636,7 +9744,11 @@
       <codeRepository>https://github.com/cyanheads/secedgar-mcp-server</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dreizehnutters/NmapView" kind="software" xml:lang="en">
@@ -8664,7 +9776,11 @@
       <codeRepository>https://github.com/dreizehnutters/NmapView</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/hedgetechllc/musicxml" kind="software" xml:lang="en">
@@ -8696,7 +9812,11 @@
       <codeRepository>https://github.com/hedgetechllc/musicxml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Autonomy-Data-Unit/germ-demo" kind="software" xml:lang="en">
@@ -8727,7 +9847,11 @@
       <codeRepository>https://github.com/Autonomy-Data-Unit/germ-demo</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/phpcfdi/resources-sat-xml" kind="software" xml:lang="en">
@@ -8747,7 +9871,11 @@
       <codeRepository>https://github.com/phpcfdi/resources-sat-xml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/melodysium/harmonimation" kind="software" xml:lang="en">
@@ -8776,7 +9904,11 @@
       <codeRepository>https://github.com/melodysium/harmonimation</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/exitplanner/xbrl-parser" kind="software" xml:lang="en">
@@ -8802,7 +9934,11 @@
       <codeRepository>https://github.com/exitplanner/xbrl-parser</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/fileformat/rss.style" kind="software" xml:lang="en">
@@ -8833,7 +9969,11 @@
       <codeRepository>https://github.com/fileformat/rss.style</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ya-luotao/dacapo" kind="software" xml:lang="en">
@@ -8870,7 +10010,11 @@
       <codeRepository>https://github.com/ya-luotao/dacapo</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/encircle360-oss/steuerbote" kind="software" xml:lang="en">
@@ -8912,7 +10056,11 @@
       <codeRepository>https://github.com/encircle360-oss/steuerbote</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/vlmantova/bookml" kind="software" xml:lang="en">
@@ -8932,7 +10080,11 @@
       <codeRepository>https://github.com/vlmantova/bookml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jiyimeta/swift-sheet-music" kind="software" xml:lang="en">
@@ -8966,7 +10118,11 @@
       <codeRepository>https://github.com/jiyimeta/swift-sheet-music</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/matthelmer/kabu-agent" kind="software" xml:lang="en">
@@ -8998,7 +10154,11 @@
       <codeRepository>https://github.com/matthelmer/kabu-agent</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/spali/go-xq" kind="software" xml:lang="en">
@@ -9036,7 +10196,11 @@
       <codeRepository>https://github.com/spali/go-xq</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/yegor256/xcop" kind="software" xml:lang="en">
@@ -9065,7 +10229,11 @@
       <codeRepository>https://github.com/yegor256/xcop</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Luckolite/Score-Reader" kind="software" xml:lang="en">
@@ -9107,7 +10275,11 @@
       <codeRepository>https://github.com/Luckolite/Score-Reader</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/The-FinAI/FinAuditing" kind="software" xml:lang="en">
@@ -9134,7 +10306,11 @@
       <codeRepository>https://github.com/The-FinAI/FinAuditing</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/EPA-WG/custom-element" kind="software" xml:lang="en">
@@ -9160,7 +10336,11 @@
       <codeRepository>https://github.com/EPA-WG/custom-element</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/mqtik/muse" kind="software" xml:lang="en">
@@ -9189,7 +10369,11 @@
       <codeRepository>https://github.com/mqtik/muse</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/yesc97/biopharma-catalyst-mcp" kind="software" xml:lang="en">
@@ -9224,7 +10408,11 @@
       <codeRepository>https://github.com/yesc97/biopharma-catalyst-mcp</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/asoio/ksef-xslt" kind="software" xml:lang="en">
@@ -9244,7 +10432,11 @@
       <codeRepository>https://github.com/asoio/ksef-xslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/FlatIO/api-client-python" kind="software" xml:lang="en">
@@ -9275,7 +10467,11 @@
       <codeRepository>https://github.com/FlatIO/api-client-python</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/arhancanli/canlicapital" kind="software" xml:lang="en">
@@ -9317,7 +10513,11 @@
       <codeRepository>https://github.com/arhancanli/canlicapital</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/peppolautoriteit-nl/validation" kind="software" xml:lang="en">
@@ -9341,7 +10541,11 @@
       <codeRepository>https://github.com/peppolautoriteit-nl/validation</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Tsukamotoshio/SumisoraOMR" kind="software" xml:lang="en">
@@ -9369,7 +10573,11 @@
       <codeRepository>https://github.com/Tsukamotoshio/SumisoraOMR</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/FrendsPlatform/Frends.Xml" kind="software" xml:lang="en">
@@ -9396,7 +10604,11 @@
       <codeRepository>https://github.com/FrendsPlatform/Frends.Xml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/RoboFinSystems/roboinvestor-app" kind="software" xml:lang="en">
@@ -9434,7 +10646,11 @@
       <codeRepository>https://github.com/RoboFinSystems/roboinvestor-app</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lcnetdev/bibframe2marc" kind="software" xml:lang="en">
@@ -9454,7 +10670,11 @@
       <codeRepository>https://github.com/lcnetdev/bibframe2marc</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/KunalGehlot/OpenTiles" kind="software" xml:lang="en">
@@ -9495,7 +10715,11 @@
       <codeRepository>https://github.com/KunalGehlot/OpenTiles</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/nKiNk/openKINDart" kind="software" xml:lang="en">
@@ -9537,7 +10761,11 @@
       <codeRepository>https://github.com/nKiNk/openKINDart</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/FaultierSP/zugferd_rust" kind="software" xml:lang="en">
@@ -9557,7 +10785,11 @@
       <codeRepository>https://github.com/FaultierSP/zugferd_rust</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/revoydotdev/demixer" kind="software" xml:lang="en">
@@ -9589,7 +10821,11 @@
       <codeRepository>https://github.com/revoydotdev/demixer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AmirDehkordi/FundamentalTracker" kind="software" xml:lang="en">
@@ -9619,7 +10855,11 @@
       <codeRepository>https://github.com/AmirDehkordi/FundamentalTracker</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/gabrielweyer/xunit-to-junit" kind="software" xml:lang="en">
@@ -9648,7 +10888,11 @@
       <codeRepository>https://github.com/gabrielweyer/xunit-to-junit</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/HAYASAKA7/HAYA-TAB" kind="software" xml:lang="en">
@@ -9682,7 +10926,11 @@
       <codeRepository>https://github.com/HAYASAKA7/HAYA-TAB</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/baimmm6767/sec-data" kind="software" xml:lang="en">
@@ -9716,7 +10964,11 @@
       <codeRepository>https://github.com/baimmm6767/sec-data</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/boostorg/docca" kind="software" xml:lang="en">
@@ -9746,7 +10998,11 @@
       <codeRepository>https://github.com/boostorg/docca</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jzjzzzzzzz/PDFtoMSCZ" kind="software" xml:lang="en">
@@ -9777,7 +11033,11 @@
       <codeRepository>https://github.com/jzjzzzzzzz/PDFtoMSCZ</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/xang1234/market-agent" kind="software" xml:lang="en">
@@ -9814,7 +11074,11 @@
       <codeRepository>https://github.com/xang1234/market-agent</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/andre-st/amazon-wishless" kind="software" xml:lang="en">
@@ -9855,7 +11119,11 @@
       <codeRepository>https://github.com/andre-st/amazon-wishless</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dasrinkana/notes2tone" kind="software" xml:lang="en">
@@ -9888,7 +11156,11 @@
       <codeRepository>https://github.com/dasrinkana/notes2tone</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Cesium1377/ai-financial-intelligence-platform" kind="software" xml:lang="en">
@@ -9920,7 +11192,11 @@
       <codeRepository>https://github.com/Cesium1377/ai-financial-intelligence-platform</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/wamuir/go-xslt" kind="software" xml:lang="en">
@@ -9946,7 +11222,11 @@
       <codeRepository>https://github.com/wamuir/go-xslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/IlyaSkorik/scoreflow" kind="software" xml:lang="en">
@@ -9987,7 +11267,11 @@
       <codeRepository>https://github.com/IlyaSkorik/scoreflow</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/oasis-open/dita-stylesheets" kind="software" xml:lang="en">
@@ -10007,7 +11291,11 @@
       <codeRepository>https://github.com/oasis-open/dita-stylesheets</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/HaiyiMei/scorestarling-plugins" kind="software" xml:lang="en">
@@ -10048,7 +11336,11 @@
       <codeRepository>https://github.com/HaiyiMei/scorestarling-plugins</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/evt-project/evt-builder" kind="software" xml:lang="en">
@@ -10068,7 +11360,11 @@
       <codeRepository>https://github.com/evt-project/evt-builder</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/narnau/yapscore" kind="software" xml:lang="en">
@@ -10100,7 +11396,11 @@
       <codeRepository>https://github.com/narnau/yapscore</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/yegor256/xsline" kind="software" xml:lang="en">
@@ -10127,7 +11427,11 @@
       <codeRepository>https://github.com/yegor256/xsline</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/li-Ko-Ko/Lingfeng" kind="software" xml:lang="en">
@@ -10158,7 +11462,11 @@
       <codeRepository>https://github.com/li-Ko-Ko/Lingfeng</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jmangori/CDISC-ODM-XML-CRF-SDTM-Annotations" kind="software" xml:lang="en">
@@ -10187,7 +11495,11 @@
       <codeRepository>https://github.com/jmangori/CDISC-ODM-XML-CRF-SDTM-Annotations</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/starpacker/music_translator" kind="software" xml:lang="en">
@@ -10219,7 +11531,11 @@
       <codeRepository>https://github.com/starpacker/music_translator</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/authzforce/xacml-json-model" kind="software" xml:lang="en">
@@ -10243,7 +11559,11 @@
       <codeRepository>https://github.com/authzforce/xacml-json-model</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/javier-sy/musa-dsl" kind="software" xml:lang="en">
@@ -10274,7 +11594,11 @@
       <codeRepository>https://github.com/javier-sy/musa-dsl</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/osnosn/autoindex" kind="software" xml:lang="en">
@@ -10300,7 +11624,11 @@
       <codeRepository>https://github.com/osnosn/autoindex</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/CVC-DAG/comref-converter" kind="software" xml:lang="en">
@@ -10328,7 +11656,11 @@
       <codeRepository>https://github.com/CVC-DAG/comref-converter</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/planio-gmbh/plaintext" kind="software" xml:lang="en">
@@ -10367,7 +11699,11 @@
       <codeRepository>https://github.com/planio-gmbh/plaintext</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/tomermayost/pdf2musescore" kind="software" xml:lang="en">
@@ -10399,7 +11735,11 @@
       <codeRepository>https://github.com/tomermayost/pdf2musescore</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ediarum/ediarum.BASE.edit" kind="software" xml:lang="en">
@@ -10419,7 +11759,11 @@
       <codeRepository>https://github.com/ediarum/ediarum.BASE.edit</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Planetbiru/MusicXML" kind="software" xml:lang="en">
@@ -10455,7 +11799,11 @@
       <codeRepository>https://github.com/Planetbiru/MusicXML</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/OP-TED/ted-xml-data-converter" kind="software" xml:lang="en">
@@ -10475,7 +11823,11 @@
       <codeRepository>https://github.com/OP-TED/ted-xml-data-converter</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/shuaige121/melody-to-arrangement" kind="software" xml:lang="en">
@@ -10504,7 +11856,11 @@
       <codeRepository>https://github.com/shuaige121/melody-to-arrangement</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/LEMS/LEMS" kind="software" xml:lang="en">
@@ -10524,7 +11880,11 @@
       <codeRepository>https://github.com/LEMS/LEMS</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cumakurt/sirenum" kind="software" xml:lang="en">
@@ -10556,7 +11916,11 @@
       <codeRepository>https://github.com/cumakurt/sirenum</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/stefan-jung/org.jung.terminology" kind="software" xml:lang="en">
@@ -10580,7 +11944,11 @@
       <codeRepository>https://github.com/stefan-jung/org.jung.terminology</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/sunstrikes/auto-fingering" kind="software" xml:lang="en">
@@ -10612,7 +11980,11 @@
       <codeRepository>https://github.com/sunstrikes/auto-fingering</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/bartneck/swiML" kind="software" xml:lang="en">
@@ -10638,7 +12010,11 @@
       <codeRepository>https://github.com/bartneck/swiML</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/kent-tokyo/acorde" kind="software" xml:lang="en">
@@ -10668,7 +12044,11 @@
       <codeRepository>https://github.com/kent-tokyo/acorde</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/MyCoRe-Org/mir" kind="software" xml:lang="en">
@@ -10695,7 +12075,11 @@
       <codeRepository>https://github.com/MyCoRe-Org/mir</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Messansio/vertSheet" kind="software" xml:lang="en">
@@ -10725,7 +12109,11 @@
       <codeRepository>https://github.com/Messansio/vertSheet</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/sts4i/sts4i-tools" kind="software" xml:lang="en">
@@ -10745,7 +12133,11 @@
       <codeRepository>https://github.com/sts4i/sts4i-tools</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/jhenin/ungrave" kind="software" xml:lang="en">
@@ -10777,7 +12169,11 @@
       <codeRepository>https://github.com/jhenin/ungrave</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/KWARC/rust-libxslt" kind="software" xml:lang="en">
@@ -10804,7 +12200,11 @@
       <codeRepository>https://github.com/KWARC/rust-libxslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Sreyas-Sreelal/acoustino" kind="software" xml:lang="en">
@@ -10832,7 +12232,11 @@
       <codeRepository>https://github.com/Sreyas-Sreelal/acoustino</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/doriantaylor/xslt-rdfa" kind="software" xml:lang="en">
@@ -10852,7 +12256,11 @@
       <codeRepository>https://github.com/doriantaylor/xslt-rdfa</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/yuuhipro/PiezoPlay" kind="software" xml:lang="en">
@@ -10892,7 +12300,11 @@
       <codeRepository>https://github.com/yuuhipro/PiezoPlay</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/doriantaylor/xslt-transclusion" kind="software" xml:lang="en">
@@ -10912,7 +12324,11 @@
       <codeRepository>https://github.com/doriantaylor/xslt-transclusion</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/dt1/butternotes" kind="software" xml:lang="en">
@@ -10945,7 +12361,11 @@
       <codeRepository>https://github.com/dt1/butternotes</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/mrwatson-de/fmCheckMate-XSLT" kind="software" xml:lang="en">
@@ -10972,7 +12392,11 @@
       <codeRepository>https://github.com/mrwatson-de/fmCheckMate-XSLT</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/cimug-org/CIMTool-Builders-Library" kind="software" xml:lang="en">
@@ -10992,7 +12416,11 @@
       <codeRepository>https://github.com/cimug-org/CIMTool-Builders-Library</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Wilfred/ReVo-utilities" kind="software" xml:lang="en">
@@ -11012,7 +12440,11 @@
       <codeRepository>https://github.com/Wilfred/ReVo-utilities</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/PubData2XL/PubData2XL" kind="software" xml:lang="en">
@@ -11045,7 +12477,11 @@
       <codeRepository>https://github.com/PubData2XL/PubData2XL</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/wmjordan/longyusheng.org" kind="software" xml:lang="en">
@@ -11065,7 +12501,11 @@
       <codeRepository>https://github.com/wmjordan/longyusheng.org</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/objectionary/xax" kind="software" xml:lang="en">
@@ -11093,7 +12533,11 @@
       <codeRepository>https://github.com/objectionary/xax</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/spcbeck/xhtml5x" kind="software" xml:lang="en">
@@ -11128,7 +12572,11 @@
       <codeRepository>https://github.com/spcbeck/xhtml5x</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/majlis-erc/manuForma" kind="software" xml:lang="en">
@@ -11148,7 +12596,11 @@
       <codeRepository>https://github.com/majlis-erc/manuForma</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/JohnWCartmell/ERScript" kind="software" xml:lang="en">
@@ -11168,7 +12620,11 @@
       <codeRepository>https://github.com/JohnWCartmell/ERScript</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/gchq/stroom-content" kind="software" xml:lang="en">
@@ -11188,7 +12644,11 @@
       <codeRepository>https://github.com/gchq/stroom-content</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ajnyga/embedGalley" kind="software" xml:lang="en">
@@ -11208,7 +12668,11 @@
       <codeRepository>https://github.com/ajnyga/embedGalley</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/galtm/xslt-accumulator-tools" kind="software" xml:lang="en">
@@ -11228,7 +12692,11 @@
       <codeRepository>https://github.com/galtm/xslt-accumulator-tools</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ieg-dhr/DigitaleEditorikDMGK" kind="software" xml:lang="en">
@@ -11257,7 +12725,11 @@
       <codeRepository>https://github.com/ieg-dhr/DigitaleEditorikDMGK</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/sgmlguru/xproc-batch" kind="software" xml:lang="en">
@@ -11277,7 +12749,11 @@
       <codeRepository>https://github.com/sgmlguru/xproc-batch</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/GoyaPtyLtd/BaseElements-DDR-XSLT" kind="software" xml:lang="en">
@@ -11297,7 +12773,11 @@
       <codeRepository>https://github.com/GoyaPtyLtd/BaseElements-DDR-XSLT</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/oxygenxml/dita-export-map" kind="software" xml:lang="en">
@@ -11320,7 +12800,11 @@
       <codeRepository>https://github.com/oxygenxml/dita-export-map</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/tarachom/Configurator3" kind="software" xml:lang="en">
@@ -11350,7 +12834,11 @@
       <codeRepository>https://github.com/tarachom/Configurator3</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/lazy-eggplant/vs.templ" kind="software" xml:lang="en">
@@ -11377,7 +12865,11 @@
       <codeRepository>https://github.com/lazy-eggplant/vs.templ</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AKS-DHLAB/TEI-RAG" kind="software" xml:lang="en">
@@ -11397,7 +12889,11 @@
       <codeRepository>https://github.com/AKS-DHLAB/TEI-RAG</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/laboratory50/espd-docbook" kind="software" xml:lang="en">
@@ -11417,7 +12913,11 @@
       <codeRepository>https://github.com/laboratory50/espd-docbook</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ykzts/coloring-xml.xslt" kind="software" xml:lang="en">
@@ -11437,7 +12937,11 @@
       <codeRepository>https://github.com/ykzts/coloring-xml.xslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/austriapro/ebinterface-mappings" kind="software" xml:lang="en">
@@ -11457,7 +12961,11 @@
       <codeRepository>https://github.com/austriapro/ebinterface-mappings</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/oxygenxml/dita-refactoring-examples" kind="software" xml:lang="en">
@@ -11477,7 +12985,11 @@
       <codeRepository>https://github.com/oxygenxml/dita-refactoring-examples</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/mricaud/xml-utilities" kind="software" xml:lang="en">
@@ -11501,7 +13013,11 @@
       <codeRepository>https://github.com/mricaud/xml-utilities</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/navikt/tjenestespesifikasjoner" kind="software" xml:lang="en">
@@ -11521,7 +13037,11 @@
       <codeRepository>https://github.com/navikt/tjenestespesifikasjoner</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/erc-dharma/project-documentation" kind="software" xml:lang="en">
@@ -11549,7 +13069,11 @@
       <codeRepository>https://github.com/erc-dharma/project-documentation</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/blacksenator/fbcontactconv" kind="software" xml:lang="en">
@@ -11580,7 +13104,11 @@
       <codeRepository>https://github.com/blacksenator/fbcontactconv</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/shoedler/vscode-xsl-transform" kind="software" xml:lang="en">
@@ -11600,7 +13128,11 @@
       <codeRepository>https://github.com/shoedler/vscode-xsl-transform</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/pgooood/youtube-playlists-viewer" kind="software" xml:lang="en">
@@ -11629,7 +13161,11 @@
       <codeRepository>https://github.com/pgooood/youtube-playlists-viewer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/AndreasHeese/4sg" kind="software" xml:lang="en">
@@ -11656,7 +13192,11 @@
       <codeRepository>https://github.com/AndreasHeese/4sg</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/greystate/XSLT-Reference" kind="software" xml:lang="en">
@@ -11676,7 +13216,11 @@
       <codeRepository>https://github.com/greystate/XSLT-Reference</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/SingleFaceToIndustry/bis_presentation_xslt" kind="software" xml:lang="en">
@@ -11696,7 +13240,11 @@
       <codeRepository>https://github.com/SingleFaceToIndustry/bis_presentation_xslt</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Virgile-Dauge/facturix" kind="software" xml:lang="en">
@@ -11716,7 +13264,11 @@
       <codeRepository>https://github.com/Virgile-Dauge/facturix</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/tuxsoul/sat-cfdi" kind="software" xml:lang="en">
@@ -11743,7 +13295,11 @@
       <codeRepository>https://github.com/tuxsoul/sat-cfdi</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/antonysigma/mbse-lite" kind="software" xml:lang="en">
@@ -11772,7 +13328,11 @@
       <codeRepository>https://github.com/antonysigma/mbse-lite</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/VinceFINET/sf-xslt-transformer" kind="software" xml:lang="en">
@@ -11792,7 +13352,11 @@
       <codeRepository>https://github.com/VinceFINET/sf-xslt-transformer</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/ACSPRI/queXML" kind="software" xml:lang="en">
@@ -11812,7 +13376,11 @@
       <codeRepository>https://github.com/ACSPRI/queXML</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/SmolSoftBoi/sdscom-xsl" kind="software" xml:lang="en">
@@ -11832,7 +13400,11 @@
       <codeRepository>https://github.com/SmolSoftBoi/sdscom-xsl</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/sonar-xsl/Sonar-XSL-Plugin" kind="software" xml:lang="en">
@@ -11852,7 +13424,11 @@
       <codeRepository>https://github.com/sonar-xsl/Sonar-XSL-Plugin</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/perez987/HTML-from-XML-XSL-with-VisualStudio" kind="software" xml:lang="en">
@@ -11880,7 +13456,11 @@
       <codeRepository>https://github.com/perez987/HTML-from-XML-XSL-with-VisualStudio</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/polystat/far" kind="software" xml:lang="en">
@@ -11905,7 +13485,11 @@
       <codeRepository>https://github.com/polystat/far</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/mertkayikci/xslt-web-editor" kind="software" xml:lang="en">
@@ -11932,7 +13516,11 @@
       <codeRepository>https://github.com/mertkayikci/xslt-web-editor</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/Leonidas-from-XIV/node-xml2js" kind="software" xml:lang="en">
@@ -11963,7 +13551,11 @@
       <codeRepository>https://github.com/Leonidas-from-XIV/node-xml2js</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/zeux/pugixml" kind="software" xml:lang="en">
@@ -11989,7 +13581,11 @@
       <codeRepository>https://github.com/zeux/pugixml</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
   <resource id="https://github.com/NaturalIntelligence/fast-xml-parser" kind="software" xml:lang="en">
@@ -12027,7 +13623,11 @@
       <codeRepository>https://github.com/NaturalIntelligence/fast-xml-parser</codeRepository>
     </software>
     <record>
-      <change date="2026-12-15" type="draft"/>
+      <change date="2026-12-15" type="draft">
+        <person>
+          <url>https://github.com/jeanpaoli</url>
+        </person>
+      </change>
     </record>
   </resource>
 </registry>

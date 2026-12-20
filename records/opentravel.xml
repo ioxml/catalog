@@ -16,6 +16,10 @@
   <xmlRole>oneOfSeveral</xmlRole>
   <record>
     <language>en</language>
-    <change date="2026-12-05" type="draft"/>
+    <change date="2026-12-05" type="draft">
+      <person>
+        <url>https://github.com/jeanpaoli</url>
+      </person>
+    </change>
   </record>
 </resource>
