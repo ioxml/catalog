@@ -65,7 +65,7 @@
           <xmlRole>primary</xmlRole>
           <record>
             <language>en</language>
-            <change date="" type="created"/>
+            <change date="" type="draft"/>
           </record>
         </resource>
       </xf:instance>
@@ -285,7 +285,7 @@
                      origin="instance('pasted')/r:conformsTo | instance('pasted')/r:nextVersion | instance('pasted')/r:relatedLink"/>
           <!-- date of the record -->
           <xf:setvalue ref="instance('rec')/r:record/r:change/@date"
-                       value="if(instance('pasted')/r:record/r:change[@type = 'created']/@date != '', instance('pasted')/r:record/r:change[@type = 'created']/@date, instance('ui')/today)"/>
+                       value="if(instance('pasted')/r:record/r:change[@type = 'draft']/@date != '', instance('pasted')/r:record/r:change[@type = 'draft']/@date, instance('ui')/today)"/>
           <!-- theme choices -->
           <xsl:for-each select="f:top($F)">
             <xf:setvalue ref="instance('ui')/fsel/g[@id = '{f:id(.)}']"
@@ -426,7 +426,7 @@
               <h3>What happens next</h3>
               <ol>
                 <li><span><b>You submit</b> the form. Your answers become a catalogue record, shown below.</span></li>
-                <li><span><b>A curator reviews it</b>, checks the facts and refines the classification.</span></li>
+                <li><span><b>A curator looks at it</b>, and lets it in as a draft or reviews it fully.</span></li>
                 <li><span><b>It is published.</b> The record joins the catalogue and the site is rebuilt.</span></li>
               </ol>
               <div class="note">For now, submissions go to the curators' queue on GitHub, which asks

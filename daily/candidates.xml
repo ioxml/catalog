@@ -1,0 +1,13 @@
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!--
+  XML project of the day: candidates found by the last search, not yet accepted.
+
+  The search (.github/workflows/daily-search.yml) writes new projects here, twice a year, and
+  opens an issue. A curator takes a quick look, removes any project that does not belong, then
+  opens an issue titled "Accept: candidates". Every project left here moves to daily/projects.xml
+  as a draft accepted by that curator, and this file is emptied.
+-->
+<registry xmlns="urn:markup-registry" xml:lang="en">
+  <name>IOXML Catalog: candidates for the XML project of the day</name>
+  <description>Open-source projects built with XML technologies, found on GitHub and waiting for a curator to accept them.</description>
+</registry>

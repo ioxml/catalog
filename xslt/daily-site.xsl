@@ -3,7 +3,7 @@
   IOXML Catalog — XML project of the day on the website (included by site.xsl).
 
   Reads daily/projects.xml (see xslt/daily.xsl). The card on the home page shows the latest
-  project picked, unless a curator rejected it; daily.html lists the past picks.
+  project picked, unless a curator took it offline; daily.html lists the past picks.
   The card can be switched off: build.sh passes daily=off when PROJECT_OF_THE_DAY is "off"
   (in .github/workflows/pages.yml) or when daily/projects.xml is not valid.
 -->
@@ -29,10 +29,6 @@
     <xsl:param name="p" as="element(r:resource)"/>
     <xsl:sequence select="replace(string(($p/r:software/r:codeRepository, $p/r:url)[1]), '^https://github\.com/', '')"/>
   </xsl:function>
-  <xsl:function name="f:pick-curation" as="xs:string">
-    <xsl:param name="p" as="element(r:resource)"/>
-    <xsl:sequence select="(normalize-space($p/r:curation)[. != ''], 'pending')[1]"/>
-  </xsl:function>
 
   <!-- Every project shown so far, the latest first -->
   <xsl:variable name="picks" as="element(r:resource)*">
@@ -40,9 +36,9 @@
       <xsl:sort select="f:pick-date(.)" order="descending"/>
     </xsl:perform-sort>
   </xsl:variable>
-  <!-- Today's card: the latest pick, gone if a curator rejected it -->
-  <xsl:variable name="todays-pick" select="$picks[1][f:pick-curation(.) != 'rejected']"/>
-  <xsl:variable name="past-picks" select="$picks[f:pick-curation(.) != 'rejected']"/>
+  <!-- Today's card: the latest pick, gone if a curator took it offline (f:state, in site.xsl) -->
+  <xsl:variable name="todays-pick" select="$picks[1][f:state(.) != 'offline']"/>
+  <xsl:variable name="past-picks" select="$picks[f:state(.) != 'offline']"/>
 
   <!-- Chips: language, licence, and the catalogue entries the project is built on -->
   <xsl:template name="pick-chips">
@@ -73,10 +69,6 @@
   <xsl:template name="pick-card">
     <xsl:for-each select="$todays-pick">
       <xsl:variable name="full" select="f:pick-repo(.)"/>
-      <xsl:variable name="hide-url" select="$repo-url || '/issues/new?title=' || encode-for-uri('Hide pick: ' || $full)
-          || '&amp;body=' || encode-for-uri('Opening this issue hides ' || $full || ' from the home page of the IOXML Catalog '
-          || '(XML project of the day), if you are a curator. If you are not, a curator will read it.'
-          || codepoints-to-string(10) || codepoints-to-string(10) || 'Why (optional): ')"/>
       <section class="today" aria-labelledby="today-h">
         <h2 id="today-h">XML project of the day <span class="date">{format-date(f:pick-date(.), '[MNn] [D]')}</span></h2>
         <p class="today-name"><a href="{r:url[1]}">{r:name[1]}</a><xsl:text> </xsl:text><span class="repo">{$full}</span></p>
@@ -84,8 +76,12 @@
         <xsl:call-template name="pick-chips"><xsl:with-param name="p" select="."/></xsl:call-template>
         <p class="today-links"><a href="{r:url[1]}">View the project</a><a href="daily.html">Past picks</a></p>
         <p class="pick-hide">
-          {if (f:pick-curation(.) = 'approved') then 'Chosen by a curator.' else 'Chosen automatically from public repositories.'}
-          <a href="{$hide-url}">Hide this pick</a> (curators only)</p>
+          <xsl:choose>
+            <xsl:when test="f:state(.) = 'reviewed'">Reviewed by a curator.</xsl:when>
+            <xsl:otherwise>Draft: found by a search of public repositories and accepted by a curator after a quick look.</xsl:otherwise>
+          </xsl:choose>
+          Curators only: <a href="{f:curate-url('Review', $full, $full)}">mark as reviewed</a>
+          · <a href="{f:curate-url('Offline', $full, $full)}">take offline</a></p>
       </section>
     </xsl:for-each>
   </xsl:template>
@@ -103,8 +99,8 @@
             <h1>XML project of the day</h1>
             <p class="lede">Every day the home page shows one open-source project built with XML
               technologies: XSLT, XQuery, schemas, or a vocabulary from the catalogue. Projects are found
-              on GitHub with strict rules (a description, a licence, recent activity), and curators can
-              approve them, or hide one the same day.</p>
+              on GitHub with strict rules (a description, a licence, recent activity); a curator accepts
+              them as drafts after a quick look, can review them, and can take one offline at any time.</p>
           </div>
         </div>
         <section class="block">

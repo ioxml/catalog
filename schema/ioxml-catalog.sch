@@ -54,6 +54,14 @@
     </rule>
   </pattern>
 
+  <!-- The curation policy: the state of an entry comes from its history (see README.md) -->
+  <pattern id="change-types">
+    <rule context="r:change">
+      <assert test="@type = ('draft', 'reviewed', 'offline', 'online')">A change must be of type draft, reviewed, offline or online (the curation policy).</assert>
+      <assert test="not(@type = ('reviewed', 'offline', 'online')) or r:person/r:url">A change of type <value-of select="@type"/> names the curator: person/url, the URL of their profile.</assert>
+    </rule>
+  </pattern>
+
   <pattern id="changes">
     <rule context="r:change[preceding-sibling::r:change]">
       <assert test="xs:date(substring(@date, 1, 10)) ge xs:date(substring(preceding-sibling::r:change[1]/@date, 1, 10))">Changes must be in chronological order.</assert>

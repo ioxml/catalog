@@ -1,5 +1,5 @@
 # XML project of the day: every morning, choose the project shown on the home page
-# (the next approved one in daily/projects.xml, else the next pending one), then rebuild the site.
+# (the next reviewed one in daily/projects.xml, else the next draft), then rebuild the site.
 # Can also be run from the Actions tab; it does nothing if today's project is already chosen.
 name: "XML project of the day: pick"
 

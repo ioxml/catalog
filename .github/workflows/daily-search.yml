@@ -1,17 +1,20 @@
 # XML project of the day: search GitHub for open-source projects built with XML technologies
-# and add them to daily/projects.xml, so that about 400 projects are always waiting to be shown.
-# The rules a project must pass are in xslt/daily.xsl (search); projects already in the file,
-# rejected ones included, are never added again. Runs four times a year, or from the Actions tab.
+# and write them to daily/candidates.xml, so that about 400 projects are waiting to be shown.
+# The rules a project must pass are in xslt/daily.xsl (search); projects already known,
+# offline ones included, are never added again. Runs twice a year, or from the Actions tab.
+# Nothing is shown until a curator has a quick look at the candidates (removing any unwanted
+# project from the file) and opens an issue titled "Accept: candidates": the Curate workflow
+# then moves them to daily/projects.xml as drafts.
 name: "XML project of the day: search"
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 6 2 1,4,7,10 *"
+    - cron: "23 6 2 1,7 *"
 
 permissions:
   contents: write
-  actions: write
+  issues: write
 
 concurrency:
   group: daily
@@ -61,16 +64,19 @@ jobs:
             search "topic:$topic stars:>=5" 2
           done
           search "topic:xml stars:>=50" 3
-      - name: Add the new projects to daily/projects.xml
+      - name: Write the new projects to daily/candidates.xml
         run: ./build.sh --search _search
-      - name: Commit and publish
+      - name: Commit and ask the curators
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daily/projects.xml
+          git add daily/candidates.xml
           if git diff --cached --quiet; then echo "No new project."; exit 0; fi
-          git commit -m "XML project of the day: new projects from the search"
+          git commit -m "XML project of the day: new candidates from the search"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
-          gh workflow run pages.yml --ref main
+          count=$(grep -c '<resource ' daily/candidates.xml || true)
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "New candidates for the XML project of the day" --body "The search found $count new projects, now in daily/candidates.xml. Nothing is shown yet.
+
+          For a curator: have a quick look at the file, remove any project that should not be shown (edit the file on main), then open an issue titled exactly \`Accept: candidates\`. The projects are then moved to daily/projects.xml as drafts, recorded with your GitHub profile, and this issue can be closed."

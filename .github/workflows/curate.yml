@@ -1,0 +1,135 @@
+# Curation. The "Curators only" links on the site open an issue whose title names the action:
+#   Review: entry/KEY      Offline: entry/KEY      Online: entry/KEY
+#   Review: owner/name     Offline: owner/name     Online: owner/name   (XML project of the day)
+#   Offline: today         (today's pick)
+#   Accept: candidates     (the projects found by the last search, accepted as drafts)
+# When the author of the issue has the Maintain or Admin role on this repository (the Curators
+# team), the change is recorded in the record or in daily/projects.xml with the curator's GitHub
+# URL and today's date, the site is rebuilt (a few minutes), and the issue is closed.
+# Anyone else's issue stays open for a curator. Curators can also run it from the Actions tab.
+name: Curate
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        type: choice
+        options: [review, offline, online, accept]
+      target:
+        description: "entry/KEY, owner/name, today (offline only), or candidates (accept)"
+        required: true
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  curate:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      startsWith(github.event.issue.title, 'Review:') || startsWith(github.event.issue.title, 'Offline:') ||
+      startsWith(github.event.issue.title, 'Online:') || startsWith(github.event.issue.title, 'Accept:')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Who asks, and for what
+        id: ask
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ github.event.issue.title }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          ACTION: ${{ github.event.inputs.action }}
+          TARGET: ${{ github.event.inputs.target }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            login="$GITHUB_ACTOR"; action="$ACTION"; target="$TARGET"
+          else
+            login="$AUTHOR"
+            action=$(printf '%s' "$TITLE" | sed -E 's/^([A-Za-z]+):.*/\1/' | tr 'A-Z' 'a-z')
+            target=$(printf '%s' "$TITLE" | sed -E 's/^[A-Za-z]+:[[:space:]]*//; s/[[:space:]]+$//')
+          fi
+          role=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$login/permission" --jq .role_name || echo none)
+          case "$role" in admin|maintain) allowed=yes ;; *) allowed=no ;; esac
+          echo "Login: $login, role: $role, action: $action, target: $target"
+          {
+            echo "login=$login"; echo "action=$action"; echo "target=$target"; echo "allowed=$allowed"
+          } >> "$GITHUB_OUTPUT"
+      - name: Not a curator
+        if: steps.ask.outputs.allowed != 'yes' && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "Thank you. Only the curators of the catalogue can make this change directly: one of them will read this."
+      - name: Not a curator (Actions tab)
+        if: steps.ask.outputs.allowed != 'yes' && github.event_name == 'workflow_dispatch'
+        run: |
+          echo "Only the curators (Maintain or Admin role) can curate."; exit 1
+      - uses: actions/checkout@v4
+        if: steps.ask.outputs.allowed == 'yes'
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v4
+        if: steps.ask.outputs.allowed == 'yes'
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/cache@v4
+        if: steps.ask.outputs.allowed == 'yes'
+        with:
+          path: tools
+          key: xml-tools-${{ hashFiles('build.sh') }}
+      - name: Record the change
+        if: steps.ask.outputs.allowed == 'yes'
+        env:
+          LOGIN: ${{ steps.ask.outputs.login }}
+          ACTION: ${{ steps.ask.outputs.action }}
+          TARGET: ${{ steps.ask.outputs.target }}
+        run: |
+          if [ "$ACTION" = accept ]; then
+            [ "$TARGET" = candidates ] || { echo "Accept takes: candidates"; exit 1; }
+            ./build.sh --accept "$LOGIN"
+          else
+            if [ "$TARGET" = today ]; then TARGET=""; fi
+            ./build.sh --curate "$ACTION" "$TARGET" "$LOGIN"
+          fi
+          ./build.sh --check
+      - name: Commit and publish
+        if: steps.ask.outputs.allowed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ steps.ask.outputs.login }}
+          ACTION: ${{ steps.ask.outputs.action }}
+          TARGET: ${{ steps.ask.outputs.target }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add records daily
+          if ! git diff --cached --quiet; then
+            git commit -m "Curate: $ACTION ${TARGET:-today}" -m "By https://github.com/$LOGIN"
+            for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          fi
+          gh workflow run pages.yml --ref main
+      - name: Answer the issue
+        if: steps.ask.outputs.allowed == 'yes' && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          ACTION: ${{ steps.ask.outputs.action }}
+          TARGET: ${{ steps.ask.outputs.target }}
+        run: |
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Done: $ACTION $TARGET is recorded. The site updates in a few minutes."
+      - name: Say what went wrong
+        if: failure() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "This change could not be made automatically (the entry or project was not found, or the run failed). See the run log in the Actions tab."

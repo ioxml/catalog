@@ -2,17 +2,23 @@
 <!--
   IOXML Catalog — XML project of the day (XSLT 3.0).
 
-  Reads and rewrites daily/projects.xml, a markup-registry registry of candidate projects.
-  Each project has one field a curator may change, curation:
-    pending   found by the search, not reviewed yet: it may be shown, with a "Hide this pick" link
-    approved  chosen by a curator: approved projects are shown before pending ones
-    rejected  never shown (also what "Hide this pick" sets)
+  Reads and rewrites daily/projects.xml, a markup-registry registry of the projects that can be
+  the XML project of the day, and daily/candidates.xml, the projects found by the last search and
+  not yet accepted. The curation policy applies (see README.md): each project's state is read from
+  the history in its record, where every curator action is a change with the curator's profile URL:
+    draft     accepted by a curator after a quick look (the search results are accepted in bulk)
+    reviewed  checked by a curator: reviewed projects are shown before drafts
+    offline   taken offline by a curator: never shown (until a change of type online)
   The date a project is shown is written into its record as <change type="shown" date="…"/>.
 
-  Three entry points, run by build.sh for the workflows in .github/workflows/:
-    -it:pick    choose today's project (the next approved one not yet shown, else the next pending one)
-    -it:hide    set a project to rejected: repo=owner/name, or the latest pick when repo is empty
-    -it:search  add new candidates from GitHub search results: dir=folder of the JSON answers
+  Entry points, run by build.sh for the workflows in .github/workflows/:
+    -it:pick    choose today's project (the next reviewed one not yet shown, else the next draft)
+    -it:curate  action=review|offline|online for repo=owner/name (offline with no repo: the
+                latest pick), who=the curator's profile URL
+    -it:accept  move every project of daily/candidates.xml into daily/projects.xml, as drafts
+                accepted by who, and empty daily/candidates.xml
+    -it:search  write new candidates from GitHub search results into daily/candidates.xml:
+                dir=folder of the JSON answers
 -->
 <xsl:stylesheet version="3.0"
     xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
@@ -33,6 +39,8 @@
              select="format-date(adjust-date-to-timezone(current-date(), xs:dayTimeDuration('PT0H')), '[Y0001]-[M01]-[D01]')"/>
   <xsl:param name="repo" as="xs:string" select="''"/>
   <xsl:param name="dir" as="xs:string" select="''"/>
+  <xsl:param name="action" as="xs:string" select="''"/>
+  <xsl:param name="who" as="xs:string" select="''"/>
   <!-- The search keeps this many projects waiting to be shown -->
   <xsl:param name="target" as="xs:integer" select="400"/>
 
@@ -40,6 +48,9 @@
   <xsl:variable name="file" select="$src || 'daily/projects.xml'"/>
   <xsl:variable name="doc" select="doc($file)"/>
   <xsl:variable name="projects" select="$doc/r:registry/r:resource"/>
+  <xsl:variable name="candidates-file" select="$src || 'daily/candidates.xml'"/>
+  <xsl:variable name="candidates-doc" select="doc($candidates-file)"/>
+  <xsl:variable name="waiting-candidates" select="$candidates-doc/r:registry/r:resource"/>
 
   <!-- owner/name of a project, from its repository address -->
   <xsl:function name="f:repo" as="xs:string">
@@ -50,9 +61,16 @@
     <xsl:param name="p" as="element(r:resource)"/>
     <xsl:sequence select="$p/r:record/r:change[@type = 'shown']/string(@date)"/>
   </xsl:function>
-  <xsl:function name="f:curation" as="xs:string">
+  <!-- draft, reviewed or offline, from the history (the curation policy) -->
+  <xsl:function name="f:state" as="xs:string">
     <xsl:param name="p" as="element(r:resource)"/>
-    <xsl:sequence select="(normalize-space($p/r:curation)[. != ''], 'pending')[1]"/>
+    <xsl:sequence select="if (($p/r:record/r:change[@type = ('offline', 'online')])[last()]/@type = 'offline') then 'offline'
+                          else if ($p/r:record/r:change[@type = 'reviewed']) then 'reviewed' else 'draft'"/>
+  </xsl:function>
+  <!-- A change made by a curator, identified by the URL of their profile -->
+  <xsl:function name="f:change" as="element(r:change)">
+    <xsl:param name="type" as="xs:string"/>
+    <change date="{$today}" type="{$type}"><person><url>{$who}</url></person></change>
   </xsl:function>
 
   <!-- The file is always written the same way: two spaces per level, one element per line,
@@ -94,7 +112,8 @@
   <!-- Identity: comments, the curators' edits and the order of the file are kept -->
   <xsl:mode on-no-match="shallow-copy"/>
   <xsl:mode name="pick" on-no-match="shallow-copy"/>
-  <xsl:mode name="hide" on-no-match="shallow-copy"/>
+  <xsl:mode name="curate" on-no-match="shallow-copy"/>
+  <xsl:mode name="accept" on-no-match="shallow-copy"/>
   <xsl:mode name="search" on-no-match="shallow-copy"/>
 
   <!-- ============================================================ -->
@@ -103,19 +122,19 @@
   <xsl:template name="pick">
     <xsl:variable name="done" select="$projects[f:shown(.) = $today]"/>
     <xsl:variable name="next" select="(
-        $projects[f:curation(.) = 'approved'][empty(f:shown(.))],
-        $projects[f:curation(.) = 'pending'][empty(f:shown(.))])[1]"/>
+        $projects[f:state(.) = 'reviewed'][empty(f:shown(.))],
+        $projects[f:state(.) = 'draft'][empty(f:shown(.))])[1]"/>
     <xsl:choose>
       <xsl:when test="exists($done)">
         <xsl:message>Already picked for {$today}: {f:repo($done[1])}</xsl:message>
         <xsl:sequence select="f:write($doc)"/>
       </xsl:when>
       <xsl:when test="empty($next)">
-        <xsl:message>No project left to show: run the search to add more.</xsl:message>
+        <xsl:message>No project left to show: run the search and accept its candidates.</xsl:message>
         <xsl:sequence select="f:write($doc)"/>
       </xsl:when>
       <xsl:otherwise>
-        <xsl:message>Project of the day for {$today}: {f:repo($next)} ({f:curation($next)})</xsl:message>
+        <xsl:message>Project of the day for {$today}: {f:repo($next)} ({f:state($next)})</xsl:message>
         <xsl:variable name="d" as="document-node()">
           <xsl:apply-templates select="$doc" mode="pick">
             <xsl:with-param name="next" select="$next" tunnel="yes"/>
@@ -135,49 +154,87 @@
   </xsl:template>
 
   <!-- ============================================================ -->
-  <!-- hide                                                         -->
+  <!-- curate: review, take offline, put back online                -->
   <!-- ============================================================ -->
-  <xsl:template name="hide">
+  <xsl:template name="curate">
+    <xsl:variable name="type" select="map {'review': 'reviewed', 'offline': 'offline', 'online': 'online'}($action)"/>
+    <xsl:if test="empty($type) or not(starts-with($who, 'https://'))">
+      <xsl:message terminate="yes">curate needs action=review|offline|online and who=the curator's profile URL</xsl:message>
+    </xsl:if>
     <xsl:variable name="latest" as="element(r:resource)*">
       <xsl:perform-sort select="$projects[exists(f:shown(.))]">
         <xsl:sort select="max(f:shown(.))" order="descending"/>
       </xsl:perform-sort>
     </xsl:variable>
-    <xsl:variable name="p" select="if (normalize-space($repo) = '') then $latest[1]
+    <xsl:variable name="p" select="if (normalize-space($repo) = '' and $action = 'offline') then $latest[1]
                                    else $projects[lower-case(f:repo(.)) = lower-case(normalize-space($repo))][1]"/>
     <xsl:if test="empty($p)">
       <xsl:message terminate="yes">Not in daily/projects.xml: {if ($repo = '') then 'no project has been shown yet' else $repo}</xsl:message>
     </xsl:if>
-    <xsl:message>Rejected: {f:repo($p)}</xsl:message>
+    <xsl:message>{f:repo($p)}: {$type}, by {$who}</xsl:message>
     <xsl:variable name="d" as="document-node()">
-      <xsl:apply-templates select="$doc" mode="hide">
+      <xsl:apply-templates select="$doc" mode="curate">
         <xsl:with-param name="p" select="$p" tunnel="yes"/>
+        <xsl:with-param name="type" select="$type" tunnel="yes"/>
       </xsl:apply-templates>
     </xsl:variable>
     <xsl:sequence select="f:write($d)"/>
   </xsl:template>
 
-  <xsl:template match="r:resource" mode="hide">
+  <xsl:template match="r:resource/r:record" mode="curate">
     <xsl:param name="p" tunnel="yes"/>
+    <xsl:param name="type" tunnel="yes"/>
     <xsl:copy>
-      <xsl:apply-templates select="@*" mode="hide"/>
-      <xsl:choose>
-        <xsl:when test=". is $p and empty(r:curation)">
-          <xsl:apply-templates select="node() except r:record" mode="hide"/>
-          <xsl:comment> Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) </xsl:comment>
-          <curation>rejected</curation>
-          <xsl:apply-templates select="r:record" mode="hide"/>
-        </xsl:when>
-        <xsl:otherwise><xsl:apply-templates select="node()" mode="hide"/></xsl:otherwise>
-      </xsl:choose>
+      <xsl:apply-templates select="@*, node()" mode="curate"/>
+      <xsl:if test=".. is $p"><xsl:sequence select="f:change($type)"/></xsl:if>
     </xsl:copy>
   </xsl:template>
-  <xsl:template match="r:curation" mode="hide">
-    <xsl:param name="p" tunnel="yes"/>
-    <xsl:choose>
-      <xsl:when test=".. is $p"><curation>rejected</curation></xsl:when>
-      <xsl:otherwise><xsl:copy-of select="."/></xsl:otherwise>
-    </xsl:choose>
+
+  <!-- ============================================================ -->
+  <!-- accept: the search results, in bulk, as drafts               -->
+  <!-- ============================================================ -->
+  <xsl:template name="accept">
+    <xsl:if test="not(starts-with($who, 'https://'))">
+      <xsl:message terminate="yes">accept needs who=the curator's profile URL</xsl:message>
+    </xsl:if>
+    <xsl:if test="empty($waiting-candidates)">
+      <xsl:message terminate="yes">daily/candidates.xml holds no project to accept.</xsl:message>
+    </xsl:if>
+    <xsl:message>{count($waiting-candidates)} candidates accepted as drafts, by {$who}</xsl:message>
+    <xsl:variable name="d" as="document-node()">
+      <xsl:apply-templates select="$doc" mode="accept"/>
+    </xsl:variable>
+    <xsl:sequence select="f:write($d)"/>
+    <!-- candidates.xml keeps its name and description, and no project -->
+    <xsl:result-document href="{$candidates-file}.new">
+      <xsl:variable name="c" as="document-node()">
+        <xsl:document>
+          <xsl:for-each select="$candidates-doc/node()">
+            <xsl:choose>
+              <xsl:when test="self::r:registry">
+                <xsl:copy><xsl:copy-of select="@*, node() except r:resource"/></xsl:copy>
+              </xsl:when>
+              <xsl:otherwise><xsl:copy-of select="."/></xsl:otherwise>
+            </xsl:choose>
+          </xsl:for-each>
+        </xsl:document>
+      </xsl:variable>
+      <xsl:sequence select="f:write($c)"/>
+    </xsl:result-document>
+  </xsl:template>
+
+  <xsl:template match="r:registry" mode="accept">
+    <xsl:copy>
+      <xsl:apply-templates select="@*, node()" mode="accept"/>
+      <xsl:apply-templates select="$waiting-candidates" mode="accepted"/>
+    </xsl:copy>
+  </xsl:template>
+  <xsl:mode name="accepted" on-no-match="shallow-copy"/>
+  <xsl:template match="r:record" mode="accepted">
+    <xsl:copy>
+      <xsl:apply-templates select="@*, node() except (r:change, comment())" mode="accepted"/>
+      <xsl:sequence select="f:change('draft')"/>
+    </xsl:copy>
   </xsl:template>
 
   <!-- ============================================================ -->
@@ -245,7 +302,7 @@
   <xsl:template name="search">
     <xsl:variable name="items" as="map(*)*"
         select="uri-collection($dir || '?select=*.json') ! json-doc(.)?items?*"/>
-    <xsl:variable name="known" select="$projects ! lower-case(f:repo(.))"/>
+    <xsl:variable name="known" select="($projects, $waiting-candidates) ! lower-case(f:repo(.))"/>
     <!-- One per repository, the strict rules, nothing already in the file -->
     <xsl:variable name="candidates" as="map(*)*">
       <xsl:for-each-group select="$items" group-by="lower-case(?full_name)">
@@ -274,11 +331,11 @@
       <!-- Projects about XML first (level 2), then the XML libraries (level 1) -->
       <xsl:sequence select="sort($ranked, (), function($i) { (- f:xml-level($i), $i?rank, - $i?stargazers_count) })"/>
     </xsl:variable>
-    <xsl:variable name="waiting" select="count($projects[f:curation(.) != 'rejected'][empty(f:shown(.))])"/>
+    <xsl:variable name="waiting" select="count($projects[f:state(.) != 'offline'][empty(f:shown(.))]) + count($waiting-candidates)"/>
     <xsl:variable name="add" select="$ordered[position() le $target - $waiting]"/>
-    <xsl:message>{count($items)} search results, {count($candidates)} new projects pass the rules, {count($per-owner)} after the limit per owner; {$waiting} already waiting, {count($add)} added.</xsl:message>
+    <xsl:message>{count($items)} search results, {count($candidates)} new projects pass the rules, {count($per-owner)} after the limit per owner; {$waiting} already waiting, {count($add)} new candidates.</xsl:message>
     <xsl:variable name="d" as="document-node()">
-      <xsl:apply-templates select="$doc" mode="search">
+      <xsl:apply-templates select="$candidates-doc" mode="search">
         <xsl:with-param name="add" select="$add" tunnel="yes"/>
       </xsl:apply-templates>
     </xsl:variable>
@@ -319,9 +376,8 @@
         <xsl:if test="string($i?language) != ''"><programmingLanguage>{$i?language}</programmingLanguage></xsl:if>
         <codeRepository>{$i?html_url}</codeRepository>
       </software>
-      <xsl:comment> Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) </xsl:comment>
-      <curation>pending</curation>
       <record>
+        <!-- found by the search; accepting it replaces this change with a draft by a curator -->
         <change date="{$today}" type="found"/>
       </record>
     </resource>

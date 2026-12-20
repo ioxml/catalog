@@ -44,36 +44,64 @@ records/*.xml ──RELAX NG──▶ ──Schematron──▶ ──XSLT 3.0�
 | `lib/xsltforms/` | XSLTForms, the XForms engine (LGPL-2.1), used unmodified. |
 | `config.xml` | Site title, base URL and repository name. Edit if the catalogue moves. |
 | `relay/` | Optional relay so the form works without a GitHub account (not deployed). |
-| `daily/projects.xml` | The candidates for the XML project of the day, and the curators' choices (see below). |
-| `xslt/daily.xsl`, `xslt/daily-site.xsl` | Choose, hide and find the XML project of the day; show it on the site. |
+| `daily/projects.xml` | The projects for the XML project of the day, with their history (see below). |
+| `daily/candidates.xml` | Projects found by the last search, waiting for a curator to accept them. |
+| `xslt/daily.xsl`, `xslt/daily-site.xsl` | Choose, curate, accept and find the XML project of the day; show it on the site. |
+| `xslt/curate.xsl` | Records a curator's action in a catalogue record. |
+
+## Curation
+
+The same rules apply to the catalogue entries and to the XML project of the day.
+
+- Anyone can suggest an entry (the Contribute page). A curator looks at it and lets it in as a
+  **draft**, or reviews it fully.
+- A curator can mark an entry or a project as **reviewed**, take it **offline**, or put it back
+  **online**. An offline entry is not published; its record stays in the repository.
+- Every action is a `<change>` in the record's history, with the date and the curator's GitHub
+  profile. The state is read from that history:
+
+```xml
+<change date="2026-12-05" type="draft"/>                 <!-- let in after a quick look -->
+<change date="2026-12-20" type="reviewed">               <!-- reviewed by a curator -->
+  <person><url>https://github.com/LOGIN</url></person>
+</change>
+<!-- type="offline" and type="online" in the same way: the latest of the two decides -->
+```
+
+- Automated searches only help start: for the catalogue, once, at its creation; for the XML
+  project of the day, once or twice a year. In both cases a curator accepts the results together,
+  after a quick look, as drafts.
+
+Curators are the members of the **Curators** team, which has the Maintain role on this repository.
+On the site, the "Curators only" links under an entry or the project of the day open an issue whose
+title names the action (`Review: entry/tei`, `Offline: owner/name`, `Offline: today`,
+`Online: …`, `Accept: candidates`). The **Curate** workflow (`.github/workflows/curate.yml`)
+checks that the author is a curator, records the change (`./build.sh --curate` or `--accept`),
+rebuilds the site and closes the issue. An issue opened by anyone else stays open for a curator.
+Curators can also run the workflow from the Actions tab.
 
 ## XML project of the day
 
 The home page shows one open-source project built with XML technologies every day, below the
 search box. Past picks are listed on `daily.html`.
 
-Everything is in one file, `daily/projects.xml`: about 400 projects found on GitHub, each a
-markup-registry record with one field a curator can change, directly on GitHub:
-
-```xml
-<curation>pending</curation>    <!-- found by the search: can be shown, with a "Hide this pick" link -->
-<curation>approved</curation>   <!-- chosen by a curator: shown before the pending ones -->
-<curation>rejected</curation>   <!-- never shown -->
-```
+The projects are in `daily/projects.xml`, each a markup-registry record whose history follows the
+curation rules above; each time a project is shown, its record also gets
+`<change type="shown" date="…"/>`.
 
 Three workflows run it, all with XSLT (`xslt/daily.xsl`, called by `build.sh`):
 
-- **pick** (every day at 08:17 UTC): the next approved project not yet shown, else the next
-  pending one, in the order of the file. Its record gets `<change type="shown" date="…"/>`.
-- **hide**: the card's "Hide this pick" link opens an issue titled `Hide pick: owner/name`. If its
-  author is a curator (owner, member or collaborator of the repository), the project is set to
-  rejected, the card disappears within a few minutes and the issue is closed. Curators can also
-  run it from the Actions tab.
-- **search** (four times a year, or from the Actions tab): searches GitHub for projects whose
+- **pick** (every day at 08:17 UTC): the next reviewed project not yet shown, else the next
+  draft, in the order of the file; offline projects are never shown.
+- **search** (twice a year, or from the Actions tab): searches GitHub for projects whose
   main language is XSLT or XQuery, or that carry a topic from the catalogue (TEI, DITA, MEI,
   XBRL…), with a description, a licence, at least 5 stars and activity in the last three years,
-  and not a fork or archived; at most two per owner. New projects are added until about 400 are
-  waiting. A project already in the file, rejected ones included, is never added again.
+  and not a fork or archived; at most two per owner. New projects are written to
+  `daily/candidates.xml` until about 400 are waiting, and an issue asks the curators to look.
+  A project already known, offline ones included, is never added again.
+- **curate**: a curator has a quick look at `daily/candidates.xml`, removes any unwanted project,
+  and opens an issue titled `Accept: candidates`; the projects move to `daily/projects.xml` as
+  drafts. The same workflow reviews a project or takes it offline (see Curation).
 
 To switch the card off, set `PROJECT_OF_THE_DAY` to `"off"` in `.github/workflows/pages.yml`.
 The card is also left out when `daily/projects.xml` is not valid.
@@ -131,7 +159,7 @@ Dublin Core `oai_dc` records ready for OAI-PMH (`data/dublin-core.xml`); an **RS
   <xmlRole>primary</xmlRole>
   <record>
     <language>en</language>
-    <change date="2026-12-05" type="created"/>
+    <change date="2026-12-05" type="draft"/>
   </record>
 </resource>
 ```
@@ -201,9 +229,6 @@ added by the IOXML Catalog:
 
 We remove them before running the exports. If markup-registry adds equivalent fields, we will
 use those instead.
-
-A fourth one, `curation` (pending, approved or rejected), is used only in `daily/projects.xml`,
-for the XML project of the day.
 
 ### Notes from using it
 

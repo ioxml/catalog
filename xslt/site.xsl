@@ -59,8 +59,9 @@
   <xsl:variable name="mr" select="$src || 'vendor/markup-registry/'"/>
   <xsl:variable name="ADMS" select="doc($mr || 'vocabularies/ADMS-AP/purl.org/ADMS_SKOS_v1.00.rdf')"/>
 
+  <!-- Every record, except those a curator took offline (the curation policy, see README.md) -->
   <xsl:variable name="entries" as="element(r:resource)*">
-    <xsl:perform-sort select="collection($src || 'records?select=*.xml')/r:resource">
+    <xsl:perform-sort select="collection($src || 'records?select=*.xml')/r:resource[f:state(.) != 'offline']">
       <xsl:sort select="lower-case(r:name[1])"/>
     </xsl:perform-sort>
   </xsl:variable>
@@ -176,10 +177,36 @@
     <xsl:sequence select="if ($e/r:xmlRole = 'oneOfSeveral') then 'one-of-several' else 'primary'"/>
   </xsl:function>
 
-  <!-- A record is a draft until a curator has reviewed it (a change of type reviewed) -->
+  <!-- The curation policy: an entry (or an XML project of the day) is offline when the latest of
+       its offline and online changes is offline; otherwise reviewed once a curator has reviewed
+       it (a change of type reviewed); otherwise a draft. -->
+  <xsl:function name="f:state" as="xs:string">
+    <xsl:param name="e" as="element(r:resource)"/>
+    <xsl:sequence select="if (($e/r:record/r:change[@type = ('offline', 'online')])[last()]/@type = 'offline') then 'offline'
+                          else if ($e/r:record/r:change[@type = 'reviewed']) then 'reviewed' else 'draft'"/>
+  </xsl:function>
   <xsl:function name="f:draft" as="xs:boolean">
     <xsl:param name="e" as="element(r:resource)"/>
-    <xsl:sequence select="not($e/r:record/r:change[@type = 'reviewed'])"/>
+    <xsl:sequence select="f:state($e) = 'draft'"/>
+  </xsl:function>
+  <!-- The latest review: who (a profile URL) and when -->
+  <xsl:function name="f:review" as="element(r:change)?">
+    <xsl:param name="e" as="element(r:resource)"/>
+    <xsl:sequence select="$e/r:record/r:change[@type = 'reviewed'][last()]"/>
+  </xsl:function>
+  <xsl:function name="f:who" as="xs:string">
+    <xsl:param name="url" as="xs:string"/>
+    <xsl:sequence select="replace($url, '^https://github\.com/', '')"/>
+  </xsl:function>
+  <!-- A link that opens a curator action as a GitHub issue (see .github/workflows/curate.yml) -->
+  <xsl:function name="f:curate-url" as="xs:string">
+    <xsl:param name="action" as="xs:string"/>
+    <xsl:param name="target" as="xs:string"/>
+    <xsl:param name="what" as="xs:string"/>
+    <xsl:sequence select="$repo-url || '/issues/new?title=' || encode-for-uri($action || ': ' || $target)
+        || '&amp;body=' || encode-for-uri('Curator action on ' || $what || ' in the IOXML Catalog. '
+        || 'Submitting this issue applies it if you are a curator, and records your GitHub profile in the history. '
+        || 'If you are not a curator, a curator will read it.' || codepoints-to-string(10) || codepoints-to-string(10) || 'Why (optional): ')"/>
   </xsl:function>
   <xsl:function name="f:created" as="xs:date">
     <xsl:param name="e" as="element(r:resource)"/>
@@ -645,7 +672,7 @@
             </div>
             <div>
               <h2>Know an application that belongs here?</h2>
-              <p>Suggest it with a short form. A curator reviews every entry before it is published.</p>
+              <p>Suggest it with a short form. A curator looks at every suggestion before it is published.</p>
               <p><a class="button" href="contribute.html">Suggest an application</a></p>
             </div>
           </section>
@@ -1097,7 +1124,14 @@
             <span class="status s-{$status}">{f:label($S, $status)}</span>
             <span>{f:type-labels(.)}</span>
             <span>{if (f:role(.) = 'primary') then 'XML is the main format' else 'XML is one of several formats'}</span>
-            <xsl:if test="f:draft(.)"><span class="draft">Draft: not yet reviewed</span></xsl:if>
+            <xsl:choose>
+              <xsl:when test="f:draft(.)"><span class="draft">Draft: not yet reviewed</span></xsl:when>
+              <xsl:otherwise>
+                <xsl:variable name="rv" select="f:review(.)"/>
+                <span class="reviewed">Reviewed<xsl:if test="$rv/r:person/r:url"> by <a href="{$rv/r:person/r:url}">{f:who($rv/r:person/r:url)}</a></xsl:if>
+                  on {format-date(xs:date(substring($rv/@date, 1, 10)), '[MNn] [D], [Y]')}</span>
+              </xsl:otherwise>
+            </xsl:choose>
           </p>
 
           <div class="description">
@@ -1160,6 +1194,9 @@
             <p><a href="{$repo-url}/issues/new?title={encode-for-uri('Correction: ' || f:title(.))}">Suggest a correction</a>
               · <a href="{$repo-url}/blob/main/records/{$key}.xml">History of this record</a><xsl:if test="f:type-group(.) = 'software'">
               · <a href="{$key}.codemeta.json">CodeMeta</a></xsl:if></p>
+            <p class="curate">Curators only:
+              <a href="{f:curate-url('Review', 'entry/' || $key, f:title(.))}">mark as reviewed</a>
+              · <a href="{f:curate-url('Offline', 'entry/' || $key, f:title(.))}">take offline</a></p>
           </div>
         </div>
       </xsl:with-param>

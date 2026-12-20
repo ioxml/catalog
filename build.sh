@@ -4,10 +4,16 @@
 #   ./build.sh            validate + build
 #   ./build.sh --check    validate only
 #
+# Curator actions, following the curation policy (run by .github/workflows/curate.yml):
+#   ./build.sh --curate ACTION TARGET LOGIN
+#       ACTION review, offline or online; TARGET entry/KEY (a catalogue record) or owner/name
+#       (an XML project of the day; for offline, "today" means the latest pick); LOGIN the
+#       curator's GitHub login. Adds a change with today's date and https://github.com/LOGIN.
+#   ./build.sh --accept LOGIN      accept every project of daily/candidates.xml, as drafts
 # XML project of the day (run by the workflows in .github/workflows/daily-*.yml):
 #   ./build.sh --pick              choose today's project in daily/projects.xml
-#   ./build.sh --hide [owner/name] reject a project (the latest pick when none is given)
-#   ./build.sh --search DIR        add candidates from the GitHub search answers (JSON) in DIR
+#   ./build.sh --search DIR        write new candidates from the GitHub search answers (JSON) in
+#                                  DIR into daily/candidates.xml
 # Set PROJECT_OF_THE_DAY=off to build the site without the project of the day.
 #
 # Needs Java 11+, curl, and the markup-registry format in vendor/markup-registry (a Git
@@ -43,15 +49,43 @@ jing() { java -cp "$TOOLS/jing.jar:$TOOLS/xerces.jar" com.thaiopensource.relaxng
   echo "vendor/markup-registry is missing: run git submodule update --init --recursive" >&2; exit 1; }
 
 # ---- XML project of the day ------------------------------------------------
-daily() { # daily <template> [param=value…]: rewrite daily/projects.xml with xslt/daily.xsl
-  saxon -xsl:xslt/daily.xsl -it:"$1" src="file://$ROOT/" -o:"$ROOT/daily/projects.xml.new" "${@:2}"
-  jing schema/ioxml-catalog.rng daily/projects.xml.new
-  mv daily/projects.xml.new daily/projects.xml
+daily() { # daily <file> <template> [param=value…]: rewrite daily/<file> with xslt/daily.xsl
+  saxon -xsl:xslt/daily.xsl -it:"$2" src="file://$ROOT/" -o:"$ROOT/daily/$1.new" "${@:3}" \
+    && jing schema/ioxml-catalog.rng "daily/$1.new" || { rm -f daily/*.new; exit 1; }
+  mv "daily/$1.new" "daily/$1"
+}
+login_url() { # the curator's profile URL, from a GitHub login
+  printf '%s' "$1" | grep -Eq '^[A-Za-z0-9-]{1,39}$' || { echo "Not a GitHub login: $1" >&2; exit 1; }
+  echo "https://github.com/$1"
 }
 case "${1:-}" in
-  --pick)   daily pick; exit 0 ;;
-  --hide)   daily hide repo="${2:-}"; exit 0 ;;
-  --search) daily search dir="file://$(cd "$2" && pwd)/"; exit 0 ;;
+  --pick)   daily projects.xml pick; exit 0 ;;
+  --search) daily candidates.xml search dir="file://$(cd "$2" && pwd)/"; exit 0 ;;
+  --accept)
+    who=$(login_url "${2:-}")
+    daily projects.xml accept who="$who"
+    jing schema/ioxml-catalog.rng daily/candidates.xml.new
+    mv daily/candidates.xml.new daily/candidates.xml
+    exit 0 ;;
+  --curate)
+    action="${2:-}"; target="${3:-}"; who=$(login_url "${4:-}")
+    case "$target" in
+      entry/*)
+        key="${target#entry/}"
+        printf '%s' "$key" | grep -Eq '^[a-z0-9][a-z0-9.-]*$' && [ -f "records/$key.xml" ] \
+          || { echo "No catalogue record: $target" >&2; exit 1; }
+        saxon -it:main -xsl:xslt/curate.xsl file="file://$ROOT/records/$key.xml" action="$action" who="$who" \
+          -o:"$ROOT/records/$key.xml.new" && jing schema/ioxml-catalog.rng "records/$key.xml.new" \
+          || { rm -f "records/$key.xml.new"; exit 1; }
+        mv "records/$key.xml.new" "records/$key.xml" ;;
+      today|"")
+        [ "$action" = offline ] || { echo "Name the project: owner/name" >&2; exit 1; }
+        daily projects.xml curate action=offline repo="" who="$who" ;;
+      *)
+        printf '%s' "$target" | grep -Eq '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' || { echo "Not owner/name: $target" >&2; exit 1; }
+        daily projects.xml curate action="$action" repo="$target" who="$who" ;;
+    esac
+    exit 0 ;;
 esac
 
 count=$(ls records/*.xml | wc -l | tr -d ' ')

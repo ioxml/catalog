@@ -11,8 +11,6 @@
     lifecycle   dormant or at risk (completes status, whose ADMS values have neither)
     statusNote  why an application is dormant, at risk, deprecated or withdrawn
     xmlRole     whether XML is the main format of the application or one of several
-  and one more, used only in daily/projects.xml (XML project of the day):
-    curation    pending, approved or rejected by a curator
   The exports to CodeMeta and DCAT-AP leave them out.
 
   Rules that a grammar cannot express (theme vocabularies, links between records,
@@ -52,19 +50,6 @@
           <a:documentation>XML is the main format.</a:documentation>
           <value>oneOfSeveral</value>
           <a:documentation>XML is one of several formats.</a:documentation>
-        </choice>
-      </element>
-    </optional>
-    <optional>
-      <element name="curation">
-        <a:documentation>Used only in daily/projects.xml, the projects that can be the XML project of the day: whether a curator has reviewed the project. Without it, pending. CodeMeta: none. DCAT: none.</a:documentation>
-        <choice>
-          <value>pending</value>
-          <a:documentation>Found by the search, not reviewed yet: can be shown, with a "Hide this pick" link.</a:documentation>
-          <value>approved</value>
-          <a:documentation>Chosen by a curator: shown before the pending projects.</a:documentation>
-          <value>rejected</value>
-          <a:documentation>Never shown.</a:documentation>
         </choice>
       </element>
     </optional>
