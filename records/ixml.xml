@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/ioxml-catalog.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/ioxml-catalog.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<resource xmlns="urn:markup-registry"
+  id="https://ioxml.org/catalog/entry/ixml" kind="specification" xml:lang="en">
+  <name>Invisible XML</name>
+  <alternateName>iXML</alternateName>
+  <assetType>SyntaxEncodingScheme</assetType>
+  <description>Describes the structure of any plain-text format with a grammar, so that documents in that format can be parsed and processed as XML without changing how they are written.</description>
+  <url>https://invisiblexml.org/</url>
+  <documentation>https://invisiblexml.org/1.0/</documentation>
+  <publisher><organization><name>W3C Invisible Markup Community Group</name></organization></publisher>
+  <datePublished>2022</datePublished>
+  <theme>https://ioxml.org/catalog/vocab/functions#syntax-data-model</theme>
+  <theme>http://vocabularies.unesco.org/thesaurus/concept450</theme>
+  <conformsTo>https://ioxml.org/catalog/entry/xml</conformsTo>
+  <!-- Added by the IOXML Catalog: not part of the markup-registry format (see schema/ioxml-catalog.rng) -->
+  <xmlRole>primary</xmlRole>
+  <record>
+    <language>en</language>
+    <change date="2026-12-21" type="draft">
+      <person>
+        <url>https://github.com/jeanpaoli</url>
+      </person>
+    </change>
+  </record>
+</resource>
