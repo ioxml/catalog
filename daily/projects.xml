@@ -334,6 +334,7 @@
           <url>https://github.com/jeanpaoli</url>
         </person>
       </change>
+      <change date="2026-12-22" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/rism-digital/verovio" kind="software" xml:lang="en">
