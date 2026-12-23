@@ -372,6 +372,7 @@
           <url>https://github.com/jeanpaoli</url>
         </person>
       </change>
+      <change date="2026-12-23" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/BaseXdb/basex" kind="software" xml:lang="en">
