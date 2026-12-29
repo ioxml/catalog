@@ -612,6 +612,7 @@
           <url>https://github.com/jeanpaoli</url>
         </person>
       </change>
+      <change date="2026-12-29" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/ZUGFeRD/quba-viewer" kind="software" xml:lang="en">
