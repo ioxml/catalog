@@ -651,6 +651,7 @@
           <url>https://github.com/jeanpaoli</url>
         </person>
       </change>
+      <change date="2026-12-30" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/itplr-kosit/validator" kind="software" xml:lang="en">
