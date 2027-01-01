@@ -734,6 +734,7 @@
           <url>https://github.com/jeanpaoli</url>
         </person>
       </change>
+      <change date="2027-01-01" type="shown"/>
     </record>
   </resource>
   <resource id="https://github.com/DigitalPlatform/dp2" kind="software" xml:lang="en">
